@@ -10,7 +10,6 @@ reading_layout: "book"
 published_at: "2026-11-27"
 shabbat_date: "2026-12-05"
 last_reviewed_at: "2026-11-27"
-bible_data: false
 title_nl: "Ik zoek mijn broers"
 title_en: "I am seeking my brothers"
 subtitle_nl: "Over Jozef, Juda, herkennen en de God Die ook in de gevangenis nabij is"
@@ -140,11 +139,11 @@ study_body_nl: |
   <h2>0.2 Woorden en grenzen</h2>
   <p>*Shalom* kan in Genesis 37:14 de welstand van broers en kudde aanduiden; de tegenstelling met 37:4 is tekstueel. *Haker na* is letterlijk dezelfde oproep in Genesis 37:32 en 38:25. 'Kleding' is een motief in Genesis 37 en 39; een canonieke verbinding met Zacharia 3 is homiletisch, omdat de betekenis van de klederen daar anders is. Het woord 'kennen' bij Johannes gaat over de relatie tussen Herder en schapen; het is niet hetzelfde Hebreeuwse grondwoord als *haker*.</p>
   <h2>0.3 Vier FRAME-assen</h2>
-  <p>**Bron:** Jozef zegt dat uitleg van dromen aan God behoort (40:8), terwijl de schrijver Gods nabijheid in 39:2 en 39:21 noemt. **Traject:** van een familiebreuk via de put naar slavernij en gevangenis, zonder dat het hoofdstuk het herstel al biedt. **Wil:** de broers handelen werkelijk verkeerd; Juda erkent zijn fout; Jozef weigert verleiding en vraagt de schenker hem te gedenken. **Coherentie:** shalom, de tweevoudige vraag 'herken toch', kleding en vergetelheid vormen een samenhang zonder dat de drie lezingen één historische gebeurtenis worden.</p>
+  <p><strong>Bron:</strong> Jozef zegt dat uitleg van dromen aan God behoort (40:8), terwijl de schrijver Gods nabijheid in 39:2 en 39:21 noemt. <strong>Traject:</strong> van een familiebreuk via de put naar slavernij en gevangenis, zonder dat het hoofdstuk het herstel al biedt. <strong>Wil:</strong> de broers handelen werkelijk verkeerd; Juda erkent zijn fout; Jozef weigert verleiding en vraagt de schenker hem te gedenken. <strong>Coherentie:</strong> shalom, de tweevoudige vraag 'herken toch', kleding en vergetelheid vormen een samenhang zonder dat de drie lezingen één historische gebeurtenis worden.</p>
   <h2>0.4 Richtingstoets en open vragen</h2>
   <p>Wordt menselijke macht gebruikt om de ander uit te sluiten of om verantwoordelijkheid te dragen? Kan onrecht onder ogen worden gezien zonder het slachtoffer te verplichten direct te verzoenen? Waar maakt een verklaring de Schrift preciezer, en waar legt zij een schema over haar heen? Open blijft de vraag waarom Jozef na trouwe dienst opnieuw gevangen raakt en waarom hij aan het slot vergeten wordt. De tekst geeft geen onmiddellijk antwoord.</p>
   <h2>0.5 Bronnenstatus</h2>
-  <p>**Tekstwaarneming:** Genesis 37:4,14,16,23–32; 38:25–26; 39:2,9,21; 40:8,23; Zacharia 2:10; 3:3–5; 4:6–7; Johannes 10:22–28. **Canonieke samenlezing:** Gods aanwezigheid midden in onveiligheid en het zoeken/herkennen/horen. **Toepassing:** de vraag wat wij zelf bereid zijn te herkennen. De duiding van Jozef als voorafbeelding van de Messias blijft een mogelijkheid voor afzonderlijk onderzoek, niet de grammaticale betekenis van Genesis 37.</p>
+  <p><strong>Tekstwaarneming:</strong> Genesis 37:4,14,16,23–32; 38:25–26; 39:2,9,21; 40:8,23; Zacharia 2:10; 3:3–5; 4:6–7; Johannes 10:22–28. <strong>Canonieke samenlezing:</strong> Gods aanwezigheid midden in onveiligheid en het zoeken/herkennen/horen. <strong>Toepassing:</strong> de vraag wat wij zelf bereid zijn te herkennen. De duiding van Jozef als voorafbeelding van de Messias blijft een mogelijkheid voor afzonderlijk onderzoek, niet de grammaticale betekenis van Genesis 37.</p>
 
 study_body_en: |
   <h2>0.1 Observe before connecting</h2>
@@ -152,33 +151,33 @@ study_body_en: |
   <h2>0.2 Language and exegetical boundaries</h2>
   <p>*Shalom* in Genesis 37:14 means the brothers' and flock's wellbeing; the contrast with 37:4 is in the text. *Haker na* recurs exactly in 37:32 and 38:25. Garments recur in Genesis 37 and 39; connecting them with Zechariah 3 is a homiletical comparison, since Joshua's garments have a different symbolic role. Knowing in John 10 is relational and not an identical lexical form of Hebrew *haker*.</p>
   <h2>0.3 Four FRAME axes</h2>
-  <p>**Source:** Joseph ascribes dream interpretation to God (40:8), while the narrator names God's presence (39:2,21). **Trajectory:** from family rupture through the pit to slavery and prison, without restoration yet. **Will:** the brothers act wrongly; Judah acknowledges his own conduct; Joseph refuses wrongdoing and asks to be remembered. **Coherence:** peace, recognition, garments and forgetting offer a connected reading without conflating separate historical settings.</p>
+  <p><strong>Source:</strong> Joseph ascribes dream interpretation to God (40:8), while the narrator names God's presence (39:2,21). <strong>Trajectory:</strong> from family rupture through the pit to slavery and prison, without restoration yet. <strong>Will:</strong> the brothers act wrongly; Judah acknowledges his own conduct; Joseph refuses wrongdoing and asks to be remembered. <strong>Coherence:</strong> peace, recognition, garments and forgetting offer a connected reading without conflating separate historical settings.</p>
   <h2>0.4 Direction test and limitations</h2>
   <p>Does an exercise of power exclude another person or take responsibility for them? Can injustice be acknowledged without forcing an injured person into instant reconciliation? Where does a comparison clarify Scripture and where does it impose a scheme? Open questions remain as to why Joseph suffers after faithful conduct and why he is forgotten at the end. The text does not supply an immediate solution.</p>
   <h2>0.5 Evidence classification</h2>
-  <p>**Text observation:** Gen. 37:4,14,16,23–32; 38:25–26; 39:2,9,21; 40:8,23; Zech. 2:10; 3:3–5; 4:6–7; John 10:22–28. **Canonical reading:** presence amid vulnerability and the motifs of seeking, recognizing and hearing. **Application:** being willing to recognize our own responsibility. A detailed Joseph–Messiah typology would require separate work and is not the grammatical meaning of Genesis 37.</p>
+  <p><strong>Text observation:</strong> Gen. 37:4,14,16,23–32; 38:25–26; 39:2,9,21; 40:8,23; Zech. 2:10; 3:3–5; 4:6–7; John 10:22–28. <strong>Canonical reading:</strong> presence amid vulnerability and the motifs of seeking, recognizing and hearing. <strong>Application:</strong> being willing to recognize our own responsibility. A detailed Joseph–Messiah typology would require separate work and is not the grammatical meaning of Genesis 37.</p>
 
 worksheet_body_nl: |
   <h2>A1. Waarnemen</h2>
   <p>1. Vergelijk Genesis 37:4 en 37:14. Wat betekent *shalom* in beide verzen? 2. Schrijf op wat Jozef zoekt in 37:16 en wat zijn broers doen in 37:18–28. 3. Zoek de twee plaatsen op waar *haker na* staat: 37:32 en 38:25. Wie spreekt, wie moet herkennen en wat is het gevolg? 4. Wat zegt de verteller over Gods aanwezigheid in 39:2 en 39:21? 5. Hoe eindigt 40:23?</p>
   <h2>A2. Twee verklaringen wegen</h2>
-  <p>**Lezing A:** Jozef is een held die door goede keuzes voorspoed afdwingt. **Lezing B:** Jozef draagt verantwoordelijkheid en blijft trouw, maar Gods aanwezigheid is geen garantie tegen onrecht. Welke lezing verklaart Genesis 39–40 vollediger? Welke tekst zou tegen jouw keuze spreken? Benoem het verschil tussen wat Genesis vertelt en wat jij eruit afleidt.</p>
+  <p><strong>Lezing A:</strong> Jozef is een held die door goede keuzes voorspoed afdwingt. <strong>Lezing B:</strong> Jozef draagt verantwoordelijkheid en blijft trouw, maar Gods aanwezigheid is geen garantie tegen onrecht. Welke lezing verklaart Genesis 39–40 vollediger? Welke tekst zou tegen jouw keuze spreken? Benoem het verschil tussen wat Genesis vertelt en wat jij eruit afleidt.</p>
   <h2>A3. Vier assen</h2>
-  <p>**Bron:** Wat wordt aan God toegeschreven en wat doen mensen? **Traject:** Welke omkeer is in deze parasja nog niet gebeurd? **Wil:** Waar wordt de verantwoordelijkheid van broers, Juda en Jozef zichtbaar? **Coherentie:** Waarom is Genesis 38 niet zomaar een los tussendeel? Plaats daarna Zacharia en Johannes naast Genesis zonder de historische context gelijk te maken.</p>
+  <p><strong>Bron:</strong> Wat wordt aan God toegeschreven en wat doen mensen? <strong>Traject:</strong> Welke omkeer is in deze parasja nog niet gebeurd? <strong>Wil:</strong> Waar wordt de verantwoordelijkheid van broers, Juda en Jozef zichtbaar? <strong>Coherentie:</strong> Waarom is Genesis 38 niet zomaar een los tussendeel? Plaats daarna Zacharia en Johannes naast Genesis zonder de historische context gelijk te maken.</p>
   <h2>A4. De richting</h2>
   <p>Waar gebruikt iemand macht om zichzelf te handhaven, en waar wordt waarheid erkend? Betekent erkennen ook meteen dat de schade hersteld is? Wat zegt het einde over de schenker over het wachten op resultaat? Formuleer één vraag voor de komende week die bij je eigen leven past, maar doe geen uitspraak over de verborgen gesteldheid van een ander.</p>
   <h2>A5. Kern en horizon</h2>
-  <p>**Kernzin:** 'Ik zoek mijn broers' staat tegenover de broers die niet in vrede kunnen spreken. **Horizon:** 'Niet door kracht noch door geweld, maar door Mijn Geest' en 'Mijn schapen horen Mijn stem'. **Open anomalie:** een trouwe Jozef wordt vergeten. Behoud die anomalie in je conclusie.</p>
+  <p><strong>Kernzin:</strong> 'Ik zoek mijn broers' staat tegenover de broers die niet in vrede kunnen spreken. <strong>Horizon:</strong> 'Niet door kracht noch door geweld, maar door Mijn Geest' en 'Mijn schapen horen Mijn stem'. <strong>Open anomalie:</strong> een trouwe Jozef wordt vergeten. Behoud die anomalie in je conclusie.</p>
 
 worksheet_body_en: |
   <h2>A1. Observe</h2>
   <p>Compare shalom in Genesis 37:4 and 37:14. What is Joseph seeking in verse 16, and what do his brothers do? Find *haker na* in 37:32 and 38:25; who is speaking and what must be recognized? What does the narrator say about God's presence in 39:2,21? How does 40:23 end?</p>
   <h2>A2. Weigh readings</h2>
-  <p>**Reading A:** Joseph is a hero whose good choices guarantee success. **Reading B:** Joseph acts responsibly and faithfully, yet God's presence does not guarantee freedom from injustice. Which accounts for more details of Genesis 39–40? What would challenge your choice?</p>
+  <p><strong>Reading A:</strong> Joseph is a hero whose good choices guarantee success. <strong>Reading B:</strong> Joseph acts responsibly and faithfully, yet God's presence does not guarantee freedom from injustice. Which accounts for more details of Genesis 39–40? What would challenge your choice?</p>
   <h2>A3. Four axes</h2>
-  <p>**Source:** What belongs to God and what to human action? **Trajectory:** What restoration has not yet occurred? **Will:** Where are the brothers, Judah and Joseph responsible? **Coherence:** Why is Genesis 38 more than a detachable interruption? Compare Zechariah and John without merging their historical contexts.</p>
+  <p><strong>Source:</strong> What belongs to God and what to human action? <strong>Trajectory:</strong> What restoration has not yet occurred? <strong>Will:</strong> Where are the brothers, Judah and Joseph responsible? <strong>Coherence:</strong> Why is Genesis 38 more than a detachable interruption? Compare Zechariah and John without merging their historical contexts.</p>
   <h2>A4. Direction</h2>
   <p>Where is power used for self-preservation, and where is truth acknowledged? Does acknowledgment instantly repair harm? What does the cupbearer's forgetting teach about outcomes? Write one genuine question for your own life without diagnosing another person's hidden motives.</p>
   <h2>A5. Core and horizon</h2>
-  <p>**Core:** 'I am seeking my brothers' contrasts with brothers who cannot speak peaceably. **Horizon:** 'Not by might, nor by power, but by my Spirit' and 'My sheep hear my voice.' **Open anomaly:** faithful Joseph is forgotten. Do not erase it in your conclusion.</p>
+  <p><strong>Core:</strong> 'I am seeking my brothers' contrasts with brothers who cannot speak peaceably. <strong>Horizon:</strong> 'Not by might, nor by power, but by my Spirit' and 'My sheep hear my voice.' <strong>Open anomaly:</strong> faithful Joseph is forgotten. Do not erase it in your conclusion.</p>
 ---
