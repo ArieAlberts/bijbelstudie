@@ -29,6 +29,10 @@ const CHAPTER_CONFIG = [
   { book: 'Gen', ch: 23 }, { book: 'Gen', ch: 24 }, { book: 'Gen', ch: 25 },
   // Toldot
   { book: 'Gen', ch: 26 }, { book: 'Gen', ch: 27 }, { book: 'Gen', ch: 28 },
+  // Wajisjlach
+  { book: 'Gen', ch: 32 }, { book: 'Gen', ch: 33 }, { book: 'Gen', ch: 34 },
+  { book: 'Gen', ch: 35 }, { book: 'Gen', ch: 36 },
+  { book: 'Obad', ch: 1 }, { book: 'Matt', ch: 2 },
   { book: 'Mal', ch: 1 }, { book: 'Mal', ch: 2 },
   // Vayera haftarah
   { book: '2Kgs', ch: 4 },
