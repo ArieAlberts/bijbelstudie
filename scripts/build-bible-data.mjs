@@ -37,6 +37,7 @@ const BOOK_MAP = {
   Jer: { osis: 'Jer', nl: 'Jeremia', en: 'Jeremiah', testament: 'OT' },
   Hos: { osis: 'Hos', nl: 'Hosea', en: 'Hosea', testament: 'OT' },
   Obad: { osis: 'Obad', nl: 'Obadja', en: 'Obadiah', testament: 'OT' },
+  Zech: { osis: 'Zech', nl: 'Zacharia', en: 'Zechariah', testament: 'OT' },
   Joel: { osis: 'Joel', nl: 'Joël', en: 'Joel', testament: 'OT' },
   Zech: { osis: 'Zech', nl: 'Zacharia', en: 'Zechariah', testament: 'OT' },
   Mal: { osis: 'Mal', nl: 'Maleachi', en: 'Malachi', testament: 'OT' },
@@ -55,6 +56,7 @@ const CHAPTER_MAX_VERSES = {
   "Gen.26": 35, "Gen.27": 46, "Gen.28": 22,
   "Gen.29": 35, "Gen.30": 43, "Gen.31": 55, "Gen.32": 32,
   "Gen.33": 20, "Gen.34": 31, "Gen.35": 29, "Gen.36": 43,
+  "Gen.37": 36, "Gen.38": 30, "Gen.39": 23, "Gen.40": 23,
   "Mal.1": 14, "Mal.2": 17,
   "Lev.16": 34, "Lev.22": 33, "Lev.23": 44,
   "Num.25": 18, "Num.26": 65, "Num.27": 23, "Num.28": 31, "Num.29": 40,
@@ -72,11 +74,11 @@ const CHAPTER_MAX_VERSES = {
   "Isa.62": 12, "Isa.63": 19,
   "Jer.2": 37, "Jer.3": 25,
   "Hos.12": 14, "Hos.13": 16, "Hos.14": 9, "Joel.2": 32, "Obad.1": 21,
-  "Zech.14": 21,
+  "Zech.2": 13, "Zech.3": 10, "Zech.4": 14, "Zech.14": 21,
   "Matt.2": 23, "Matt.4": 25, "Matt.10": 42, "Matt.16": 28, "Matt.18": 35, "Matt.24": 51, "Matt.25": 46,
   "Mark.11": 33,
   "Luke.2": 52, "Luke.3": 38, "Luke.17": 37, "Luke.19": 48,
-  "John.1": 51, "John.2": 25, "John.4": 54, "John.6": 71, "John.8": 59, "John.10": 42, "John.12": 50, "John.14": 31
+  "John.1": 51, "John.10": 42, "John.2": 25, "John.4": 54, "John.6": 71, "John.8": 59, "John.10": 42, "John.12": 50, "John.14": 31
 };
 
 function parseOsisRange(osisStr) {
