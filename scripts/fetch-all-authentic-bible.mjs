@@ -32,6 +32,10 @@ const CHAPTER_CONFIG = [
   // Wajisjlach
   { book: 'Gen', ch: 32 }, { book: 'Gen', ch: 33 }, { book: 'Gen', ch: 34 },
   { book: 'Gen', ch: 35 }, { book: 'Gen', ch: 36 },
+  // Vayeshev
+  { book: 'Gen', ch: 37 }, { book: 'Gen', ch: 38 },
+  { book: 'Gen', ch: 39 }, { book: 'Gen', ch: 40 },
+  { book: 'Zech', ch: 2 }, { book: 'Zech', ch: 3 }, { book: 'Zech', ch: 4 },
   { book: 'Obad', ch: 1 }, { book: 'Matt', ch: 2 },
   { book: 'Mal', ch: 1 }, { book: 'Mal', ch: 2 },
   // Vayera haftarah
