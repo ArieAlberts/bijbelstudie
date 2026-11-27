@@ -1,0 +1,35 @@
+name: Fetch Vayishlach Bible Cache
+# One-time snapshot of Gen.32:3-36:43, Obad.1 and Matt.2:13-23; remove after use.
+
+on:
+  push:
+    paths:
+      - ".github/workflows/fetch-vayishlach-cache.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Fetch authentic DSV and KJV data
+        run: node scripts/fetch-vayishlach-bible-cache.mjs
+      - name: Commit cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/vayishlach-bible-cache.json
+          if git diff --cached --quiet; then
+            echo "No cache changes"
+          else
+            git commit -m "Bible data: voeg authentieke Vayishlach cache toe"
+            git push
+          fi
+
