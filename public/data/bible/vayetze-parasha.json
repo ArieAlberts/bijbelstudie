@@ -29329,42 +29329,42 @@
             "charStart": 0,
             "charEnd": 5,
             "strong": "H3290",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "toog",
             "charStart": 6,
             "charEnd": 10,
             "strong": "H1980",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "weegs",
             "charStart": 21,
             "charEnd": 26,
             "strong": "H1870",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "engelen",
             "charStart": 34,
             "charEnd": 41,
             "strong": "H4397",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "Gods",
             "charStart": 42,
             "charEnd": 46,
             "strong": "H430",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "ontmoetten",
             "charStart": 47,
             "charEnd": 57,
             "strong": "H6293",
-            "status": "source-tagged"
+            "status": "verified"
           }
         ]
       }
@@ -29462,85 +29462,90 @@
             "charStart": 3,
             "charEnd": 8,
             "strong": "H3290",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "zeide",
             "charStart": 9,
             "charEnd": 14,
             "strong": "H559",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "dat",
             "charStart": 20,
             "charEnd": 23,
             "strong": "H834",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "zag",
             "charStart": 32,
             "charEnd": 35,
             "strong": "H7200",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "Dit",
             "charStart": 37,
             "charEnd": 40,
             "strong": "H2088",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "heirleger",
             "charStart": 48,
             "charEnd": 57,
             "strong": "H4264",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "Gods",
             "charStart": 58,
             "charEnd": 62,
             "strong": "H430",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "noemde",
             "charStart": 71,
             "charEnd": 77,
             "strong": "H7121",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "naam",
             "charStart": 82,
             "charEnd": 86,
             "strong": "H8034",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "derzelver",
             "charStart": 87,
             "charEnd": 96,
             "strong": "H1931",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "plaats",
             "charStart": 97,
             "charEnd": 103,
             "strong": "H4725",
-            "status": "source-tagged"
+            "status": "verified"
           },
           {
             "surface": "Mahanaim",
             "charStart": 104,
             "charEnd": 112,
             "strong": "H4266",
-            "status": "source-tagged"
+            "status": "verified"
           }
+        ]
+      },
+      "notes": {
+        "kjv": [
+          "Mahanaim: that is, Two hosts, or, camps"
         ]
       }
     }
