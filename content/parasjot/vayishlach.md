@@ -7,7 +7,6 @@ label:
   en: Vayishlach
 
 status: published
-bible_data: false
 current: false
 reading_layout: book
 published_at: 2026-11-27
