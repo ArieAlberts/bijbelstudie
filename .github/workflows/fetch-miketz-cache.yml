@@ -1,0 +1,35 @@
+name: Fetch Miketz Bible Cache
+# One-time snapshot of Gen.41-44:17, 1Kgs.7:40-50 and Matt.24:8-22 on this branch only.
+
+on:
+  push:
+    paths:
+      - ".github/workflows/fetch-miketz-cache.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Fetch authentic DSV and KJV data
+        run: node scripts/fetch-miketz-bible-cache.mjs
+      - name: Commit cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/miketz-bible-cache.json
+          if git diff --cached --quiet; then
+            echo "No cache changes"
+          else
+            git commit -m "Bible data: voeg authentieke Miketz cache toe"
+            git push
+          fi
+
