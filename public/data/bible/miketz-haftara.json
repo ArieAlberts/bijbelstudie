@@ -1,0 +1,4282 @@
+{
+  "study": "miketz",
+  "role": "haftara",
+  "osis": "1Kgs.7.40-1Kgs.7.50",
+  "ref": {
+    "nl": "1 Koningen 7:40–50",
+    "en": "1 Kings 7:40–50"
+  },
+  "testament": "OT",
+  "verses": [
+    {
+      "osis": "1Kgs.7.40",
+      "ref": "7:40",
+      "sv": "Daartoe maakte Hiram de wasvaten, en de schoffelen, en de besprengbekkens; en Hiram voleindde al het werk te maken, dat hij voor den koning Salomo maakte voor het huis des HEEREN;",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "Hiram",
+          "s": "H2438"
+        },
+        {
+          "t": "made",
+          "s": "H6213"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "lavers,",
+          "s": "H3595"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "shovels,",
+          "s": "H3257"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "basons.",
+          "s": "H4219"
+        },
+        {
+          "t": "So",
+          "s": null
+        },
+        {
+          "t": "Hiram",
+          "s": "H2438"
+        },
+        {
+          "t": "made",
+          "s": "H3615"
+        },
+        {
+          "t": "an",
+          "s": null
+        },
+        {
+          "t": "end",
+          "s": null
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "doing",
+          "s": "H6213"
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "work",
+          "s": "H4399"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "he",
+          "s": null
+        },
+        {
+          "t": "made",
+          "s": "H6213"
+        },
+        {
+          "t": "king",
+          "s": "H4428"
+        },
+        {
+          "t": "Solomon",
+          "s": "H8010"
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "house",
+          "s": "H1004"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "LORD:",
+          "s": "H3068"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "maakte",
+            "charStart": 8,
+            "charEnd": 14,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Hiram",
+            "charStart": 15,
+            "charEnd": 20,
+            "strong": "H2438",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wasvaten",
+            "charStart": 24,
+            "charEnd": 32,
+            "strong": "H3595",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "schoffelen",
+            "charStart": 40,
+            "charEnd": 50,
+            "strong": "H3257",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "besprengbekkens",
+            "charStart": 58,
+            "charEnd": 73,
+            "strong": "H4219",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Hiram",
+            "charStart": 78,
+            "charEnd": 83,
+            "strong": "H2438",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "voleindde",
+            "charStart": 84,
+            "charEnd": 93,
+            "strong": "H3615",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "al",
+            "charStart": 94,
+            "charEnd": 96,
+            "strong": "H3605",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "werk",
+            "charStart": 101,
+            "charEnd": 105,
+            "strong": "H4399",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "maken",
+            "charStart": 109,
+            "charEnd": 114,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dat",
+            "charStart": 116,
+            "charEnd": 119,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "koning",
+            "charStart": 133,
+            "charEnd": 139,
+            "strong": "H4428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Salomo",
+            "charStart": 140,
+            "charEnd": 146,
+            "strong": "H8010",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "maakte",
+            "charStart": 147,
+            "charEnd": 153,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "huis",
+            "charStart": 163,
+            "charEnd": 167,
+            "strong": "H1004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "HEEREN",
+            "charStart": 172,
+            "charEnd": 178,
+            "strong": "H3068",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.41",
+      "ref": "7:41",
+      "sv": "[Te] [weten] de twee pilaren, en bollen der kapitelen, die op het hoofd der twee pilaren waren, en de twee netten, om de twee bollen der kapitelen te bedekken, die op het hoofd der pilaren waren;",
+      "kjv": [
+        {
+          "t": "The",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "pillars,",
+          "s": "H5982"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": null
+        },
+        {
+          "t": "bowls",
+          "s": "H1543"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "chapiters",
+          "s": "H3805"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "were",
+          "s": null
+        },
+        {
+          "t": "on",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "top",
+          "s": "H7218"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "pillars;",
+          "s": "H5982"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "networks,",
+          "s": "H7639"
+        },
+        {
+          "t": "to",
+          "s": null
+        },
+        {
+          "t": "cover",
+          "s": "H3680"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "bowls",
+          "s": "H1543"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "chapiters",
+          "s": "H3805"
+        },
+        {
+          "t": "which",
+          "s": null
+        },
+        {
+          "t": "were",
+          "s": null
+        },
+        {
+          "t": "upon",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "top",
+          "s": "H7218"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "pillars;",
+          "s": "H5982"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "twee",
+            "charStart": 16,
+            "charEnd": 20,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "pilaren",
+            "charStart": 21,
+            "charEnd": 28,
+            "strong": "H5982",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bollen",
+            "charStart": 33,
+            "charEnd": 39,
+            "strong": "H1543",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kapitelen",
+            "charStart": 44,
+            "charEnd": 53,
+            "strong": "H3805",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 55,
+            "charEnd": 58,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "op",
+            "charStart": 59,
+            "charEnd": 61,
+            "strong": "H5921",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hoofd",
+            "charStart": 66,
+            "charEnd": 71,
+            "strong": "H7218",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 76,
+            "charEnd": 80,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "pilaren",
+            "charStart": 81,
+            "charEnd": 88,
+            "strong": "H5982",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 102,
+            "charEnd": 106,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "netten",
+            "charStart": 107,
+            "charEnd": 113,
+            "strong": "H7639",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 121,
+            "charEnd": 125,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bollen",
+            "charStart": 126,
+            "charEnd": 132,
+            "strong": "H1543",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kapitelen",
+            "charStart": 137,
+            "charEnd": 146,
+            "strong": "H3805",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bedekken",
+            "charStart": 150,
+            "charEnd": 158,
+            "strong": "H3680",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 160,
+            "charEnd": 163,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "op",
+            "charStart": 164,
+            "charEnd": 166,
+            "strong": "H5921",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hoofd",
+            "charStart": 171,
+            "charEnd": 176,
+            "strong": "H7218",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "pilaren",
+            "charStart": 181,
+            "charEnd": 188,
+            "strong": "H5982",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.42",
+      "ref": "7:42",
+      "sv": "En de vierhonderd granaatappelen tot de twee netten, [namelijk] twee rijen van granaatappelen tot het ene net, om de twee bollen der kapitelen te bedekken, die boven op de pilaren waren;",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "four",
+          "s": "H702"
+        },
+        {
+          "t": "hundred",
+          "s": "H3967"
+        },
+        {
+          "t": "pomegranates",
+          "s": "H7416"
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "networks,",
+          "s": "H7639"
+        },
+        {
+          "t": "even",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "rows",
+          "s": "H2905"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "pomegranates",
+          "s": "H7416"
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "network,",
+          "s": "H7639"
+        },
+        {
+          "t": "to",
+          "s": null
+        },
+        {
+          "t": "cover",
+          "s": "H3680"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "bowls",
+          "s": "H1543"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "chapiters",
+          "s": "H3805"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "were",
+          "s": null
+        },
+        {
+          "t": "upon",
+          "s": "H6440"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "pillars;",
+          "s": "H5982"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "vierhonderd",
+            "charStart": 6,
+            "charEnd": 17,
+            "strong": "H702",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "granaatappelen",
+            "charStart": 18,
+            "charEnd": 32,
+            "strong": "H7416",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 40,
+            "charEnd": 44,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "netten",
+            "charStart": 45,
+            "charEnd": 51,
+            "strong": "H7639",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 64,
+            "charEnd": 68,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "rijen",
+            "charStart": 69,
+            "charEnd": 74,
+            "strong": "H2905",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "granaatappelen",
+            "charStart": 79,
+            "charEnd": 93,
+            "strong": "H7416",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "ene",
+            "charStart": 102,
+            "charEnd": 105,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "net",
+            "charStart": 106,
+            "charEnd": 109,
+            "strong": "H7639",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 117,
+            "charEnd": 121,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bollen",
+            "charStart": 122,
+            "charEnd": 128,
+            "strong": "H1543",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kapitelen",
+            "charStart": 133,
+            "charEnd": 142,
+            "strong": "H3805",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bedekken",
+            "charStart": 146,
+            "charEnd": 154,
+            "strong": "H3680",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 156,
+            "charEnd": 159,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "boven",
+            "charStart": 160,
+            "charEnd": 165,
+            "strong": "H5921",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "op",
+            "charStart": 166,
+            "charEnd": 168,
+            "strong": "H6440",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "pilaren",
+            "charStart": 172,
+            "charEnd": 179,
+            "strong": "H5982",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.43",
+      "ref": "7:43",
+      "sv": "Mitsgaders de tien stellingen, en de tien wasvaten op de stellingen;",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "ten",
+          "s": "H6235"
+        },
+        {
+          "t": "bases,",
+          "s": "H4350"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "ten",
+          "s": "H6235"
+        },
+        {
+          "t": "lavers",
+          "s": "H3595"
+        },
+        {
+          "t": "on",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "bases;",
+          "s": "H4350"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "tien",
+            "charStart": 14,
+            "charEnd": 18,
+            "strong": "H6235",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "stellingen",
+            "charStart": 19,
+            "charEnd": 29,
+            "strong": "H4350",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tien",
+            "charStart": 37,
+            "charEnd": 41,
+            "strong": "H6235",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wasvaten",
+            "charStart": 42,
+            "charEnd": 50,
+            "strong": "H3595",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "op",
+            "charStart": 51,
+            "charEnd": 53,
+            "strong": "H5921",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "stellingen",
+            "charStart": 57,
+            "charEnd": 67,
+            "strong": "H4350",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.44",
+      "ref": "7:44",
+      "sv": "Daartoe de enige zee; en de twaalf runderen onder die zee.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "sea,",
+          "s": "H3220"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "twelve",
+          "s": "H8147"
+        },
+        {
+          "t": "oxen",
+          "s": "H1241"
+        },
+        {
+          "t": "under",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "sea;",
+          "s": "H3220"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "enige",
+            "charStart": 11,
+            "charEnd": 16,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zee",
+            "charStart": 17,
+            "charEnd": 20,
+            "strong": "H3220",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twaalf",
+            "charStart": 28,
+            "charEnd": 34,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "runderen",
+            "charStart": 35,
+            "charEnd": 43,
+            "strong": "H1241",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "onder",
+            "charStart": 44,
+            "charEnd": 49,
+            "strong": "H8478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zee",
+            "charStart": 54,
+            "charEnd": 57,
+            "strong": "H3220",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.45",
+      "ref": "7:45",
+      "sv": "De potten ook, en de schoffelen, en de besprengbekkens, en al deze vaten, die Hiram voor den koning Salomo tot het huis des HEEREN maakte, [alle] van gepolijst koper.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "pots,",
+          "s": "H5518"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "shovels,",
+          "s": "H3257"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "basons:",
+          "s": "H4219"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "these",
+          "s": null
+        },
+        {
+          "t": "vessels,",
+          "s": "H3627"
+        },
+        {
+          "t": "which",
+          "s": null
+        },
+        {
+          "t": "Hiram",
+          "s": "H2438"
+        },
+        {
+          "t": "made",
+          "s": "H6213"
+        },
+        {
+          "t": "to",
+          "s": null
+        },
+        {
+          "t": "king",
+          "s": "H4428"
+        },
+        {
+          "t": "Solomon",
+          "s": "H8010"
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "house",
+          "s": "H1004"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "LORD,",
+          "s": "H3068"
+        },
+        {
+          "t": "were",
+          "s": null
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "bright",
+          "s": "H4178"
+        },
+        {
+          "t": "brass.",
+          "s": "H5178"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "potten",
+            "charStart": 3,
+            "charEnd": 9,
+            "strong": "H5518",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "schoffelen",
+            "charStart": 21,
+            "charEnd": 31,
+            "strong": "H3257",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "besprengbekkens",
+            "charStart": 39,
+            "charEnd": 54,
+            "strong": "H4219",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "al",
+            "charStart": 59,
+            "charEnd": 61,
+            "strong": "H3605",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "deze",
+            "charStart": 62,
+            "charEnd": 66,
+            "strong": "H428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vaten",
+            "charStart": 67,
+            "charEnd": 72,
+            "strong": "H3627",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 74,
+            "charEnd": 77,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Hiram",
+            "charStart": 78,
+            "charEnd": 83,
+            "strong": "H2438",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "koning",
+            "charStart": 93,
+            "charEnd": 99,
+            "strong": "H4428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Salomo",
+            "charStart": 100,
+            "charEnd": 106,
+            "strong": "H8010",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "huis",
+            "charStart": 115,
+            "charEnd": 119,
+            "strong": "H1004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "HEEREN",
+            "charStart": 124,
+            "charEnd": 130,
+            "strong": "H3068",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "maakte",
+            "charStart": 131,
+            "charEnd": 137,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gepolijst",
+            "charStart": 150,
+            "charEnd": 159,
+            "strong": "H4178",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "koper",
+            "charStart": 160,
+            "charEnd": 165,
+            "strong": "H5178",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.46",
+      "ref": "7:46",
+      "sv": "In de vlakte van de Jordaan goot ze de koning, in dichte aarde, tussen Sukkoth en tussen Zarthan.",
+      "kjv": [
+        {
+          "t": "In",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "plain",
+          "s": "H3603"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Jordan",
+          "s": "H3383"
+        },
+        {
+          "t": "did",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "king",
+          "s": "H4428"
+        },
+        {
+          "t": "cast",
+          "s": "H3332"
+        },
+        {
+          "t": "them,",
+          "s": null
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "clay",
+          "s": "H4568"
+        },
+        {
+          "t": "ground",
+          "s": "H127"
+        },
+        {
+          "t": "between",
+          "s": null
+        },
+        {
+          "t": "Succoth",
+          "s": "H5523"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "Zarthan.",
+          "s": "H6891"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "vlakte",
+            "charStart": 6,
+            "charEnd": 12,
+            "strong": "H3603",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Jordaan",
+            "charStart": 20,
+            "charEnd": 27,
+            "strong": "H3383",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "goot",
+            "charStart": 28,
+            "charEnd": 32,
+            "strong": "H3332",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "koning",
+            "charStart": 39,
+            "charEnd": 45,
+            "strong": "H4428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dichte",
+            "charStart": 50,
+            "charEnd": 56,
+            "strong": "H4568",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "aarde",
+            "charStart": 57,
+            "charEnd": 62,
+            "strong": "H127",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tussen",
+            "charStart": 64,
+            "charEnd": 70,
+            "strong": "H996",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Sukkoth",
+            "charStart": 71,
+            "charEnd": 78,
+            "strong": "H5523",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tussen",
+            "charStart": 82,
+            "charEnd": 88,
+            "strong": "H996",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Zarthan",
+            "charStart": 89,
+            "charEnd": 96,
+            "strong": "H6891",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.47",
+      "ref": "7:47",
+      "sv": "En Salomo liet al deze vaten [ongewogen] vanwege de zeer grote menigte; het gewicht des kopers werd niet onderzocht.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "Solomon",
+          "s": "H8010"
+        },
+        {
+          "t": "left",
+          "s": "H3240"
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "vessels",
+          "s": "H3627"
+        },
+        {
+          "t": "unweighed,",
+          "s": null
+        },
+        {
+          "t": "because",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "were",
+          "s": null
+        },
+        {
+          "t": "exceeding",
+          "s": "H3966"
+        },
+        {
+          "t": "many:",
+          "s": "H7230"
+        },
+        {
+          "t": "neither",
+          "s": null
+        },
+        {
+          "t": "was",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "weight",
+          "s": "H4948"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "brass",
+          "s": "H5178"
+        },
+        {
+          "t": "found",
+          "s": null
+        },
+        {
+          "t": "out.",
+          "s": "H2713"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Salomo",
+            "charStart": 3,
+            "charEnd": 9,
+            "strong": "H8010",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "liet",
+            "charStart": 10,
+            "charEnd": 14,
+            "strong": "H3240",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "al",
+            "charStart": 15,
+            "charEnd": 17,
+            "strong": "H3605",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vaten",
+            "charStart": 23,
+            "charEnd": 28,
+            "strong": "H3627",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vanwege",
+            "charStart": 41,
+            "charEnd": 48,
+            "strong": "H4480",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zeer",
+            "charStart": 52,
+            "charEnd": 56,
+            "strong": "H3966",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "grote",
+            "charStart": 57,
+            "charEnd": 62,
+            "strong": "H3966",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "menigte",
+            "charStart": 63,
+            "charEnd": 70,
+            "strong": "H7230",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gewicht",
+            "charStart": 76,
+            "charEnd": 83,
+            "strong": "H4948",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kopers",
+            "charStart": 88,
+            "charEnd": 94,
+            "strong": "H5178",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "niet",
+            "charStart": 100,
+            "charEnd": 104,
+            "strong": "H3808",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "onderzocht",
+            "charStart": 105,
+            "charEnd": 115,
+            "strong": "H2713",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.48",
+      "ref": "7:48",
+      "sv": "Ook maakte Salomo al de vaten, die voor het huis des HEEREN waren; het gouden altaar, en de gouden tafel, op dewelke de toonbroden waren;",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "Solomon",
+          "s": "H8010"
+        },
+        {
+          "t": "made",
+          "s": "H6213"
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "vessels",
+          "s": "H3627"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "pertained",
+          "s": null
+        },
+        {
+          "t": "unto",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "house",
+          "s": "H1004"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "LORD:",
+          "s": "H3068"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "altar",
+          "s": "H4196"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "gold,",
+          "s": "H2091"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "table",
+          "s": "H7979"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "gold,",
+          "s": "H2091"
+        },
+        {
+          "t": "whereupon",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "shewbread",
+          "s": "H3899"
+        },
+        {
+          "t": "was,",
+          "s": null
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "maakte",
+            "charStart": 4,
+            "charEnd": 10,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Salomo",
+            "charStart": 11,
+            "charEnd": 17,
+            "strong": "H8010",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "al",
+            "charStart": 18,
+            "charEnd": 20,
+            "strong": "H3605",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vaten",
+            "charStart": 24,
+            "charEnd": 29,
+            "strong": "H3627",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 31,
+            "charEnd": 34,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "huis",
+            "charStart": 44,
+            "charEnd": 48,
+            "strong": "H1004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "HEEREN",
+            "charStart": 53,
+            "charEnd": 59,
+            "strong": "H3068",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gouden",
+            "charStart": 71,
+            "charEnd": 77,
+            "strong": "H2091",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "altaar",
+            "charStart": 78,
+            "charEnd": 84,
+            "strong": "H4196",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gouden",
+            "charStart": 92,
+            "charEnd": 98,
+            "strong": "H2091",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tafel",
+            "charStart": 99,
+            "charEnd": 104,
+            "strong": "H7979",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "op",
+            "charStart": 106,
+            "charEnd": 108,
+            "strong": "H5921",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dewelke",
+            "charStart": 109,
+            "charEnd": 116,
+            "strong": "H834",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "toonbroden",
+            "charStart": 120,
+            "charEnd": 130,
+            "strong": "H3899",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.49",
+      "ref": "7:49",
+      "sv": "En de kandelaren, vijf aan de rechterhand, en vijf aan de linkerhand, voor de aanspraakplaats, van gesloten goud; en de bloemen, en de lampen, en de snuiters van goud;",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "candlesticks",
+          "s": "H4501"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "pure",
+          "s": "H5462"
+        },
+        {
+          "t": "gold,",
+          "s": "H2091"
+        },
+        {
+          "t": "five",
+          "s": "H2568"
+        },
+        {
+          "t": "on",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "right",
+          "s": "H3225"
+        },
+        {
+          "t": "side,",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "five",
+          "s": "H2568"
+        },
+        {
+          "t": "on",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "left,",
+          "s": "H8040"
+        },
+        {
+          "t": "before",
+          "s": "H6440"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "oracle,",
+          "s": "H1687"
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "flowers,",
+          "s": "H6525"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "lamps,",
+          "s": "H5216"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "tongs",
+          "s": "H4457"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "gold,",
+          "s": "H2091"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "kandelaren",
+            "charStart": 6,
+            "charEnd": 16,
+            "strong": "H4501",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vijf",
+            "charStart": 18,
+            "charEnd": 22,
+            "strong": "H2568",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "aan",
+            "charStart": 23,
+            "charEnd": 26,
+            "strong": "H4480",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "rechterhand",
+            "charStart": 30,
+            "charEnd": 41,
+            "strong": "H3225",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vijf",
+            "charStart": 46,
+            "charEnd": 50,
+            "strong": "H2568",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "aan",
+            "charStart": 51,
+            "charEnd": 54,
+            "strong": "H4480",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "linkerhand",
+            "charStart": 58,
+            "charEnd": 68,
+            "strong": "H8040",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "voor",
+            "charStart": 70,
+            "charEnd": 74,
+            "strong": "H6440",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "aanspraakplaats",
+            "charStart": 78,
+            "charEnd": 93,
+            "strong": "H1687",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gesloten",
+            "charStart": 99,
+            "charEnd": 107,
+            "strong": "H5462",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "goud",
+            "charStart": 108,
+            "charEnd": 112,
+            "strong": "H2091",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bloemen",
+            "charStart": 120,
+            "charEnd": 127,
+            "strong": "H6525",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "lampen",
+            "charStart": 135,
+            "charEnd": 141,
+            "strong": "H5216",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "snuiters",
+            "charStart": 149,
+            "charEnd": 157,
+            "strong": "H4457",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "goud",
+            "charStart": 162,
+            "charEnd": 166,
+            "strong": "H2091",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "1Kgs.7.50",
+      "ref": "7:50",
+      "sv": "Mitsgaders de schalen, en de gaffelen, en de sprengbekkens, en de rookschalen, en de wierookvaten, van gesloten goud; daartoe de herren der deuren van het binnenste huis, van het heilige der heiligen, [en] der deuren van het huis des tempels, van goud.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "bowls,",
+          "s": "H5592"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "snuffers,",
+          "s": "H4212"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "basons,",
+          "s": "H4219"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "spoons,",
+          "s": "H3709"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "censers",
+          "s": "H4289"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "pure",
+          "s": "H5462"
+        },
+        {
+          "t": "gold;",
+          "s": "H2091"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "hinges",
+          "s": "H6596"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "gold,",
+          "s": "H2091"
+        },
+        {
+          "t": "both",
+          "s": null
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "doors",
+          "s": "H1817"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "inner",
+          "s": "H6442"
+        },
+        {
+          "t": "house,",
+          "s": "H1004"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "most",
+          "s": "H6944"
+        },
+        {
+          "t": "holy",
+          "s": "H6944"
+        },
+        {
+          "t": "place,",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "doors",
+          "s": "H1817"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "house,",
+          "s": "H1004"
+        },
+        {
+          "t": "to",
+          "s": null
+        },
+        {
+          "t": "wit,",
+          "s": null
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "temple.",
+          "s": "H1964"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "schalen",
+            "charStart": 14,
+            "charEnd": 21,
+            "strong": "H5592",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gaffelen",
+            "charStart": 29,
+            "charEnd": 37,
+            "strong": "H4212",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "sprengbekkens",
+            "charStart": 45,
+            "charEnd": 58,
+            "strong": "H4219",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "rookschalen",
+            "charStart": 66,
+            "charEnd": 77,
+            "strong": "H3709",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wierookvaten",
+            "charStart": 85,
+            "charEnd": 97,
+            "strong": "H4289",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gesloten",
+            "charStart": 103,
+            "charEnd": 111,
+            "strong": "H5462",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "goud",
+            "charStart": 112,
+            "charEnd": 116,
+            "strong": "H2091",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "herren",
+            "charStart": 129,
+            "charEnd": 135,
+            "strong": "H6596",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "deuren",
+            "charStart": 140,
+            "charEnd": 146,
+            "strong": "H1817",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "binnenste",
+            "charStart": 155,
+            "charEnd": 164,
+            "strong": "H6442",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "huis",
+            "charStart": 165,
+            "charEnd": 169,
+            "strong": "H1004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heilige",
+            "charStart": 179,
+            "charEnd": 186,
+            "strong": "H6944",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heiligen",
+            "charStart": 191,
+            "charEnd": 199,
+            "strong": "H6944",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "deuren",
+            "charStart": 210,
+            "charEnd": 216,
+            "strong": "H1817",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "huis",
+            "charStart": 225,
+            "charEnd": 229,
+            "strong": "H1004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tempels",
+            "charStart": 234,
+            "charEnd": 241,
+            "strong": "H1964",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "goud",
+            "charStart": 247,
+            "charEnd": 251,
+            "strong": "H2091",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    }
+  ],
+  "lexicon": {
+    "H6213": {
+      "strong": "H6213",
+      "language": "hebrew",
+      "lemma": "עָשָׂה",
+      "translit": "ʻâsâh",
+      "gloss_nl": "maken; doen; volbrengen; handelen; bereiden",
+      "gloss_en": "to do or make, in the broadest sense and widest application",
+      "usage_nl": [
+        "deed",
+        "gemaakt",
+        "maakte",
+        "doet",
+        "heb",
+        "doen",
+        "heeft",
+        "maken",
+        "bereiden",
+        "hebben",
+        "was",
+        "worden",
+        "deden",
+        "had",
+        "zult",
+        "geoefend",
+        "hebt",
+        "hadden",
+        "kan",
+        "deedt",
+        "maakt",
+        "doe",
+        "verkregen",
+        "verkrijgen",
+        "doende",
+        "ik",
+        "gedaan",
+        "houdt",
+        "houden",
+        "zal",
+        "voeren",
+        "voert",
+        "besnijden",
+        "verrichtte",
+        "hij",
+        "zij",
+        "gij",
+        "bereidden",
+        "maker"
+      ],
+      "usage_en": [
+        "did",
+        "made",
+        "doest",
+        "done",
+        "do",
+        "offer",
+        "make",
+        "sacrifice",
+        "doeth",
+        "ordained",
+        "offered",
+        "so",
+        "executed",
+        "didst",
+        "perform",
+        "shewing",
+        "keep",
+        "deal",
+        "gotten",
+        "get",
+        "doing",
+        "execute",
+        "wrought",
+        "observe",
+        "committed",
+        "commit",
+        "maketh",
+        "pare",
+        "about",
+        "shewed",
+        "dress",
+        "dressed",
+        "maker",
+        "accomplish",
+        "procured",
+        "advance",
+        "appoint",
+        "apt",
+        "be at",
+        "become",
+        "bear",
+        "bestow",
+        "bring forth",
+        "bruise",
+        "be busy",
+        "certainly",
+        "have the charge of",
+        "deal with",
+        "deck",
+        "displease",
+        "ready dress-ed",
+        "put in execute-ion",
+        "exercise",
+        "fashion",
+        "feast",
+        "fight- ing man",
+        "finish",
+        "fit",
+        "fly",
+        "follow",
+        "fulfill",
+        "furnish",
+        "gather",
+        "go about",
+        "govern",
+        "grant",
+        "great",
+        "hinder",
+        "hold a feast",
+        "indeed",
+        "be industrious",
+        "journey",
+        "labour",
+        "maintain",
+        "be meet",
+        "be occupied",
+        "officer",
+        "bring come to pass",
+        "pracise",
+        "prepare",
+        "procure",
+        "provide",
+        "put",
+        "requite",
+        "serve",
+        "set",
+        "shew",
+        "sin",
+        "spend",
+        "surely",
+        "take",
+        "thoroughly",
+        "trim",
+        "very",
+        "vex",
+        "be warr- ior",
+        "work-man",
+        "yield",
+        "use."
+      ]
+    },
+    "H2438": {
+      "strong": "H2438",
+      "language": "hebrew",
+      "lemma": "חִירָם",
+      "translit": "Chîyrâm",
+      "gloss_nl": null,
+      "gloss_en": "Chiram or Chirom, the name of two Tyrians",
+      "usage_nl": [],
+      "usage_en": [
+        "hiram",
+        "huram."
+      ]
+    },
+    "H3595": {
+      "strong": "H3595",
+      "language": "hebrew",
+      "lemma": "כִּיּוֹר",
+      "translit": "kîyôwr",
+      "gloss_nl": null,
+      "gloss_en": "properly, something round (as excavated or bored), i.e. a chafing-dish forcoals or a caldron forcooking; hence (from similarity of form) a washbowl; also (for the same reason) a pulpit or platform",
+      "usage_nl": [
+        "teile"
+      ],
+      "usage_en": [
+        "pan",
+        "hearth",
+        "laver",
+        "scaffold."
+      ]
+    },
+    "H3257": {
+      "strong": "H3257",
+      "language": "hebrew",
+      "lemma": "יָע",
+      "translit": "yâʻ",
+      "gloss_nl": null,
+      "gloss_en": "a shovel",
+      "usage_nl": [],
+      "usage_en": [
+        "shovel."
+      ]
+    },
+    "H4219": {
+      "strong": "H4219",
+      "language": "hebrew",
+      "lemma": "מִזְרָק",
+      "translit": "mizrâq",
+      "gloss_nl": null,
+      "gloss_en": "a bowl (as if for sprinkling)",
+      "usage_nl": [
+        "sprengbekkens"
+      ],
+      "usage_en": [
+        "bowls",
+        "bason",
+        "bowl."
+      ]
+    },
+    "H3615": {
+      "strong": "H3615",
+      "language": "hebrew",
+      "lemma": "כָּלָה",
+      "translit": "kâlâh",
+      "gloss_nl": null,
+      "gloss_en": "to end, whether intransitive (to cease, be finished, perish) or transitived (to complete, prepare, consume)",
+      "usage_nl": [
+        "was",
+        "hebben",
+        "afmaaien",
+        "heb",
+        "doen",
+        "verdoe",
+        "had",
+        "verschieten",
+        "verteren",
+        "omkomen",
+        "toegebracht"
+      ],
+      "usage_en": [
+        "spent",
+        "end",
+        "riddance",
+        "consumed",
+        "consume",
+        "spend",
+        "accomplish",
+        "cease",
+        "consume away",
+        "determine",
+        "destroy utterly",
+        "be when... were done",
+        "be an end of",
+        "expire",
+        "cause to fail",
+        "faint",
+        "finish",
+        "fulfil",
+        "fully",
+        "have",
+        "leave off",
+        "long",
+        "bring to pass",
+        "wholly reap",
+        "make clean riddance",
+        "quite take away",
+        "waste."
+      ]
+    },
+    "H3605": {
+      "strong": "H3605",
+      "language": "hebrew",
+      "lemma": "כֹּל",
+      "translit": "kôl",
+      "gloss_nl": null,
+      "gloss_en": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
+      "usage_nl": [
+        "al",
+        "alles",
+        "alle",
+        "iets",
+        "ganse",
+        "iemand",
+        "gans",
+        "altijd",
+        "allen",
+        "aller"
+      ],
+      "usage_en": [
+        "all",
+        "any",
+        "in all manner",
+        "ye",
+        "altogether",
+        "any manner",
+        "enough",
+        "every one",
+        "place",
+        "thing",
+        "howsoever",
+        "as many as",
+        "no- thing",
+        "ought",
+        "whatsoever",
+        "the whole",
+        "whoso-ever."
+      ]
+    },
+    "H4399": {
+      "strong": "H4399",
+      "language": "hebrew",
+      "lemma": "מְלָאכָה",
+      "translit": "mᵉlâʼkâh",
+      "gloss_nl": null,
+      "gloss_en": "properly, deputyship, i.e. ministry; generally, employment (never servile) or work (abstractly or concretely); also property (as the result of labor)",
+      "usage_nl": [
+        "werk"
+      ],
+      "usage_en": [
+        "work",
+        "business",
+        "cattle",
+        "industrious",
+        "occupation",
+        "-pied",
+        "officer",
+        "thing made",
+        "use",
+        "manner of work-man",
+        "-manship."
+      ]
+    },
+    "H834": {
+      "strong": "H834",
+      "language": "hebrew",
+      "lemma": "אֲשֶׁר",
+      "translit": "ʼăsher",
+      "gloss_nl": null,
+      "gloss_en": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
+      "usage_nl": [
+        "als",
+        "dien",
+        "wat",
+        "plaatse",
+        "die",
+        "waarin",
+        "dat",
+        "waarop",
+        "ter",
+        "hetwelk",
+        "waar",
+        "wiens",
+        "welke",
+        "wanneer",
+        "waarmede",
+        "wie",
+        "dewelke"
+      ],
+      "usage_en": [
+        "because",
+        "that",
+        "as",
+        "wherein",
+        "which",
+        "whereas",
+        "whither",
+        "if",
+        "after",
+        "alike",
+        "as soon as",
+        "every",
+        "for",
+        "forasmuch",
+        "from whence",
+        "how-soever",
+        "so that thing which",
+        "though",
+        "until",
+        "whatsoever",
+        "when",
+        "where -as",
+        "-in",
+        "-of",
+        "-on",
+        "-soever",
+        "-with",
+        "whilst",
+        "whither-soever",
+        "who-m",
+        "-se. as it is indeclinable",
+        "it is often accompanied by the personal pronoun expletively",
+        "used to show the connection."
+      ]
+    },
+    "H4428": {
+      "strong": "H4428",
+      "language": "hebrew",
+      "lemma": "מֶלֶךְ",
+      "translit": "melek",
+      "gloss_nl": "koning; vorst; alleenheerser",
+      "gloss_en": "a king",
+      "usage_nl": [
+        "koningen",
+        "koning",
+        "konings"
+      ],
+      "usage_en": [
+        "kings",
+        "king",
+        "king's",
+        "royal."
+      ]
+    },
+    "H8010": {
+      "strong": "H8010",
+      "language": "hebrew",
+      "lemma": "שְׁלֹמֹה",
+      "translit": "Shᵉlômôh",
+      "gloss_nl": null,
+      "gloss_en": "Shelomah, David's successor",
+      "usage_nl": [],
+      "usage_en": [
+        "solomon."
+      ]
+    },
+    "H1004": {
+      "strong": "H1004",
+      "language": "hebrew",
+      "lemma": "בַּיִת",
+      "translit": "bayith",
+      "gloss_nl": "huis; woning; familie; geslacht; tempel",
+      "gloss_en": "a house (in the greatest variation of applications, especially family, etc.)",
+      "usage_nl": [
+        "binnen",
+        "huis",
+        "huize",
+        "huizen",
+        "diensthuis",
+        "huisgezinnen",
+        "huizes",
+        "wijdte"
+      ],
+      "usage_en": [
+        "within",
+        "house",
+        "household",
+        "houses",
+        "households",
+        "home",
+        "contain",
+        "homeborn",
+        "court",
+        "daughter",
+        "door",
+        "dungeon",
+        "family",
+        "forth of",
+        "great as would contain",
+        "hangings",
+        "winter house-hold",
+        "inside-ward",
+        "palace",
+        "place",
+        "prison",
+        "steward",
+        "tablet",
+        "temple",
+        "web",
+        "within-out."
+      ]
+    },
+    "H3068": {
+      "strong": "H3068",
+      "language": "hebrew",
+      "lemma": "יְהֹוָה",
+      "translit": "Yᵉhôvâh",
+      "gloss_nl": "HEERE; de Eeuwige; de Eigennaam van God (JHWH / Yahweh)",
+      "gloss_en": "Jehovah, Jewish national name of God",
+      "usage_nl": [
+        "heere",
+        "heeren",
+        "god",
+        "hij"
+      ],
+      "usage_en": [
+        "lord",
+        "lord's",
+        "jehovah",
+        "the lord. compare h3050 יָהּ",
+        "h3069 יְהֹוִה."
+      ]
+    },
+    "H8147": {
+      "strong": "H8147",
+      "language": "hebrew",
+      "lemma": "שְׁנַיִם",
+      "translit": "shᵉnayim",
+      "gloss_nl": null,
+      "gloss_en": "two; also (as ordinal) twofold",
+      "usage_nl": [
+        "beiden",
+        "twee",
+        "beide",
+        "twaalf",
+        "dubbele",
+        "twaalfde"
+      ],
+      "usage_en": [
+        "them",
+        "two",
+        "both",
+        "twelve",
+        "double",
+        "twelfth",
+        "couple",
+        "second",
+        "twain",
+        "twenty sixscore thousand",
+        "twice",
+        "two."
+      ]
+    },
+    "H5982": {
+      "strong": "H5982",
+      "language": "hebrew",
+      "lemma": "עַמּוּד",
+      "translit": "ʻammûwd",
+      "gloss_nl": null,
+      "gloss_en": "a column (as standing); also a stand, i.e. platform",
+      "usage_nl": [
+        "wolkkolom"
+      ],
+      "usage_en": [
+        "pillar",
+        "apiece",
+        "pillar."
+      ]
+    },
+    "H1543": {
+      "strong": "H1543",
+      "language": "hebrew",
+      "lemma": "גֻּלָּה",
+      "translit": "gullâh",
+      "gloss_nl": null,
+      "gloss_en": "a fountain, bowl or globe (all as round)",
+      "usage_nl": [],
+      "usage_en": [
+        "bowl",
+        "pommel",
+        "spring."
+      ]
+    },
+    "H3805": {
+      "strong": "H3805",
+      "language": "hebrew",
+      "lemma": "כֹתֶרֶת",
+      "translit": "kôthereth",
+      "gloss_nl": null,
+      "gloss_en": "the capital of a column",
+      "usage_nl": [],
+      "usage_en": [
+        "chapiter."
+      ]
+    },
+    "H5921": {
+      "strong": "H5921",
+      "language": "hebrew",
+      "lemma": "עַל",
+      "translit": "ʻal",
+      "gloss_nl": null,
+      "gloss_en": "above, over, upon, or against (yet always in this last relation with a downward aspect) in a great variety of applications",
+      "usage_nl": [
+        "ter",
+        "over",
+        "op",
+        "daarom",
+        "boven",
+        "uit",
+        "bij",
+        "tot",
+        "in",
+        "daarop",
+        "hofmeester",
+        "waarheen",
+        "lang",
+        "tegen",
+        "voor"
+      ],
+      "usage_en": [
+        "beside",
+        "of",
+        "long",
+        "above",
+        "according to-ly",
+        "after",
+        "as against",
+        "among",
+        "and",
+        "as",
+        "at",
+        "because of",
+        "beside the rest of",
+        "between",
+        "beyond the time",
+        "both and",
+        "by reason of",
+        "had the charge of",
+        "concerning for",
+        "in that",
+        "forth",
+        "out of",
+        "from off",
+        "up- on",
+        "over",
+        "than",
+        "through-out",
+        "to",
+        "touching",
+        "with."
+      ]
+    },
+    "H7218": {
+      "strong": "H7218",
+      "language": "hebrew",
+      "lemma": "רֹאשׁ",
+      "translit": "rôʼsh",
+      "gloss_nl": null,
+      "gloss_en": "the head (as most easily shaken), whether literal or figurative (in many applications, of place, time, rank, itc.)",
+      "usage_nl": [
+        "hoofd",
+        "hoofden",
+        "som",
+        "beginselen",
+        "hoogte",
+        "spits",
+        "voornaamste",
+        "hoogten",
+        "beginne",
+        "vooraan"
+      ],
+      "usage_en": [
+        "head",
+        "heads",
+        "sum",
+        "beginnings",
+        "chief",
+        "rulers",
+        "top",
+        "lead",
+        "captains",
+        "beginning",
+        "things",
+        "band",
+        "captain",
+        "chapiter",
+        "chief-est place",
+        "man",
+        "company",
+        "end",
+        "every man",
+        "excellent",
+        "first",
+        "forefront",
+        "be-head",
+        "height",
+        "on high-est part",
+        "priest",
+        "poor",
+        "principal",
+        "ruler",
+        "top."
+      ]
+    },
+    "H7639": {
+      "strong": "H7639",
+      "language": "hebrew",
+      "lemma": "שְׂבָכָה",
+      "translit": "sᵉbâkâh",
+      "gloss_nl": null,
+      "gloss_en": "a net-work, i.e. (in hunting) a snare, (in architecture) a ballustrade; also a reticulated ornament to apillar",
+      "usage_nl": [],
+      "usage_en": [
+        "checker",
+        "lattice",
+        "network",
+        "snare",
+        "wreath-enwork."
+      ]
+    },
+    "H3680": {
+      "strong": "H3680",
+      "language": "hebrew",
+      "lemma": "כָּסָה",
+      "translit": "kâçâh",
+      "gloss_nl": null,
+      "gloss_en": "properly, to plump, i.e. fill up hollows; by implication, to cover (for clothing or secrecy)",
+      "usage_nl": [
+        "bedekke",
+        "verbergen",
+        "bedekt",
+        "bedekken",
+        "bedek",
+        "dekt",
+        "overdekt"
+      ],
+      "usage_en": [
+        "cover",
+        "conceal",
+        "coverest",
+        "covered",
+        "covereth",
+        "clad self",
+        "close",
+        "clothe",
+        "cover self",
+        "flee to hide",
+        "overwhelm. compare h3780 כָּשָׂה."
+      ]
+    },
+    "H702": {
+      "strong": "H702",
+      "language": "hebrew",
+      "lemma": "אַרְבַּע",
+      "translit": "ʼarbaʻ",
+      "gloss_nl": null,
+      "gloss_en": "four",
+      "usage_nl": [
+        "veertienden",
+        "vier",
+        "vierhonderd",
+        "veertien"
+      ],
+      "usage_en": [
+        "fourteenth",
+        "four",
+        "fourteen",
+        "four."
+      ]
+    },
+    "H7416": {
+      "strong": "H7416",
+      "language": "hebrew",
+      "lemma": "רִמּוֹן",
+      "translit": "rimmôwn",
+      "gloss_nl": null,
+      "gloss_en": "a pomegranate, the tree (from its upright growth) or the fruit (also an artificial ornament)",
+      "usage_nl": [
+        "granaatappelen"
+      ],
+      "usage_en": [
+        "pomegranates",
+        "pomegranate."
+      ]
+    },
+    "H2905": {
+      "strong": "H2905",
+      "language": "hebrew",
+      "lemma": "טוּר",
+      "translit": "ṭûwr",
+      "gloss_nl": null,
+      "gloss_en": "a row; hence, a wall",
+      "usage_nl": [],
+      "usage_en": [
+        "row."
+      ]
+    },
+    "H259": {
+      "strong": "H259",
+      "language": "hebrew",
+      "lemma": "אֶחָד",
+      "translit": "ʼechâd",
+      "gloss_nl": null,
+      "gloss_en": "properly, united, i.e. one; or (as an ordinal) first",
+      "usage_nl": [
+        "een",
+        "eenmaal",
+        "eersten",
+        "ene",
+        "enen",
+        "enig",
+        "elf",
+        "enigen",
+        "enige",
+        "anderen",
+        "alleen"
+      ],
+      "usage_en": [
+        "one",
+        "other",
+        "once",
+        "first",
+        "every",
+        "each",
+        "any",
+        "eleven",
+        "another",
+        "certain",
+        "a",
+        "alone",
+        "alike",
+        "altogether",
+        "and",
+        "any-thing",
+        "apiece",
+        "a certain",
+        "dai- ly",
+        "each one",
+        "few",
+        "highway",
+        "a man",
+        "only",
+        "some",
+        "together"
+      ]
+    },
+    "H6440": {
+      "strong": "H6440",
+      "language": "hebrew",
+      "lemma": "פָּנִים",
+      "translit": "pânîym",
+      "gloss_nl": "aangezicht; voorzijde; tegenwoordigheid; gelaat",
+      "gloss_en": "the face (as the part that turns); used in a great variety of applications (literally and figuratively); also (with prepositional prefix) as a preposition (before, etc.)",
+      "usage_nl": [
+        "aangezicht",
+        "voor",
+        "vanwege",
+        "van",
+        "tegen",
+        "voren",
+        "voorstelde",
+        "aardbodem",
+        "over",
+        "u",
+        "tegenwoordigheid",
+        "tegenover",
+        "aangezichten",
+        "henen",
+        "aangezichts",
+        "toorn"
+      ],
+      "usage_en": [
+        "before",
+        "presence",
+        "because",
+        "persons",
+        "face",
+        "past",
+        "beforetime",
+        "time",
+        "nations",
+        "thee",
+        "us",
+        "sight",
+        "reason",
+        "from",
+        "at",
+        "of",
+        "them",
+        "upon",
+        "siege",
+        "countenance",
+        "person",
+        "against",
+        "for",
+        "faces",
+        "anger",
+        "accept",
+        "a-be- fore-time",
+        "as long as",
+        "battle",
+        "because of",
+        "beseech",
+        "edge",
+        "employ",
+        "endure",
+        "enquire",
+        "favour",
+        "fear of",
+        "forefront-part",
+        "form-er time",
+        "-ward",
+        "front",
+        "heaviness",
+        "him-self",
+        "honourable",
+        "impudent",
+        "in",
+        "it",
+        "look-eth -s",
+        "me",
+        "meet",
+        "more than",
+        "mouth",
+        "off",
+        "of old time",
+        "on",
+        "open",
+        "out of",
+        "over against",
+        "the partial",
+        "please",
+        "propect",
+        "was purposed",
+        "by reason of",
+        "regard",
+        "right forth",
+        "serve",
+        "shewbread",
+        "state",
+        "straight",
+        "street",
+        "them-selves",
+        "through -out",
+        "till",
+        "time-s past",
+        "un- to-ward",
+        "upside down",
+        "with-in",
+        "-stand",
+        "ye",
+        "you."
+      ]
+    },
+    "H3967": {
+      "strong": "H3967",
+      "language": "hebrew",
+      "lemma": "מֵאָה",
+      "translit": "mêʼâh",
+      "gloss_nl": null,
+      "gloss_en": "a hundred; also as a multiplicative and a fraction",
+      "usage_nl": [
+        "honderd",
+        "tweehonderd",
+        "honderden"
+      ],
+      "usage_en": [
+        "hundred",
+        "hundreds",
+        "hundred-fold",
+        "-th",
+        "sixscore."
+      ]
+    },
+    "H6235": {
+      "strong": "H6235",
+      "language": "hebrew",
+      "lemma": "עֶשֶׂר",
+      "translit": "ʻeser",
+      "gloss_nl": null,
+      "gloss_en": "ten (as an accumulation to the extent of the digits)",
+      "usage_nl": [
+        "tien",
+        "tienen"
+      ],
+      "usage_en": [
+        "ten",
+        "tens",
+        "fif-",
+        "seven- teen."
+      ]
+    },
+    "H4350": {
+      "strong": "H4350",
+      "language": "hebrew",
+      "lemma": "מְכוֹנָה",
+      "translit": "mᵉkôwnâh",
+      "gloss_nl": null,
+      "gloss_en": "a pedestal, also a spot",
+      "usage_nl": [],
+      "usage_en": [
+        "base."
+      ]
+    },
+    "H3220": {
+      "strong": "H3220",
+      "language": "hebrew",
+      "lemma": "יָם",
+      "translit": "yâm",
+      "gloss_nl": null,
+      "gloss_en": "a sea (as breaking in noisy surf) or large body of water; specifically (with the article), the Mediterranean Sea; sometimes a large river, or an artifical basin; locally, the west, or (rarely) the south",
+      "usage_nl": [
+        "zee",
+        "westen",
+        "zeeen"
+      ],
+      "usage_en": [
+        "sea",
+        "western",
+        "west",
+        "westward",
+        "seas",
+        "sea -faring man",
+        "-shore",
+        "south",
+        "west -ern",
+        "side",
+        "-ward."
+      ]
+    },
+    "H1241": {
+      "strong": "H1241",
+      "language": "hebrew",
+      "lemma": "בָּקָר",
+      "translit": "bâqâr",
+      "gloss_nl": "rund; runderen; vee",
+      "gloss_en": "beef cattle or an animal of the ox family of either gender (as used for plowing); collectively, a herd",
+      "usage_nl": [
+        "runderen",
+        "rund",
+        "jonge",
+        "jongen",
+        "koeien"
+      ],
+      "usage_en": [
+        "oxen",
+        "beeves",
+        "young",
+        "herds",
+        "herd",
+        "heifer",
+        "kine",
+        "beeve",
+        "bull -ock",
+        "calf",
+        "cow",
+        "great cattle",
+        "ox."
+      ]
+    },
+    "H8478": {
+      "strong": "H8478",
+      "language": "hebrew",
+      "lemma": "תַּחַת",
+      "translit": "tachath",
+      "gloss_nl": null,
+      "gloss_en": "the bottom (as depressed); only adverbially, below (often with prepositional prefix underneath), in lieu of, etc.",
+      "usage_nl": [
+        "onder",
+        "voor",
+        "plaats",
+        "dat"
+      ],
+      "usage_en": [
+        "beneath",
+        "whereas",
+        "under",
+        "as",
+        "flat",
+        "in-stead",
+        "same place where...is",
+        "room",
+        "for...sake",
+        "stead of",
+        "unto",
+        "when...was mine",
+        "where- fore",
+        "with."
+      ]
+    },
+    "H5518": {
+      "strong": "H5518",
+      "language": "hebrew",
+      "lemma": "סִיר",
+      "translit": "çîyr",
+      "gloss_nl": null,
+      "gloss_en": "a pot; also a thorn (as springing up rapidly); by implication, a hook",
+      "usage_nl": [
+        "potten"
+      ],
+      "usage_en": [
+        "pots",
+        "pot",
+        "caldron",
+        "fishhook",
+        "pan",
+        "wash-pot",
+        "thorn."
+      ]
+    },
+    "H428": {
+      "strong": "H428",
+      "language": "hebrew",
+      "lemma": "אֵלֶּה",
+      "translit": "ʼêl-leh",
+      "gloss_nl": null,
+      "gloss_en": "these or those",
+      "usage_nl": [
+        "die",
+        "dezer",
+        "zulks",
+        "dit",
+        "deze"
+      ],
+      "usage_en": [
+        "us",
+        "so",
+        "things",
+        "an-the other; one sort",
+        "some",
+        "such",
+        "them",
+        "these same",
+        "they",
+        "this",
+        "those",
+        "thus",
+        "which",
+        "who-m."
+      ]
+    },
+    "H3627": {
+      "strong": "H3627",
+      "language": "hebrew",
+      "lemma": "כְּלִי",
+      "translit": "kᵉlîy",
+      "gloss_nl": null,
+      "gloss_en": "something prepared, i.e. any apparatus (as an implement, utensil, dress, vessel or weapon)",
+      "usage_nl": [
+        "vaten",
+        "gereedschap",
+        "vat",
+        "instrument",
+        "krijgsgereedschap",
+        "kleed"
+      ],
+      "usage_en": [
+        "instruments",
+        "made",
+        "jewels",
+        "instrument",
+        "weapon",
+        "thing",
+        "weapons",
+        "pertaineth",
+        "vessel",
+        "vessels",
+        "armour-bearer",
+        "artillery",
+        "bag",
+        "carriage",
+        "furnish",
+        "furniture",
+        "jewel",
+        "that is made of",
+        "one from another",
+        "that which pertaineth",
+        "pot",
+        "psaltery",
+        "sack",
+        "stuff",
+        "tool",
+        "ware",
+        "whatsoever."
+      ]
+    },
+    "H4178": {
+      "strong": "H4178",
+      "language": "hebrew",
+      "lemma": "מוֹרָט",
+      "translit": "môwrâṭ",
+      "gloss_nl": null,
+      "gloss_en": "obstinate, i.e. independent",
+      "usage_nl": [],
+      "usage_en": [
+        "peeled."
+      ]
+    },
+    "H5178": {
+      "strong": "H5178",
+      "language": "hebrew",
+      "lemma": "נְחֹשֶׁת",
+      "translit": "nᵉchôsheth",
+      "gloss_nl": null,
+      "gloss_en": "copper, hence, something made of that metal, i.e. coin, a fetter; figuratively, base (as compared with gold or silver)",
+      "usage_nl": [
+        "koper"
+      ],
+      "usage_en": [
+        "brass",
+        "brasen",
+        "chain",
+        "copper",
+        "fetter of brass",
+        "filthiness",
+        "steel."
+      ]
+    },
+    "H3603": {
+      "strong": "H3603",
+      "language": "hebrew",
+      "lemma": "כִּכָּר",
+      "translit": "kikkâr",
+      "gloss_nl": null,
+      "gloss_en": "a circle, i.e. (by implication) a circumjacent tract or region, especially the Ghor or valley of the Jordan; also a (round) loaf; also a talent (or large [round] coin)",
+      "usage_nl": [
+        "veld",
+        "bolle"
+      ],
+      "usage_en": [
+        "plain",
+        "morsel",
+        "loaf",
+        "piece",
+        "talent."
+      ]
+    },
+    "H3383": {
+      "strong": "H3383",
+      "language": "hebrew",
+      "lemma": "יַרְדֵּן",
+      "translit": "Yardên",
+      "gloss_nl": null,
+      "gloss_en": "Jarden, the principal river of Palestine",
+      "usage_nl": [
+        "jordaan"
+      ],
+      "usage_en": [
+        "jordan",
+        "jordan."
+      ]
+    },
+    "H3332": {
+      "strong": "H3332",
+      "language": "hebrew",
+      "lemma": "יָצַק",
+      "translit": "yâtsaq",
+      "gloss_nl": null,
+      "gloss_en": "properly, to pour out (transitive or intransitive); by implication, to melt or cast as metal; by extension, to place firmly, to stiffen or grow hard",
+      "usage_nl": [
+        "giet"
+      ],
+      "usage_en": [
+        "pour",
+        "cast",
+        "cleave fast",
+        "be as firm",
+        "grow",
+        "be hard",
+        "lay out",
+        "molten",
+        "overflow",
+        "pour out",
+        "run out",
+        "set down",
+        "stedfast."
+      ]
+    },
+    "H4568": {
+      "strong": "H4568",
+      "language": "hebrew",
+      "lemma": "מַעֲבֶה",
+      "translit": "maʻăbeh",
+      "gloss_nl": null,
+      "gloss_en": "properly, compact (part of soil), i.e. loam",
+      "usage_nl": [],
+      "usage_en": [
+        "clay."
+      ]
+    },
+    "H127": {
+      "strong": "H127",
+      "language": "hebrew",
+      "lemma": "אֲדָמָה",
+      "translit": "ʼădâmâh",
+      "gloss_nl": null,
+      "gloss_en": "soil (from its general redness)",
+      "usage_nl": [
+        "land",
+        "aardbodem",
+        "lands",
+        "aardrijk"
+      ],
+      "usage_en": [
+        "land",
+        "earth",
+        "ground",
+        "country",
+        "husband-man -ry",
+        "land."
+      ]
+    },
+    "H996": {
+      "strong": "H996",
+      "language": "hebrew",
+      "lemma": "בֵּין",
+      "translit": "bêyn",
+      "gloss_nl": null,
+      "gloss_en": "between (repeated before each noun, often with other particles); also as a conjunction, either...or",
+      "usage_nl": [
+        "tussen"
+      ],
+      "usage_en": [
+        "among",
+        "asunder",
+        "at",
+        "between -twixt...and",
+        "from the widest",
+        "in",
+        "out of",
+        "whether it be...or",
+        "within."
+      ]
+    },
+    "H5523": {
+      "strong": "H5523",
+      "language": "hebrew",
+      "lemma": "סֻכּוֹת",
+      "translit": "Çukkôwth",
+      "gloss_nl": null,
+      "gloss_en": "Succoth, the name of a place in Egypt and of three in Palestine",
+      "usage_nl": [
+        "sukkoth"
+      ],
+      "usage_en": [
+        "succoth",
+        "succoth."
+      ]
+    },
+    "H6891": {
+      "strong": "H6891",
+      "language": "hebrew",
+      "lemma": "צָרְתָן",
+      "translit": "Tsârᵉthân",
+      "gloss_nl": null,
+      "gloss_en": "Tsarethan, a place in Palestine",
+      "usage_nl": [],
+      "usage_en": [
+        "zarthan. q"
+      ]
+    },
+    "H3240": {
+      "strong": "H3240",
+      "language": "hebrew",
+      "lemma": "יָנַח",
+      "translit": "yânach",
+      "gloss_nl": null,
+      "gloss_en": "to deposit; by implication, to allow to stay",
+      "usage_nl": [
+        "laten",
+        "wegleggen",
+        "nederzetten",
+        "liet"
+      ],
+      "usage_en": [
+        "leave",
+        "up",
+        "down",
+        "set",
+        "left",
+        "bestow",
+        "cast down",
+        "lay down",
+        "leave off",
+        "let alone remain",
+        "pacify",
+        "place",
+        "put",
+        "set down",
+        "suffer",
+        "withdraw",
+        "withhold. the hiphil forms with the dagesh are here referred to",
+        "in accordance with the older grammarians; but if any distinction of the kind is to be made",
+        "these should rather be referred to h5117 נוּחַ",
+        "and the others here."
+      ]
+    },
+    "H4480": {
+      "strong": "H4480",
+      "language": "hebrew",
+      "lemma": "מִן",
+      "translit": "min",
+      "gloss_nl": null,
+      "gloss_en": "properly, a part of; hence (prepositionally), from or out of in many senses",
+      "usage_nl": [
+        "van",
+        "tegenover",
+        "uit",
+        "niet",
+        "dan",
+        "geen",
+        "voor",
+        "tegen",
+        "in"
+      ],
+      "usage_en": [
+        "in",
+        "sheep",
+        "from",
+        "not",
+        "above",
+        "after",
+        "among",
+        "at",
+        "because of",
+        "by reason of",
+        "from among",
+        "neither",
+        "nor",
+        "out of",
+        "over",
+        "since",
+        "then",
+        "through",
+        "whether",
+        "with."
+      ]
+    },
+    "H3966": {
+      "strong": "H3966",
+      "language": "hebrew",
+      "lemma": "מְאֹד",
+      "translit": "mᵉʼôd",
+      "gloss_nl": null,
+      "gloss_en": "properly, vehemence, i.e. (with or without preposition) vehemently; by implication, wholly, speedily, etc. (often with other words as an intensive or superlative; especially when repeated)",
+      "usage_nl": [
+        "zeer",
+        "veel",
+        "wel",
+        "vermogen",
+        "naarstiglijk",
+        "grote"
+      ],
+      "usage_en": [
+        "very",
+        "good",
+        "great",
+        "diligently",
+        "mightily",
+        "might",
+        "greatly",
+        "much",
+        "especially",
+        "exceeding-ly",
+        "far",
+        "fast",
+        "great-ly",
+        "louder and louder",
+        "might-ily",
+        "-y",
+        "so much",
+        "quickly",
+        "so sore",
+        "utterly",
+        "very much",
+        "sore",
+        "well."
+      ]
+    },
+    "H7230": {
+      "strong": "H7230",
+      "language": "hebrew",
+      "lemma": "רֹב",
+      "translit": "rôb",
+      "gloss_nl": null,
+      "gloss_en": "abundance (in any respect)",
+      "usage_nl": [
+        "menigte",
+        "veelheid",
+        "grootheid",
+        "grote"
+      ],
+      "usage_en": [
+        "multitude",
+        "more",
+        "abundance",
+        "greatness",
+        "abundance-antly",
+        "all",
+        "common sort",
+        "excellent",
+        "great-ly",
+        "-ness",
+        "number",
+        "huge",
+        "be increased",
+        "long",
+        "many",
+        "more in number",
+        "most",
+        "much",
+        "plenty-ifully",
+        "very age."
+      ]
+    },
+    "H4948": {
+      "strong": "H4948",
+      "language": "hebrew",
+      "lemma": "מִשְׁקָל",
+      "translit": "mishqâl",
+      "gloss_nl": null,
+      "gloss_en": "weight (numerically estimated); hence, weighing (the act)",
+      "usage_nl": [],
+      "usage_en": [
+        "full weight."
+      ]
+    },
+    "H3808": {
+      "strong": "H3808",
+      "language": "hebrew",
+      "lemma": "לֹא",
+      "translit": "lôʼ",
+      "gloss_nl": null,
+      "gloss_en": "not (the simple or abs. negation); by implication, no; often used with other particles",
+      "usage_nl": [
+        "niet",
+        "zonder",
+        "geen",
+        "ware",
+        "neen",
+        "noch",
+        "genen",
+        "zijn",
+        "niets"
+      ],
+      "usage_en": [
+        "neither",
+        "without",
+        "not",
+        "except",
+        "ignorant",
+        "before",
+        "or else",
+        "ere",
+        "ig-norant",
+        "much",
+        "less",
+        "nay",
+        "never",
+        "no-ne",
+        "-r",
+        "-thing",
+        "as though...",
+        "can-",
+        "for not out of",
+        "of nought",
+        "otherwise",
+        "out of",
+        "surely",
+        "as truly as",
+        "of a truth",
+        "verily",
+        "for want",
+        "whether",
+        "without."
+      ]
+    },
+    "H2713": {
+      "strong": "H2713",
+      "language": "hebrew",
+      "lemma": "חָקַר",
+      "translit": "châqar",
+      "gloss_nl": null,
+      "gloss_en": "properly, to penetrate; hence, to examine intimately",
+      "usage_nl": [
+        "naspeuren"
+      ],
+      "usage_en": [
+        "search",
+        "find out",
+        "make search out",
+        "seek out",
+        "sound",
+        "try."
+      ]
+    },
+    "H2091": {
+      "strong": "H2091",
+      "language": "hebrew",
+      "lemma": "זָהָב",
+      "translit": "zâhâb",
+      "gloss_nl": null,
+      "gloss_en": "gold, figuratively, something gold-colored (i.e. yellow), as oil, a clear sky",
+      "usage_nl": [
+        "goud",
+        "gouden"
+      ],
+      "usage_en": [
+        "gold",
+        "gold-en",
+        "fair weather."
+      ]
+    },
+    "H4196": {
+      "strong": "H4196",
+      "language": "hebrew",
+      "lemma": "מִזְבֵּחַ",
+      "translit": "mizbêach",
+      "gloss_nl": null,
+      "gloss_en": "an altar",
+      "usage_nl": [
+        "altaar",
+        "altaars",
+        "altaren"
+      ],
+      "usage_en": [
+        "altar",
+        "altars",
+        "altar."
+      ]
+    },
+    "H7979": {
+      "strong": "H7979",
+      "language": "hebrew",
+      "lemma": "שֻׁלְחָן",
+      "translit": "shulchân",
+      "gloss_nl": null,
+      "gloss_en": "a table (as spread out); by implication, a meal",
+      "usage_nl": [
+        "tafel"
+      ],
+      "usage_en": [
+        "table",
+        "table."
+      ]
+    },
+    "H3899": {
+      "strong": "H3899",
+      "language": "hebrew",
+      "lemma": "לֶחֶם",
+      "translit": "lechem",
+      "gloss_nl": null,
+      "gloss_en": "food (for man or beast), especially bread, or grain (for making it)",
+      "usage_nl": [
+        "brood",
+        "spijze",
+        "spijs",
+        "broods"
+      ],
+      "usage_en": [
+        "bread",
+        "food",
+        "meat",
+        "loaves",
+        "shew- bread",
+        "eat",
+        "fruit",
+        "loaf",
+        "victuals."
+      ]
+    },
+    "H4501": {
+      "strong": "H4501",
+      "language": "hebrew",
+      "lemma": "מְנוֹרָה",
+      "translit": "mᵉnôwrâh",
+      "gloss_nl": null,
+      "gloss_en": "a chandelier",
+      "usage_nl": [],
+      "usage_en": [
+        "candlestick."
+      ]
+    },
+    "H2568": {
+      "strong": "H2568",
+      "language": "hebrew",
+      "lemma": "חָמֵשׁ",
+      "translit": "châmêsh",
+      "gloss_nl": null,
+      "gloss_en": "five",
+      "usage_nl": [
+        "vijftienden",
+        "vijfhonderd",
+        "vijf"
+      ],
+      "usage_en": [
+        "fifteenth",
+        "five",
+        "fif-teen",
+        "fifth",
+        "five apiece."
+      ]
+    },
+    "H3225": {
+      "strong": "H3225",
+      "language": "hebrew",
+      "lemma": "יָמִין",
+      "translit": "yâmîyn",
+      "gloss_nl": null,
+      "gloss_en": "the right hand or side (leg, eye) of a person or other object (as the stronger and more dexterous); locally, the south",
+      "usage_nl": [
+        "rechter",
+        "rechterhand"
+      ],
+      "usage_en": [
+        "hand",
+        "left-handed",
+        "right hand",
+        "side",
+        "south."
+      ]
+    },
+    "H8040": {
+      "strong": "H8040",
+      "language": "hebrew",
+      "lemma": "שְׂמֹאול",
+      "translit": "sᵉmôʼwl",
+      "gloss_nl": null,
+      "gloss_en": "properly, dark (as enveloped), i.e. the north; hence (by orientation), the left hand",
+      "usage_nl": [
+        "linkerhand"
+      ],
+      "usage_en": [
+        "left",
+        "left hand",
+        "side."
+      ]
+    },
+    "H1687": {
+      "strong": "H1687",
+      "language": "hebrew",
+      "lemma": "דְּבִיר",
+      "translit": "dᵉbîyr",
+      "gloss_nl": null,
+      "gloss_en": "the shrine or innermost part of the sanctuary",
+      "usage_nl": [],
+      "usage_en": [
+        "oracle."
+      ]
+    },
+    "H5462": {
+      "strong": "H5462",
+      "language": "hebrew",
+      "lemma": "סָגַר",
+      "translit": "çâgar",
+      "gloss_nl": null,
+      "gloss_en": "to shut up; figuratively, to surrender",
+      "usage_nl": [
+        "overleveren",
+        "had",
+        "toegesloten",
+        "worden"
+      ],
+      "usage_en": [
+        "deliver",
+        "up",
+        "shut",
+        "close up",
+        "deliver up",
+        "give over up",
+        "inclose",
+        "pure",
+        "repair",
+        "shut in",
+        "self",
+        "out",
+        "up together",
+        "stop",
+        "straitly."
+      ]
+    },
+    "H6525": {
+      "strong": "H6525",
+      "language": "hebrew",
+      "lemma": "פֶּרַח",
+      "translit": "perach",
+      "gloss_nl": null,
+      "gloss_en": "a calyx (natural or artificial); generally, bloom",
+      "usage_nl": [],
+      "usage_en": [
+        "blossom",
+        "bud",
+        "flower."
+      ]
+    },
+    "H5216": {
+      "strong": "H5216",
+      "language": "hebrew",
+      "lemma": "נִיר",
+      "translit": "nîyr",
+      "gloss_nl": null,
+      "gloss_en": "a lamp (i.e. the burner) or light (literally or figuratively)",
+      "usage_nl": [],
+      "usage_en": [
+        "candle",
+        "lamp",
+        "light."
+      ]
+    },
+    "H4457": {
+      "strong": "H4457",
+      "language": "hebrew",
+      "lemma": "מֶלְקָח",
+      "translit": "melqâch",
+      "gloss_nl": null,
+      "gloss_en": "(only in dual) tweezers",
+      "usage_nl": [],
+      "usage_en": [
+        "snuffers",
+        "tongs."
+      ]
+    },
+    "H5592": {
+      "strong": "H5592",
+      "language": "hebrew",
+      "lemma": "סַף",
+      "translit": "çaph",
+      "gloss_nl": null,
+      "gloss_en": "a vestibule (as a limit); also a dish (for holding blood or wine)",
+      "usage_nl": [],
+      "usage_en": [
+        "bason",
+        "bowl",
+        "cup",
+        "door post",
+        "gate",
+        "post",
+        "threshold."
+      ]
+    },
+    "H4212": {
+      "strong": "H4212",
+      "language": "hebrew",
+      "lemma": "מְזַמְּרָה",
+      "translit": "mᵉzammᵉrâh",
+      "gloss_nl": null,
+      "gloss_en": "a tweezer (only in the plural)",
+      "usage_nl": [],
+      "usage_en": [
+        "snuffers."
+      ]
+    },
+    "H3709": {
+      "strong": "H3709",
+      "language": "hebrew",
+      "lemma": "כַּף",
+      "translit": "kaph",
+      "gloss_nl": null,
+      "gloss_en": "the hollow hand or palm (so of the paw of an animal, of the sole, and even of the bowl of a dish or sling, the handle of a bolt, the leaves of a palm-tree); figuratively, power",
+      "usage_nl": [
+        "palmtakken",
+        "voetzool",
+        "hand",
+        "handen",
+        "handpalmen",
+        "planten"
+      ],
+      "usage_en": [
+        "branches",
+        "soles",
+        "hand",
+        "sole",
+        "hands",
+        "branch",
+        "foot",
+        "hand-ful",
+        "-dle",
+        "-led",
+        "hollow",
+        "middle",
+        "palm",
+        "paw",
+        "power",
+        "spoon."
+      ]
+    },
+    "H4289": {
+      "strong": "H4289",
+      "language": "hebrew",
+      "lemma": "מַחְתָּה",
+      "translit": "machtâh",
+      "gloss_nl": null,
+      "gloss_en": "a pan for live coals",
+      "usage_nl": [
+        "wierookvat"
+      ],
+      "usage_en": [
+        "censer",
+        "firepan",
+        "snuffdish."
+      ]
+    },
+    "H6596": {
+      "strong": "H6596",
+      "language": "hebrew",
+      "lemma": "פֹּת",
+      "translit": "pôth",
+      "gloss_nl": null,
+      "gloss_en": "a hole, i.e. hinge or the female pudenda",
+      "usage_nl": [],
+      "usage_en": [
+        "hinge",
+        "secret participle"
+      ]
+    },
+    "H1817": {
+      "strong": "H1817",
+      "language": "hebrew",
+      "lemma": "דֶּלֶת",
+      "translit": "deleth",
+      "gloss_nl": null,
+      "gloss_en": "something swinging, i.e. the valve of adoor",
+      "usage_nl": [
+        "poorten",
+        "deur"
+      ],
+      "usage_en": [
+        "gates",
+        "door",
+        "doors",
+        "door two-leaved",
+        "gate",
+        "leaf",
+        "lid. psalm 141:3."
+      ]
+    },
+    "H6442": {
+      "strong": "H6442",
+      "language": "hebrew",
+      "lemma": "פְּנִימִי",
+      "translit": "pᵉnîymîy",
+      "gloss_nl": null,
+      "gloss_en": "interior",
+      "usage_nl": [],
+      "usage_en": [
+        "with- in-ner",
+        "-ward."
+      ]
+    },
+    "H6944": {
+      "strong": "H6944",
+      "language": "hebrew",
+      "lemma": "קֹדֶשׁ",
+      "translit": "qôdesh",
+      "gloss_nl": "heiligheid; afgezonderdheid; gewijd ding",
+      "gloss_en": "a sacred place or thing; rarely abstract, sanctity",
+      "usage_nl": [
+        "heilige",
+        "heiligen",
+        "dingen",
+        "heiligheid",
+        "heilig",
+        "heiligdom",
+        "heiligdoms"
+      ],
+      "usage_en": [
+        "holy",
+        "things",
+        "thing",
+        "saints",
+        "holiness",
+        "consecrated thing",
+        "dedicated thing",
+        "hallowed thing",
+        "most holy day",
+        "portion",
+        "saint",
+        "sanctuary."
+      ]
+    },
+    "H1964": {
+      "strong": "H1964",
+      "language": "hebrew",
+      "lemma": "הֵיכָל",
+      "translit": "hêykâl",
+      "gloss_nl": null,
+      "gloss_en": "a large public building, such as a palace or temple",
+      "usage_nl": [
+        "tempel"
+      ],
+      "usage_en": [
+        "temple",
+        "palace",
+        "temple."
+      ]
+    }
+  }
+}
