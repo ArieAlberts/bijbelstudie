@@ -1,0 +1,35 @@
+name: Fetch Vayigash Bible Cache
+# One-time snapshot of Gen.44:18-47:27 and Ezek.37:15-28 on this branch only.
+
+on:
+  push:
+    paths:
+      - ".github/workflows/fetch-vayigash-cache.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Fetch authentic DSV and KJV data
+        run: node scripts/fetch-vayigash-bible-cache.mjs
+      - name: Commit cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/vayigash-bible-cache.json
+          if git diff --cached --quiet; then
+            echo "No cache changes"
+          else
+            git commit -m "Bible data: voeg authentieke Vayigash cache toe"
+            git push
+          fi
+
