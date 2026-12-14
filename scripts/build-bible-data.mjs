@@ -35,6 +35,7 @@ const BOOK_MAP = {
   '2Kgs': { osis: '2Kgs', nl: '2 Koningen', en: '2 Kings', testament: 'OT' },
   Isa: { osis: 'Isa', nl: 'Jesaja', en: 'Isaiah', testament: 'OT' },
   Jer: { osis: 'Jer', nl: 'Jeremia', en: 'Jeremiah', testament: 'OT' },
+  Ezek: { osis: 'Ezek', nl: 'Ezechiël', en: 'Ezekiel', testament: 'OT' },
   Hos: { osis: 'Hos', nl: 'Hosea', en: 'Hosea', testament: 'OT' },
   Obad: { osis: 'Obad', nl: 'Obadja', en: 'Obadiah', testament: 'OT' },
   Zech: { osis: 'Zech', nl: 'Zacharia', en: 'Zechariah', testament: 'OT' },
@@ -44,7 +45,8 @@ const BOOK_MAP = {
   Matt: { osis: 'Matt', nl: 'Mattheüs', en: 'Matthew', testament: 'NT' },
   Mark: { osis: 'Mark', nl: 'Markus', en: 'Mark', testament: 'NT' },
   Luke: { osis: 'Luke', nl: 'Lukas', en: 'Luke', testament: 'NT' },
-  John: { osis: 'John', nl: 'Johannes', en: 'John', testament: 'NT' }
+  John: { osis: 'John', nl: 'Johannes', en: 'John', testament: 'NT' },
+  Acts: { osis: 'Acts', nl: 'Handelingen', en: 'Acts', testament: 'NT' }
 };
 
 const CHAPTER_MAX_VERSES = {
@@ -58,6 +60,7 @@ const CHAPTER_MAX_VERSES = {
   "Gen.33": 20, "Gen.34": 31, "Gen.35": 29, "Gen.36": 43,
   "Gen.37": 36, "Gen.38": 30, "Gen.39": 23, "Gen.40": 23,
   "Gen.41": 57, "Gen.42": 38, "Gen.43": 34, "Gen.44": 34,
+  "Gen.45": 28, "Gen.46": 34, "Gen.47": 31, "Gen.50": 26,
   "Mal.1": 14, "Mal.2": 17,
   "Lev.16": 34, "Lev.22": 33, "Lev.23": 44,
   "Num.25": 18, "Num.26": 65, "Num.27": 23, "Num.28": 31, "Num.29": 40,
@@ -73,12 +76,13 @@ const CHAPTER_MAX_VERSES = {
   "Isa.1": 31, "Isa.40": 31, "Isa.41": 29, "Isa.49": 26, "Isa.50": 11, "Isa.51": 23, "Isa.52": 15,
   "Isa.54": 17, "Isa.55": 13, "Isa.57": 21, "Isa.58": 14, "Isa.60": 22, "Isa.61": 11,
   "Isa.62": 12, "Isa.63": 19,
-  "Jer.2": 37, "Jer.3": 25,
+  "Jer.2": 37, "Jer.3": 25, "Ezek.37": 28,
   "Hos.12": 14, "Hos.13": 16, "Hos.14": 9, "Joel.2": 32, "Obad.1": 21,
   "Zech.2": 13, "Zech.3": 10, "Zech.4": 14, "Zech.14": 21,
   "Matt.2": 23, "Matt.4": 25, "Matt.10": 42, "Matt.16": 28, "Matt.18": 35, "Matt.24": 51, "Matt.25": 46,
   "Mark.11": 33,
-  "Luke.2": 52, "Luke.3": 38, "Luke.17": 37, "Luke.19": 48,
+  "Luke.2": 52, "Luke.3": 38, "Luke.17": 37, "Luke.19": 48, "Luke.24": 53,
+  "Acts.2": 47,
   "John.1": 51, "John.10": 42, "John.2": 25, "John.4": 54, "John.6": 71, "John.8": 59, "John.10": 42, "John.12": 50, "John.14": 31
 };
 
