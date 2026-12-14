@@ -1,5 +1,5 @@
 name: Fetch Vayigash Bible Cache
-# One-time snapshot of Gen.44:18-47:27 and Ezek.37:15-28 on this branch only.
+# One-time snapshot of Gen.44:18-47:27 and Ezek.37:15-28, Gen.50:20, Luke.24:30-48 and Acts.2:23 on this branch only.
 
 on:
   push:

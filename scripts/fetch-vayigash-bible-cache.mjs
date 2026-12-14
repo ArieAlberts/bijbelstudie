@@ -12,6 +12,9 @@ const CHAPTERS = [
   { osis: 'Gen', book: 1, ch: 46, first: 1, last: 34 },
   { osis: 'Gen', book: 1, ch: 47, first: 1, last: 27 },
   { osis: 'Ezek', book: 26, ch: 37, first: 15, last: 28 },
+  { osis: 'Gen', book: 1, ch: 50, first: 20, last: 20 },
+  { osis: 'Luke', book: 42, ch: 24, first: 30, last: 48 },
+  { osis: 'Acts', book: 44, ch: 2, first: 23, last: 23 },
 ];
 
 function decodeEntities(text) {
@@ -117,7 +120,7 @@ const output = {};
 for (const c of CHAPTERS) {
   const svVerses = await chapter('DSV', c.book, c.ch);
   const kjvVerses = await chapter('KJV', c.book, c.ch);
-  const prefix = ['Matt', 'John'].includes(c.osis) ? 'G' : 'H';
+  const prefix = ['Matt', 'John', 'Luke', 'Acts'].includes(c.osis) ? 'G' : 'H';
   for (let verse = c.first; verse <= c.last; verse++) {
     const id = c.osis + '.' + c.ch + '.' + verse;
     if (!svVerses.has(verse) || !kjvVerses.has(verse)) {
@@ -143,8 +146,8 @@ for (const [key, pattern] of [
     throw new Error('Source/versification mismatch at ' + key + ': ' + output[key]?.sv);
   }
 }
-if (Object.keys(output).length !== 120) {
-  throw new Error('Expected precisely 120 Vayigash verses, got ' + Object.keys(output).length);
+if (Object.keys(output).length !== 141) {
+  throw new Error('Expected precisely 141 Vayigash verses, got ' + Object.keys(output).length);
 }
 fs.writeFileSync(target, JSON.stringify(output, null, 2) + '\n');
 console.log('Wrote ' + Object.keys(output).length + ' authentic DSV/KJV verses to ' + target);
