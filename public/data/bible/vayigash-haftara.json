@@ -1,0 +1,6064 @@
+{
+  "study": "vayigash",
+  "role": "haftara",
+  "osis": "Ezek.37.15-Ezek.37.28",
+  "ref": {
+    "nl": "Ezechiël 37:15–28",
+    "en": "Ezekiel 37:15–28"
+  },
+  "testament": "OT",
+  "verses": [
+    {
+      "osis": "Ezek.37.15",
+      "ref": "37:15",
+      "sv": "Wijders geschiedde des HEEREN woord tot mij, zeggende:",
+      "kjv": [
+        {
+          "t": "The",
+          "s": null
+        },
+        {
+          "t": "word",
+          "s": "H1697"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "LORD",
+          "s": "H3068"
+        },
+        {
+          "t": "came",
+          "s": null
+        },
+        {
+          "t": "again",
+          "s": null
+        },
+        {
+          "t": "unto",
+          "s": null
+        },
+        {
+          "t": "me,",
+          "s": null
+        },
+        {
+          "t": "saying,",
+          "s": "H559"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "HEEREN",
+            "charStart": 23,
+            "charEnd": 29,
+            "strong": "H3068",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "woord",
+            "charStart": 30,
+            "charEnd": 35,
+            "strong": "H1697",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zeggende",
+            "charStart": 45,
+            "charEnd": 53,
+            "strong": "H559",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.16",
+      "ref": "37:16",
+      "sv": "Gij nu, mensenkind! neem u een hout, en schrijf daarop: Voor Juda, en voor de kinderen Israels, zijn metgezellen; en neem een ander hout, en schrijf daarop: Voor Jozef, het hout van Efraim, en van het ganse huis Israels, zijn metgezellen.",
+      "kjv": [
+        {
+          "t": "Moreover,",
+          "s": null
+        },
+        {
+          "t": "thou",
+          "s": null
+        },
+        {
+          "t": "son",
+          "s": "H1121"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "man,",
+          "s": "H120"
+        },
+        {
+          "t": "take",
+          "s": "H3947"
+        },
+        {
+          "t": "thee",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "stick,",
+          "s": "H6086"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "write",
+          "s": "H3789"
+        },
+        {
+          "t": "upon",
+          "s": null
+        },
+        {
+          "t": "it,",
+          "s": null
+        },
+        {
+          "t": "For",
+          "s": null
+        },
+        {
+          "t": "Judah,",
+          "s": "H3063"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "children",
+          "s": "H1121"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Israel",
+          "s": "H3478"
+        },
+        {
+          "t": "his",
+          "s": null
+        },
+        {
+          "t": "companions:",
+          "s": "H2270"
+        },
+        {
+          "t": "then",
+          "s": null
+        },
+        {
+          "t": "take",
+          "s": "H3947"
+        },
+        {
+          "t": "another",
+          "s": "H259"
+        },
+        {
+          "t": "stick,",
+          "s": "H6086"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "write",
+          "s": "H3789"
+        },
+        {
+          "t": "upon",
+          "s": null
+        },
+        {
+          "t": "it,",
+          "s": null
+        },
+        {
+          "t": "For",
+          "s": null
+        },
+        {
+          "t": "Joseph,",
+          "s": "H3130"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "stick",
+          "s": "H6086"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Ephraim,",
+          "s": "H669"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "house",
+          "s": "H1004"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Israel",
+          "s": "H3478"
+        },
+        {
+          "t": "his",
+          "s": null
+        },
+        {
+          "t": "companions:",
+          "s": "H2270"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "mensenkind",
+            "charStart": 8,
+            "charEnd": 18,
+            "strong": "H1121",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "neem",
+            "charStart": 20,
+            "charEnd": 24,
+            "strong": "H3947",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "een",
+            "charStart": 27,
+            "charEnd": 30,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 31,
+            "charEnd": 35,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "schrijf",
+            "charStart": 40,
+            "charEnd": 47,
+            "strong": "H3789",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Juda",
+            "charStart": 61,
+            "charEnd": 65,
+            "strong": "H3063",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kinderen",
+            "charStart": 78,
+            "charEnd": 86,
+            "strong": "H1121",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Israels",
+            "charStart": 87,
+            "charEnd": 94,
+            "strong": "H3478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "metgezellen",
+            "charStart": 101,
+            "charEnd": 112,
+            "strong": "H2270",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "neem",
+            "charStart": 117,
+            "charEnd": 121,
+            "strong": "H3947",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "ander",
+            "charStart": 126,
+            "charEnd": 131,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 132,
+            "charEnd": 136,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "schrijf",
+            "charStart": 141,
+            "charEnd": 148,
+            "strong": "H3789",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Jozef",
+            "charStart": 162,
+            "charEnd": 167,
+            "strong": "H3130",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 173,
+            "charEnd": 177,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Efraim",
+            "charStart": 182,
+            "charEnd": 188,
+            "strong": "H669",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "huis",
+            "charStart": 207,
+            "charEnd": 211,
+            "strong": "H1004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Israels",
+            "charStart": 212,
+            "charEnd": 219,
+            "strong": "H3478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "metgezellen",
+            "charStart": 226,
+            "charEnd": 237,
+            "strong": "H2270",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.17",
+      "ref": "37:17",
+      "sv": "Doe gij ze dan naderen, het een tot het ander tot een enig hout; en zij zullen tot een worden in uw hand.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "join",
+          "s": "H7126"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "to",
+          "s": null
+        },
+        {
+          "t": "another",
+          "s": "H259"
+        },
+        {
+          "t": "into",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "stick;",
+          "s": "H6086"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "become",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "thine",
+          "s": null
+        },
+        {
+          "t": "hand.",
+          "s": "H3027"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "naderen",
+            "charStart": 15,
+            "charEnd": 22,
+            "strong": "H7126",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "een",
+            "charStart": 28,
+            "charEnd": 31,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "ander",
+            "charStart": 40,
+            "charEnd": 45,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "enig",
+            "charStart": 54,
+            "charEnd": 58,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 59,
+            "charEnd": 63,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "een",
+            "charStart": 83,
+            "charEnd": 86,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hand",
+            "charStart": 100,
+            "charEnd": 104,
+            "strong": "H3027",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.18",
+      "ref": "37:18",
+      "sv": "En wanneer de kinderen uws volks tot u zullen spreken, zeggende: Zult gij ons niet te kennen geven, wat u deze dingen zijn?",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "when",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "children",
+          "s": "H1121"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "thy",
+          "s": null
+        },
+        {
+          "t": "people",
+          "s": "H5971"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "speak",
+          "s": "H559"
+        },
+        {
+          "t": "unto",
+          "s": null
+        },
+        {
+          "t": "thee,",
+          "s": null
+        },
+        {
+          "t": "saying,",
+          "s": "H559"
+        },
+        {
+          "t": "Wilt",
+          "s": null
+        },
+        {
+          "t": "thou",
+          "s": null
+        },
+        {
+          "t": "not",
+          "s": null
+        },
+        {
+          "t": "shew",
+          "s": "H5046"
+        },
+        {
+          "t": "us",
+          "s": null
+        },
+        {
+          "t": "what",
+          "s": null
+        },
+        {
+          "t": "thou",
+          "s": null
+        },
+        {
+          "t": "meanest",
+          "s": null
+        },
+        {
+          "t": "by",
+          "s": null
+        },
+        {
+          "t": "these?",
+          "s": null
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "kinderen",
+            "charStart": 14,
+            "charEnd": 22,
+            "strong": "H1121",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "volks",
+            "charStart": 27,
+            "charEnd": 32,
+            "strong": "H5971",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "spreken",
+            "charStart": 46,
+            "charEnd": 53,
+            "strong": "H559",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zeggende",
+            "charStart": 55,
+            "charEnd": 63,
+            "strong": "H559",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "geven",
+            "charStart": 93,
+            "charEnd": 98,
+            "strong": "H5046",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.19",
+      "ref": "37:19",
+      "sv": "Zo spreek tot hen: Alzo zegt de Heere HEERE: Ziet, Ik zal het hout van Jozef, dat in Efraims hand geweest is, en van de stammen Israels, zijn metgezellen, nemen, en Ik zal dezelve met hem voegen tot het hout van Juda, en zal ze maken tot een enig hout; en zij zullen een worden in Mijn hand.",
+      "kjv": [
+        {
+          "t": "Say",
+          "s": "H1696"
+        },
+        {
+          "t": "unto",
+          "s": null
+        },
+        {
+          "t": "them,",
+          "s": null
+        },
+        {
+          "t": "Thus",
+          "s": null
+        },
+        {
+          "t": "saith",
+          "s": "H559"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "Lord",
+          "s": "H136"
+        },
+        {
+          "t": "GOD;",
+          "s": "H3069"
+        },
+        {
+          "t": "Behold,",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "take",
+          "s": "H3947"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "stick",
+          "s": "H6086"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Joseph,",
+          "s": "H3130"
+        },
+        {
+          "t": "which",
+          "s": null
+        },
+        {
+          "t": "is",
+          "s": null
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "hand",
+          "s": "H3027"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Ephraim,",
+          "s": "H669"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "tribes",
+          "s": "H7626"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Israel",
+          "s": "H3478"
+        },
+        {
+          "t": "his",
+          "s": null
+        },
+        {
+          "t": "fellows,",
+          "s": "H2270"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "put",
+          "s": "H5414"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "him,",
+          "s": null
+        },
+        {
+          "t": "even",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "stick",
+          "s": "H6086"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Judah,",
+          "s": "H3063"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "make",
+          "s": "H6213"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "stick,",
+          "s": "H6086"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "mine",
+          "s": null
+        },
+        {
+          "t": "hand.",
+          "s": "H3027"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "spreek",
+            "charStart": 3,
+            "charEnd": 9,
+            "strong": "H1696",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zegt",
+            "charStart": 24,
+            "charEnd": 28,
+            "strong": "H559",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Heere",
+            "charStart": 32,
+            "charEnd": 37,
+            "strong": "H136",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "HEERE",
+            "charStart": 38,
+            "charEnd": 43,
+            "strong": "H3069",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 62,
+            "charEnd": 66,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Jozef",
+            "charStart": 71,
+            "charEnd": 76,
+            "strong": "H3130",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Efraims",
+            "charStart": 85,
+            "charEnd": 92,
+            "strong": "H669",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hand",
+            "charStart": 93,
+            "charEnd": 97,
+            "strong": "H3027",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "stammen",
+            "charStart": 120,
+            "charEnd": 127,
+            "strong": "H7626",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Israels",
+            "charStart": 128,
+            "charEnd": 135,
+            "strong": "H3478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "metgezellen",
+            "charStart": 142,
+            "charEnd": 153,
+            "strong": "H2270",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "nemen",
+            "charStart": 155,
+            "charEnd": 160,
+            "strong": "H3947",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "voegen",
+            "charStart": 188,
+            "charEnd": 194,
+            "strong": "H5414",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 203,
+            "charEnd": 207,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Juda",
+            "charStart": 212,
+            "charEnd": 216,
+            "strong": "H3063",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "maken",
+            "charStart": 228,
+            "charEnd": 233,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "enig",
+            "charStart": 242,
+            "charEnd": 246,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hout",
+            "charStart": 247,
+            "charEnd": 251,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "een",
+            "charStart": 267,
+            "charEnd": 270,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hand",
+            "charStart": 286,
+            "charEnd": 290,
+            "strong": "H3027",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.20",
+      "ref": "37:20",
+      "sv": "De houten nu, op dewelke gij zult geschreven hebben, zullen in uw hand zijn voor hunlieder ogen.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "sticks",
+          "s": "H6086"
+        },
+        {
+          "t": "whereon",
+          "s": null
+        },
+        {
+          "t": "thou",
+          "s": null
+        },
+        {
+          "t": "writest",
+          "s": "H3789"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "thine",
+          "s": null
+        },
+        {
+          "t": "hand",
+          "s": "H3027"
+        },
+        {
+          "t": "before",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "eyes.",
+          "s": "H5869"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "houten",
+            "charStart": 3,
+            "charEnd": 9,
+            "strong": "H6086",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hebben",
+            "charStart": 45,
+            "charEnd": 51,
+            "strong": "H3789",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hand",
+            "charStart": 66,
+            "charEnd": 70,
+            "strong": "H3027",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "ogen",
+            "charStart": 91,
+            "charEnd": 95,
+            "strong": "H5869",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.21",
+      "ref": "37:21",
+      "sv": "Spreek dan tot hen: Zo zegt de Heere HEERE: Ziet, Ik zal de kinderen Israels halen uit het midden der heidenen, waarhenen zij getogen zijn, en zal ze vergaderen van rondom, en brengen hen in hun land;",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "say",
+          "s": "H1696"
+        },
+        {
+          "t": "unto",
+          "s": null
+        },
+        {
+          "t": "them,",
+          "s": null
+        },
+        {
+          "t": "Thus",
+          "s": null
+        },
+        {
+          "t": "saith",
+          "s": "H559"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "Lord",
+          "s": "H136"
+        },
+        {
+          "t": "GOD;",
+          "s": "H3069"
+        },
+        {
+          "t": "Behold,",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "take",
+          "s": "H3947"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "children",
+          "s": "H1121"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Israel",
+          "s": "H3478"
+        },
+        {
+          "t": "from",
+          "s": null
+        },
+        {
+          "t": "among",
+          "s": "H996"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "heathen,",
+          "s": "H1471"
+        },
+        {
+          "t": "whither",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "gone,",
+          "s": "H1980"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "gather",
+          "s": "H6908"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "on",
+          "s": null
+        },
+        {
+          "t": "every",
+          "s": null
+        },
+        {
+          "t": "side,",
+          "s": "H5439"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "bring",
+          "s": "H935"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "into",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "own",
+          "s": null
+        },
+        {
+          "t": "land:",
+          "s": "H127"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Spreek",
+            "charStart": 0,
+            "charEnd": 6,
+            "strong": "H1696",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zegt",
+            "charStart": 23,
+            "charEnd": 27,
+            "strong": "H559",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Heere",
+            "charStart": 31,
+            "charEnd": 36,
+            "strong": "H136",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "HEERE",
+            "charStart": 37,
+            "charEnd": 42,
+            "strong": "H3069",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kinderen",
+            "charStart": 60,
+            "charEnd": 68,
+            "strong": "H1121",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Israels",
+            "charStart": 69,
+            "charEnd": 76,
+            "strong": "H3478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "halen",
+            "charStart": 77,
+            "charEnd": 82,
+            "strong": "H3947",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "midden",
+            "charStart": 91,
+            "charEnd": 97,
+            "strong": "H996",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heidenen",
+            "charStart": 102,
+            "charEnd": 110,
+            "strong": "H1471",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zijn",
+            "charStart": 134,
+            "charEnd": 138,
+            "strong": "H1980",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vergaderen",
+            "charStart": 150,
+            "charEnd": 160,
+            "strong": "H6908",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "rondom",
+            "charStart": 165,
+            "charEnd": 171,
+            "strong": "H5439",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "brengen",
+            "charStart": 176,
+            "charEnd": 183,
+            "strong": "H935",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "land",
+            "charStart": 195,
+            "charEnd": 199,
+            "strong": "H127",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.22",
+      "ref": "37:22",
+      "sv": "En Ik zal ze maken tot een enig volk in het land, op de bergen Israels; en zij zullen allen te zamen een enigen Koning tot koning hebben; en zij zullen niet meer tot twee volken zijn, noch voortaan meer in twee koninkrijken verdeeld zijn.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "make",
+          "s": "H6213"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "nation",
+          "s": "H1471"
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "land",
+          "s": "H776"
+        },
+        {
+          "t": "upon",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "mountains",
+          "s": "H2022"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "Israel;",
+          "s": "H3478"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "king",
+          "s": "H4428"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "king",
+          "s": "H4428"
+        },
+        {
+          "t": "to",
+          "s": null
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "all:",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": "H5750"
+        },
+        {
+          "t": "no",
+          "s": null
+        },
+        {
+          "t": "more",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "nations,",
+          "s": "H1471"
+        },
+        {
+          "t": "neither",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "divided",
+          "s": "H2673"
+        },
+        {
+          "t": "into",
+          "s": null
+        },
+        {
+          "t": "two",
+          "s": "H8147"
+        },
+        {
+          "t": "kingdoms",
+          "s": "H4467"
+        },
+        {
+          "t": "any",
+          "s": null
+        },
+        {
+          "t": "more",
+          "s": null
+        },
+        {
+          "t": "at",
+          "s": null
+        },
+        {
+          "t": "all:",
+          "s": null
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "maken",
+            "charStart": 13,
+            "charEnd": 18,
+            "strong": "H6213",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "enig",
+            "charStart": 27,
+            "charEnd": 31,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "volk",
+            "charStart": 32,
+            "charEnd": 36,
+            "strong": "H1471",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "land",
+            "charStart": 44,
+            "charEnd": 48,
+            "strong": "H776",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bergen",
+            "charStart": 56,
+            "charEnd": 62,
+            "strong": "H2022",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Israels",
+            "charStart": 63,
+            "charEnd": 70,
+            "strong": "H3478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "enigen",
+            "charStart": 105,
+            "charEnd": 111,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Koning",
+            "charStart": 112,
+            "charEnd": 118,
+            "strong": "H4428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "koning",
+            "charStart": 123,
+            "charEnd": 129,
+            "strong": "H4428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "meer",
+            "charStart": 157,
+            "charEnd": 161,
+            "strong": "H5750",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 166,
+            "charEnd": 170,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "volken",
+            "charStart": 171,
+            "charEnd": 177,
+            "strong": "H1471",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "twee",
+            "charStart": 206,
+            "charEnd": 210,
+            "strong": "H8147",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "koninkrijken",
+            "charStart": 211,
+            "charEnd": 223,
+            "strong": "H4467",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zijn",
+            "charStart": 233,
+            "charEnd": 237,
+            "strong": "H2673",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.23",
+      "ref": "37:23",
+      "sv": "En zij zullen zich niet meer verontreinigen met hun drekgoden, en met hun verfoeiselen, en met al hun overtredingen; en Ik zal ze verlossen uit al hun woonplaatsen, in dewelke zij gezondigd hebben, en zal ze reinigen; zo zullen zij Mij tot een volk zijn, en Ik zal hun tot een God zijn.",
+      "kjv": [
+        {
+          "t": "Neither",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "defile",
+          "s": "H2930"
+        },
+        {
+          "t": "themselves",
+          "s": null
+        },
+        {
+          "t": "any",
+          "s": null
+        },
+        {
+          "t": "more",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "idols,",
+          "s": "H1544"
+        },
+        {
+          "t": "nor",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "detestable",
+          "s": null
+        },
+        {
+          "t": "things,",
+          "s": "H8251"
+        },
+        {
+          "t": "nor",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "any",
+          "s": null
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "transgressions:",
+          "s": "H6588"
+        },
+        {
+          "t": "but",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "save",
+          "s": "H3467"
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "out",
+          "s": null
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "dwellingplaces,",
+          "s": "H4186"
+        },
+        {
+          "t": "wherein",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "have",
+          "s": null
+        },
+        {
+          "t": "sinned,",
+          "s": "H2398"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "cleanse",
+          "s": "H2891"
+        },
+        {
+          "t": "them:",
+          "s": null
+        },
+        {
+          "t": "so",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "people,",
+          "s": "H5971"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "God.",
+          "s": "H430"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "verontreinigen",
+            "charStart": 29,
+            "charEnd": 43,
+            "strong": "H2930",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "drekgoden",
+            "charStart": 52,
+            "charEnd": 61,
+            "strong": "H1544",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "verfoeiselen",
+            "charStart": 74,
+            "charEnd": 86,
+            "strong": "H8251",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "overtredingen",
+            "charStart": 102,
+            "charEnd": 115,
+            "strong": "H6588",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "verlossen",
+            "charStart": 130,
+            "charEnd": 139,
+            "strong": "H3467",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "woonplaatsen",
+            "charStart": 151,
+            "charEnd": 163,
+            "strong": "H4186",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hebben",
+            "charStart": 190,
+            "charEnd": 196,
+            "strong": "H2398",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "reinigen",
+            "charStart": 208,
+            "charEnd": 216,
+            "strong": "H2891",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "volk",
+            "charStart": 244,
+            "charEnd": 248,
+            "strong": "H5971",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "God",
+            "charStart": 277,
+            "charEnd": 280,
+            "strong": "H430",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.24",
+      "ref": "37:24",
+      "sv": "En Mijn Knecht David zal Koning over hen zijn; en zij zullen allen te zamen een Herder hebben; en zij zullen in Mijn rechten wandelen, en Mijn inzettingen bewaren en die doen.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "David",
+          "s": "H1732"
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "servant",
+          "s": "H5650"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "king",
+          "s": "H4428"
+        },
+        {
+          "t": "over",
+          "s": null
+        },
+        {
+          "t": "them;",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "all",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "have",
+          "s": null
+        },
+        {
+          "t": "one",
+          "s": "H259"
+        },
+        {
+          "t": "shepherd:",
+          "s": "H7462"
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "also",
+          "s": null
+        },
+        {
+          "t": "walk",
+          "s": "H3212"
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "judgments,",
+          "s": "H4941"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "observe",
+          "s": "H8104"
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "statutes,",
+          "s": "H2708"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "do",
+          "s": "H6213"
+        },
+        {
+          "t": "them.",
+          "s": null
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Knecht",
+            "charStart": 8,
+            "charEnd": 14,
+            "strong": "H5650",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "David",
+            "charStart": 15,
+            "charEnd": 20,
+            "strong": "H1732",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Koning",
+            "charStart": 25,
+            "charEnd": 31,
+            "strong": "H4428",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "een",
+            "charStart": 76,
+            "charEnd": 79,
+            "strong": "H259",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Herder",
+            "charStart": 80,
+            "charEnd": 86,
+            "strong": "H7462",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "rechten",
+            "charStart": 117,
+            "charEnd": 124,
+            "strong": "H4941",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wandelen",
+            "charStart": 125,
+            "charEnd": 133,
+            "strong": "H3212",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "inzettingen",
+            "charStart": 143,
+            "charEnd": 154,
+            "strong": "H2708",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bewaren",
+            "charStart": 155,
+            "charEnd": 162,
+            "strong": "H8104",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "doen",
+            "charStart": 170,
+            "charEnd": 174,
+            "strong": "H6213",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.25",
+      "ref": "37:25",
+      "sv": "En zij zullen wonen in het land, dat Ik Mijn knecht Jakob gegeven heb, waarin uw vaders gewoond hebben; ja, daarin zullen zij wonen, zij en hun kinderen, en hun kindskinderen tot in eeuwigheid, en Mijn Knecht David zal hunlieder Vorst zijn tot in eeuwigheid.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "dwell",
+          "s": "H3427"
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "land",
+          "s": "H776"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "have",
+          "s": null
+        },
+        {
+          "t": "given",
+          "s": "H5414"
+        },
+        {
+          "t": "unto",
+          "s": null
+        },
+        {
+          "t": "Jacob",
+          "s": "H3290"
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "servant,",
+          "s": "H5650"
+        },
+        {
+          "t": "wherein",
+          "s": null
+        },
+        {
+          "t": "your",
+          "s": null
+        },
+        {
+          "t": "fathers",
+          "s": "H1"
+        },
+        {
+          "t": "have",
+          "s": null
+        },
+        {
+          "t": "dwelt;",
+          "s": "H3427"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "dwell",
+          "s": "H3427"
+        },
+        {
+          "t": "therein,",
+          "s": null
+        },
+        {
+          "t": "even",
+          "s": null
+        },
+        {
+          "t": "they,",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "children,",
+          "s": "H1121"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "children's",
+          "s": "H1121"
+        },
+        {
+          "t": "children",
+          "s": "H1121"
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "ever:",
+          "s": "H5769"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "servant",
+          "s": "H5650"
+        },
+        {
+          "t": "David",
+          "s": "H1732"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "prince",
+          "s": "H5387"
+        },
+        {
+          "t": "for",
+          "s": "H5704"
+        },
+        {
+          "t": "ever.",
+          "s": "H5769"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "wonen",
+            "charStart": 14,
+            "charEnd": 19,
+            "strong": "H3427",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "land",
+            "charStart": 27,
+            "charEnd": 31,
+            "strong": "H776",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "knecht",
+            "charStart": 45,
+            "charEnd": 51,
+            "strong": "H5650",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Jakob",
+            "charStart": 52,
+            "charEnd": 57,
+            "strong": "H3290",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heb",
+            "charStart": 66,
+            "charEnd": 69,
+            "strong": "H5414",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vaders",
+            "charStart": 81,
+            "charEnd": 87,
+            "strong": "H1",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hebben",
+            "charStart": 96,
+            "charEnd": 102,
+            "strong": "H3427",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wonen",
+            "charStart": 126,
+            "charEnd": 131,
+            "strong": "H3427",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kinderen",
+            "charStart": 144,
+            "charEnd": 152,
+            "strong": "H1121",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kindskinderen",
+            "charStart": 161,
+            "charEnd": 174,
+            "strong": "H1121",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "eeuwigheid",
+            "charStart": 182,
+            "charEnd": 192,
+            "strong": "H5769",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Knecht",
+            "charStart": 202,
+            "charEnd": 208,
+            "strong": "H5650",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "David",
+            "charStart": 209,
+            "charEnd": 214,
+            "strong": "H1732",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Vorst",
+            "charStart": 229,
+            "charEnd": 234,
+            "strong": "H5387",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tot",
+            "charStart": 240,
+            "charEnd": 243,
+            "strong": "H5704",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "eeuwigheid",
+            "charStart": 247,
+            "charEnd": 257,
+            "strong": "H5769",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.26",
+      "ref": "37:26",
+      "sv": "En Ik zal een verbond des vredes met hen maken, het zal een eeuwig verbond met hen zijn; en Ik zal ze inzetten en zal ze vermenigvuldigen, en Ik zal Mijn heiligdom in het midden van hen zetten tot in eeuwigheid.",
+      "kjv": [
+        {
+          "t": "Moreover",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "make",
+          "s": "H3772"
+        },
+        {
+          "t": "a",
+          "s": null
+        },
+        {
+          "t": "covenant",
+          "s": "H1285"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "peace",
+          "s": "H7965"
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "them;",
+          "s": null
+        },
+        {
+          "t": "it",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "an",
+          "s": null
+        },
+        {
+          "t": "everlasting",
+          "s": "H5769"
+        },
+        {
+          "t": "covenant",
+          "s": "H1285"
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "them:",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "place",
+          "s": "H5414"
+        },
+        {
+          "t": "them,",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "multiply",
+          "s": "H7235"
+        },
+        {
+          "t": "them,",
+          "s": null
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "set",
+          "s": "H5414"
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "sanctuary",
+          "s": "H4720"
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "midst",
+          "s": "H8432"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "evermore.",
+          "s": "H5769"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "verbond",
+            "charStart": 14,
+            "charEnd": 21,
+            "strong": "H1285",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vredes",
+            "charStart": 26,
+            "charEnd": 32,
+            "strong": "H7965",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "maken",
+            "charStart": 41,
+            "charEnd": 46,
+            "strong": "H3772",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "eeuwig",
+            "charStart": 60,
+            "charEnd": 66,
+            "strong": "H5769",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "verbond",
+            "charStart": 67,
+            "charEnd": 74,
+            "strong": "H1285",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "inzetten",
+            "charStart": 102,
+            "charEnd": 110,
+            "strong": "H5414",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "vermenigvuldigen",
+            "charStart": 121,
+            "charEnd": 137,
+            "strong": "H7235",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heiligdom",
+            "charStart": 154,
+            "charEnd": 163,
+            "strong": "H4720",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "midden",
+            "charStart": 171,
+            "charEnd": 177,
+            "strong": "H8432",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zetten",
+            "charStart": 186,
+            "charEnd": 192,
+            "strong": "H5414",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "eeuwigheid",
+            "charStart": 200,
+            "charEnd": 210,
+            "strong": "H5769",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.27",
+      "ref": "37:27",
+      "sv": "En Mijn tabernakel zal bij hen zijn, en Ik zal hun tot een God zijn, en zij zullen Mij tot een volk zijn.",
+      "kjv": [
+        {
+          "t": "My",
+          "s": null
+        },
+        {
+          "t": "tabernacle",
+          "s": "H4908"
+        },
+        {
+          "t": "also",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "them:",
+          "s": null
+        },
+        {
+          "t": "yea,",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "will",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "their",
+          "s": null
+        },
+        {
+          "t": "God,",
+          "s": "H430"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "people.",
+          "s": "H5971"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "tabernakel",
+            "charStart": 8,
+            "charEnd": 18,
+            "strong": "H4908",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "God",
+            "charStart": 59,
+            "charEnd": 62,
+            "strong": "H430",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "volk",
+            "charStart": 95,
+            "charEnd": 99,
+            "strong": "H5971",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "Ezek.37.28",
+      "ref": "37:28",
+      "sv": "En de heidenen zullen weten, dat Ik de HEERE ben, Die Israel heilige, als Mijn heiligdom in het midden van hen zal zijn tot in eeuwigheid.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "heathen",
+          "s": "H1471"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "know",
+          "s": "H3045"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "I",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "LORD",
+          "s": "H3068"
+        },
+        {
+          "t": "do",
+          "s": null
+        },
+        {
+          "t": "sanctify",
+          "s": "H6942"
+        },
+        {
+          "t": "Israel,",
+          "s": "H3478"
+        },
+        {
+          "t": "when",
+          "s": null
+        },
+        {
+          "t": "my",
+          "s": null
+        },
+        {
+          "t": "sanctuary",
+          "s": "H4720"
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "in",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "midst",
+          "s": "H8432"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "them",
+          "s": null
+        },
+        {
+          "t": "for",
+          "s": null
+        },
+        {
+          "t": "evermore.",
+          "s": "H5769"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "heidenen",
+            "charStart": 6,
+            "charEnd": 14,
+            "strong": "H1471",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "weten",
+            "charStart": 22,
+            "charEnd": 27,
+            "strong": "H3045",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "HEERE",
+            "charStart": 39,
+            "charEnd": 44,
+            "strong": "H3068",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Israel",
+            "charStart": 54,
+            "charEnd": 60,
+            "strong": "H3478",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heilige",
+            "charStart": 61,
+            "charEnd": 68,
+            "strong": "H6942",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heiligdom",
+            "charStart": 79,
+            "charEnd": 88,
+            "strong": "H4720",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "midden",
+            "charStart": 96,
+            "charEnd": 102,
+            "strong": "H8432",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "eeuwigheid",
+            "charStart": 127,
+            "charEnd": 137,
+            "strong": "H5769",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    }
+  ],
+  "lexicon": {
+    "H3068": {
+      "strong": "H3068",
+      "language": "hebrew",
+      "lemma": "יְהֹוָה",
+      "translit": "Yᵉhôvâh",
+      "gloss_nl": "HEERE; de Eeuwige; de Eigennaam van God (JHWH / Yahweh)",
+      "gloss_en": "Jehovah, Jewish national name of God",
+      "usage_nl": [
+        "heere",
+        "heeren",
+        "god",
+        "hij"
+      ],
+      "usage_en": [
+        "lord",
+        "lord's",
+        "jehovah",
+        "the lord. compare h3050 יָהּ",
+        "h3069 יְהֹוִה."
+      ]
+    },
+    "H1697": {
+      "strong": "H1697",
+      "language": "hebrew",
+      "lemma": "דָּבָר",
+      "translit": "dâbâr",
+      "gloss_nl": "woord; zaak; ding; bevel; gebeurtenis; boodschap",
+      "gloss_en": "a word; by implication, a matter (as spoken of) or thing; adverbially, a cause",
+      "usage_nl": [
+        "woord",
+        "stuk",
+        "elk",
+        "zaak",
+        "raad",
+        "ding",
+        "woorden",
+        "zaken",
+        "bescheid",
+        "dingen",
+        "belialswoord",
+        "zake",
+        "twistzaken",
+        "woords",
+        "naspraak",
+        "opspraak",
+        "oorzake",
+        "niets",
+        "iets",
+        "last",
+        "stukken"
+      ],
+      "usage_en": [
+        "thing",
+        "matter",
+        "sake",
+        "word",
+        "counsel",
+        "words",
+        "cause",
+        "things",
+        "saying",
+        "nothing",
+        "commandments",
+        "sakes",
+        "any",
+        "manner",
+        "thought",
+        "matters",
+        "sentence",
+        "case",
+        "speech",
+        "because",
+        "some",
+        "business",
+        "dealings",
+        "spoken",
+        "act",
+        "advice",
+        "affair",
+        "answer",
+        "any such thing",
+        "because of",
+        "book",
+        "care",
+        "certain rate",
+        "chronicles",
+        "commandment",
+        "commune-ication",
+        "concern-ing",
+        "confer",
+        "dearth",
+        "decree",
+        "deed",
+        "disease",
+        "due",
+        "duty",
+        "effect",
+        "eloquent",
+        "errand",
+        "evil favoured- ness",
+        "glory",
+        "harm",
+        "hurt",
+        "iniquity",
+        "judgment",
+        "language",
+        "lying",
+        "message",
+        "no thing",
+        "oracle",
+        "ought",
+        "parts",
+        "pertaining",
+        "please",
+        "portion",
+        "power",
+        "promise",
+        "provision",
+        "purpose",
+        "question",
+        "rate",
+        "reason",
+        "report",
+        "request",
+        "as hast said",
+        "sign",
+        "so",
+        "some uncleanness",
+        "somewhat to say",
+        "song",
+        "talk",
+        "task",
+        "that",
+        "there done",
+        "thing concerning",
+        "thus",
+        "tidings",
+        "what-soever",
+        "wherewith",
+        "which",
+        "work."
+      ]
+    },
+    "H559": {
+      "strong": "H559",
+      "language": "hebrew",
+      "lemma": "אָמַר",
+      "translit": "ʼâmar",
+      "gloss_nl": "zeggen; spreken; bevelen; beweren",
+      "gloss_en": "to say (used with great latitude)",
+      "usage_nl": [
+        "had",
+        "zeide",
+        "zij",
+        "zeggen",
+        "sprak",
+        "zeggende",
+        "zeg",
+        "spreek",
+        "gezegd",
+        "zeiden",
+        "spraken",
+        "zeidet",
+        "ik",
+        "zal",
+        "zegt",
+        "zegge",
+        "zult",
+        "heeft",
+        "heb",
+        "hij",
+        "klaarlijk",
+        "gij",
+        "noemen",
+        "worden"
+      ],
+      "usage_en": [
+        "said",
+        "spake",
+        "saying",
+        "say",
+        "told",
+        "speak",
+        "tell",
+        "avouched",
+        "answer",
+        "saith",
+        "indeed",
+        "answered",
+        "sayest",
+        "saidst",
+        "call",
+        "termed",
+        "appoint",
+        "avouch",
+        "bid",
+        "boast self",
+        "certify",
+        "challenge",
+        "charge",
+        "at the",
+        "give command-ment",
+        "commune",
+        "consider",
+        "declare",
+        "demand",
+        "desire",
+        "determine",
+        "expressly",
+        "intend",
+        "name",
+        "plainly",
+        "promise",
+        "publish",
+        "report",
+        "require",
+        "speak against",
+        "of",
+        "still",
+        "suppose",
+        "talk",
+        "term",
+        "that is",
+        "think",
+        "use speech",
+        "utter",
+        "verily",
+        "yet."
+      ]
+    },
+    "H1121": {
+      "strong": "H1121",
+      "language": "hebrew",
+      "lemma": "בֵּן",
+      "translit": "bên",
+      "gloss_nl": "zoon; afstammeling; kind; lid van een groep",
+      "gloss_en": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+      "usage_nl": [
+        "zoon",
+        "zoons",
+        "oud",
+        "zonen",
+        "jong",
+        "kinderen",
+        "vreemden",
+        "eenjarig",
+        "eenjarige",
+        "jonge",
+        "jongen",
+        "mannen",
+        "kindskinderen",
+        "kind",
+        "kindskind",
+        "heeft",
+        "weiden",
+        "mensenkinderen"
+      ],
+      "usage_en": [
+        "son",
+        "old",
+        "children",
+        "sons",
+        "young",
+        "first",
+        "meet",
+        "sons'",
+        "children's",
+        "son's",
+        "worthy",
+        "child",
+        "breed",
+        "afflicted",
+        "age",
+        "ahoh- ammon- hachmon- lev- ite",
+        "anoint- ed one",
+        "appointed to",
+        "arrow",
+        "assyr- babylon- egypt- grec- ian",
+        "one born",
+        "bough",
+        "branch",
+        "young bullock",
+        "young calf",
+        "came up in",
+        "colt",
+        "common",
+        "corn",
+        "daughter",
+        "of first",
+        "firstborn",
+        "foal",
+        "very fruitful",
+        "postage",
+        "in",
+        "kid",
+        "lamb",
+        "man",
+        "mighty",
+        "nephew",
+        "people",
+        "rebel",
+        "robber",
+        "servant born",
+        "soldier",
+        "spark",
+        "steward",
+        "stranger",
+        "surely",
+        "them of",
+        "tumultuous one",
+        "valiant-est",
+        "whelp",
+        "young one",
+        "youth."
+      ]
+    },
+    "H3947": {
+      "strong": "H3947",
+      "language": "hebrew",
+      "lemma": "לָקַח",
+      "translit": "lâqach",
+      "gloss_nl": "nemen; grijpen; aanvaarden; halen; ontvangen",
+      "gloss_en": "to take (in the widest variety of applications)",
+      "usage_nl": [
+        "nam",
+        "zult",
+        "nemen",
+        "neem",
+        "namen",
+        "ontvangen",
+        "ik",
+        "wij",
+        "kreeg",
+        "aangenomen",
+        "ontvangt",
+        "genomen",
+        "neme",
+        "neemt",
+        "hebben",
+        "heeft",
+        "wedernemen",
+        "ingenomen",
+        "hale",
+        "worden",
+        "is",
+        "wegnemen",
+        "aannemen"
+      ],
+      "usage_en": [
+        "took",
+        "take",
+        "received",
+        "out",
+        "taken",
+        "receive",
+        "taketh",
+        "fetch",
+        "her",
+        "bring",
+        "have",
+        "away",
+        "accept",
+        "buy",
+        "carry away",
+        "drawn",
+        "get",
+        "infold",
+        "many",
+        "mingle",
+        "place",
+        "receive-ing",
+        "reserve",
+        "seize",
+        "send for",
+        "take away",
+        "-ing",
+        "up",
+        "use",
+        "win."
+      ]
+    },
+    "H259": {
+      "strong": "H259",
+      "language": "hebrew",
+      "lemma": "אֶחָד",
+      "translit": "ʼechâd",
+      "gloss_nl": null,
+      "gloss_en": "properly, united, i.e. one; or (as an ordinal) first",
+      "usage_nl": [
+        "een",
+        "eenmaal",
+        "eersten",
+        "ene",
+        "enen",
+        "enig",
+        "elf",
+        "enigen",
+        "enige",
+        "anderen",
+        "alleen"
+      ],
+      "usage_en": [
+        "one",
+        "other",
+        "once",
+        "first",
+        "every",
+        "each",
+        "any",
+        "eleven",
+        "another",
+        "certain",
+        "a",
+        "alone",
+        "alike",
+        "altogether",
+        "and",
+        "any-thing",
+        "apiece",
+        "a certain",
+        "dai- ly",
+        "each one",
+        "few",
+        "highway",
+        "a man",
+        "only",
+        "some",
+        "together"
+      ]
+    },
+    "H6086": {
+      "strong": "H6086",
+      "language": "hebrew",
+      "lemma": "עֵץ",
+      "translit": "ʻêts",
+      "gloss_nl": null,
+      "gloss_en": "a tree (from its firmness); hence, wood (plural sticks)",
+      "usage_nl": [
+        "geboomte",
+        "bomen",
+        "hout",
+        "houten",
+        "boom",
+        "steel"
+      ],
+      "usage_en": [
+        "trees",
+        "wood",
+        "tree",
+        "helve",
+        "stock",
+        "stocks",
+        "carpenter",
+        "gallows",
+        "pine",
+        "plank",
+        "staff",
+        "stalk",
+        "stick",
+        "timber",
+        "wood."
+      ]
+    },
+    "H3789": {
+      "strong": "H3789",
+      "language": "hebrew",
+      "lemma": "כָּתַב",
+      "translit": "kâthab",
+      "gloss_nl": null,
+      "gloss_en": "to grave, by implication, to write (describe, inscribe, prescribe, subscribe)",
+      "usage_nl": [
+        "schreef",
+        "schrijven",
+        "beschreven",
+        "hij",
+        "schrijft",
+        "afschrijven",
+        "geschreven",
+        "zijn",
+        "is"
+      ],
+      "usage_en": [
+        "wrote",
+        "write",
+        "written",
+        "writing",
+        "describe",
+        "record",
+        "prescribe",
+        "subscribe",
+        "write-ing",
+        "-ten."
+      ]
+    },
+    "H3063": {
+      "strong": "H3063",
+      "language": "hebrew",
+      "lemma": "יְהוּדָה",
+      "translit": "Yᵉhûwdâh",
+      "gloss_nl": "Juda; lofprijs",
+      "gloss_en": "Jehudah (or Judah), the name of five Israelites; also of the tribe descended from the first, and of its territory",
+      "usage_nl": [
+        "juda"
+      ],
+      "usage_en": [
+        "judah",
+        "judah."
+      ]
+    },
+    "H3478": {
+      "strong": "H3478",
+      "language": "hebrew",
+      "lemma": "יִשְׂרָאֵל",
+      "translit": "Yisrâʼêl",
+      "gloss_nl": "Israël; hij die strijdt met God",
+      "gloss_en": "Jisrael, a symbolical name of Jacob; also (typically) of his posterity",
+      "usage_nl": [
+        "israels",
+        "israel",
+        "israelietischen",
+        "israelieten"
+      ],
+      "usage_en": [
+        "israel",
+        "israelites",
+        "israel's",
+        "israel."
+      ]
+    },
+    "H2270": {
+      "strong": "H2270",
+      "language": "hebrew",
+      "lemma": "חָבֵר",
+      "translit": "châbêr",
+      "gloss_nl": null,
+      "gloss_en": "an associate",
+      "usage_nl": [
+        "metgezellen"
+      ],
+      "usage_en": [
+        "companions",
+        "companion",
+        "fellow",
+        "knit together."
+      ]
+    },
+    "H3130": {
+      "strong": "H3130",
+      "language": "hebrew",
+      "lemma": "יוֹסֵף",
+      "translit": "Yôwçêph",
+      "gloss_nl": null,
+      "gloss_en": "Joseph, the name of seven Israelites",
+      "usage_nl": [
+        "jozef"
+      ],
+      "usage_en": [
+        "joseph",
+        "joseph. compare h3084 יְהוֹסֵף."
+      ]
+    },
+    "H669": {
+      "strong": "H669",
+      "language": "hebrew",
+      "lemma": "אֶפְרַיִם",
+      "translit": "ʼEphrayim",
+      "gloss_nl": null,
+      "gloss_en": "Ephrajim, a son of Joseph; also the tribe descended from him, and its territory",
+      "usage_nl": [
+        "efraim"
+      ],
+      "usage_en": [
+        "ephraim",
+        "ephraimites."
+      ]
+    },
+    "H1004": {
+      "strong": "H1004",
+      "language": "hebrew",
+      "lemma": "בַּיִת",
+      "translit": "bayith",
+      "gloss_nl": "huis; woning; familie; geslacht; tempel",
+      "gloss_en": "a house (in the greatest variation of applications, especially family, etc.)",
+      "usage_nl": [
+        "binnen",
+        "huis",
+        "huize",
+        "huizen",
+        "diensthuis",
+        "huisgezinnen",
+        "huizes",
+        "wijdte"
+      ],
+      "usage_en": [
+        "within",
+        "house",
+        "household",
+        "houses",
+        "households",
+        "home",
+        "contain",
+        "homeborn",
+        "court",
+        "daughter",
+        "door",
+        "dungeon",
+        "family",
+        "forth of",
+        "great as would contain",
+        "hangings",
+        "winter house-hold",
+        "inside-ward",
+        "palace",
+        "place",
+        "prison",
+        "steward",
+        "tablet",
+        "temple",
+        "web",
+        "within-out."
+      ]
+    },
+    "H120": {
+      "strong": "H120",
+      "language": "hebrew",
+      "lemma": "אָדָם",
+      "translit": "ʼâdâm",
+      "gloss_nl": null,
+      "gloss_en": "ruddy i.e. a human being (an individual or the species, mankind, etc.)",
+      "usage_nl": [
+        "mens",
+        "mensen",
+        "adams"
+      ],
+      "usage_en": [
+        "man",
+        "men",
+        "persons",
+        "men's",
+        "man's",
+        "adam",
+        "another",
+        "hypocrite",
+        "common sort",
+        "low",
+        "man mean",
+        "of low degree",
+        "person."
+      ]
+    },
+    "H7126": {
+      "strong": "H7126",
+      "language": "hebrew",
+      "lemma": "קָרַב",
+      "translit": "qârab",
+      "gloss_nl": null,
+      "gloss_en": "to approach (causatively, bring near) for whatever purpose",
+      "usage_nl": [
+        "waren",
+        "offeren",
+        "toebrengen",
+        "zal",
+        "bracht",
+        "brachten",
+        "naderden",
+        "zult",
+        "traden",
+        "gebracht",
+        "toe",
+        "komen",
+        "gij",
+        "naderen",
+        "naderdet",
+        "naakt",
+        "nadert",
+        "genaderd",
+        "toetreedt",
+        "naken",
+        "gijlieden"
+      ],
+      "usage_en": [
+        "offered",
+        "offer",
+        "bring",
+        "goeth",
+        "offereth",
+        "brought",
+        "came",
+        "near",
+        "nigh",
+        "camest",
+        "hand",
+        "approach",
+        "cause to approach",
+        "cause to bring forth",
+        "cause to come near",
+        "cause to draw near nigh",
+        "go near",
+        "be at hand",
+        "join",
+        "be near",
+        "present",
+        "produce",
+        "make ready",
+        "stand",
+        "take."
+      ]
+    },
+    "H3027": {
+      "strong": "H3027",
+      "language": "hebrew",
+      "lemma": "יָד",
+      "translit": "yâd",
+      "gloss_nl": "hand; macht; kracht; zijde; heerschappij",
+      "gloss_en": "a hand (the open one (indicating power, means, direction, etc.),",
+      "usage_nl": [
+        "hand",
+        "handen",
+        "dienst",
+        "zijden",
+        "handsteen",
+        "handinstrument",
+        "streek",
+        "plaats"
+      ],
+      "usage_en": [
+        "hand",
+        "hands",
+        "charge",
+        "coast",
+        "throwing",
+        "place",
+        "also",
+        "power",
+        "where",
+        "be able",
+        "about",
+        "armholes",
+        "at",
+        "axletree",
+        "because of",
+        "beside",
+        "border",
+        "bounty",
+        "broad",
+        "broken- handed",
+        "by",
+        "consecrate",
+        "creditor",
+        "custody",
+        "debt",
+        "dominion",
+        "enough",
+        "fellowship",
+        "force",
+        "from",
+        "hand-staves",
+        "-y work",
+        "he",
+        "himself",
+        "in",
+        "labour",
+        "large",
+        "ledge",
+        "left- handed",
+        "means",
+        "mine",
+        "ministry",
+        "near",
+        "of",
+        "order",
+        "ordinance",
+        "our",
+        "parts",
+        "pain",
+        "presumptuously",
+        "service",
+        "side",
+        "sore",
+        "state",
+        "stay",
+        "draw with strength",
+        "stroke",
+        "swear",
+        "terror",
+        "thee",
+        "by them",
+        "themselves",
+        "thine own",
+        "thou",
+        "through",
+        "thumb",
+        "times",
+        "to",
+        "under",
+        "us",
+        "wait on",
+        "way- side",
+        "wide",
+        "with him",
+        "me",
+        "you",
+        "work",
+        "yield",
+        "yourselves."
+      ]
+    },
+    "H5971": {
+      "strong": "H5971",
+      "language": "hebrew",
+      "lemma": "עַם",
+      "translit": "ʻam",
+      "gloss_nl": "volk; natie; gemeenschap; inwoners",
+      "gloss_en": "a people (as a congregated unit); specifically, a tribe (as those of Israel); hence (collectively) troops or attendants; figuratively, a flock",
+      "usage_nl": [
+        "volk",
+        "volks",
+        "volken",
+        "krijgsvolk",
+        "heirlegers",
+        "erfvolk"
+      ],
+      "usage_en": [
+        "people",
+        "of",
+        "nations",
+        "nation",
+        "folk",
+        "men",
+        "people."
+      ]
+    },
+    "H5046": {
+      "strong": "H5046",
+      "language": "hebrew",
+      "lemma": "נָגַד",
+      "translit": "nâgad",
+      "gloss_nl": null,
+      "gloss_en": "properly, to front, i.e. stand boldly out opposite; by implication (causatively), to manifest; figuratively, to announce (always by word of mouth to one present); specifically, to expose, predict, explain, praise",
+      "usage_nl": [
+        "aangezegd",
+        "hij",
+        "zeggen",
+        "aanzeggen",
+        "verklaar",
+        "ik",
+        "maken",
+        "zeide",
+        "aan",
+        "gemaakt",
+        "verkondig"
+      ],
+      "usage_en": [
+        "tell",
+        "declared",
+        "shew",
+        "told",
+        "profess",
+        "denounce",
+        "declare",
+        "bewray",
+        "certainly",
+        "certify",
+        "declare-ing",
+        "expound",
+        "fully",
+        "messenger",
+        "plainly",
+        "rehearse",
+        "report",
+        "shew forth",
+        "speak",
+        "surely",
+        "utter."
+      ]
+    },
+    "H1696": {
+      "strong": "H1696",
+      "language": "hebrew",
+      "lemma": "דָבַר",
+      "translit": "dâbar",
+      "gloss_nl": "spreken; zeggen; verkondigen; toespreken",
+      "gloss_en": "perhaps properly, to arrange; but used figuratively (of words), to speak; rarely (in a destructive sense) to subdue",
+      "usage_nl": [
+        "had",
+        "sprak",
+        "spreek",
+        "uitgesproken",
+        "spraken",
+        "spreken",
+        "heeft",
+        "spreekt",
+        "hebt",
+        "sprekende",
+        "gesproken",
+        "gij",
+        "zal",
+        "spraakt",
+        "hebben",
+        "spreke"
+      ],
+      "usage_en": [
+        "spoken",
+        "spake",
+        "speak",
+        "declared",
+        "commanded",
+        "saith",
+        "said",
+        "promised",
+        "out",
+        "talked",
+        "talk",
+        "speaking",
+        "speaketh",
+        "speakest",
+        "answer",
+        "appoint",
+        "bid",
+        "command",
+        "commune",
+        "declare",
+        "destroy",
+        "give",
+        "name",
+        "promise",
+        "pronounce",
+        "rehearse",
+        "say",
+        "be spokesman",
+        "subdue",
+        "teach",
+        "tell",
+        "think",
+        "use entreaties",
+        "utter",
+        "well",
+        "work."
+      ]
+    },
+    "H136": {
+      "strong": "H136",
+      "language": "hebrew",
+      "lemma": "אֲדֹנָי",
+      "translit": "ʼĂdônây",
+      "gloss_nl": null,
+      "gloss_en": "the Lord (used as a proper name of God only)",
+      "usage_nl": [
+        "heere",
+        "heeren"
+      ],
+      "usage_en": [
+        "lord",
+        "my lord."
+      ]
+    },
+    "H3069": {
+      "strong": "H3069",
+      "language": "hebrew",
+      "lemma": "יְהֹוִה",
+      "translit": "Yᵉhôvih",
+      "gloss_nl": null,
+      "gloss_en": "{YHWH}",
+      "usage_nl": [
+        "heere",
+        "heeren"
+      ],
+      "usage_en": [
+        "god",
+        "god."
+      ]
+    },
+    "H7626": {
+      "strong": "H7626",
+      "language": "hebrew",
+      "lemma": "שֵׁבֶט",
+      "translit": "shêbeṭ",
+      "gloss_nl": "stam; scepter; roede",
+      "gloss_en": "a scion, i.e. (literally) a stick (for punishing, writing, fighting, ruling, walking, etc.) or (figuratively) a clan",
+      "usage_nl": [
+        "stam",
+        "stammen"
+      ],
+      "usage_en": [
+        "tribe",
+        "tribes",
+        "correction",
+        "dart",
+        "rod",
+        "sceptre",
+        "staff",
+        "tribe."
+      ]
+    },
+    "H5414": {
+      "strong": "H5414",
+      "language": "hebrew",
+      "lemma": "נָתַן",
+      "translit": "nâthan",
+      "gloss_nl": "geven; stellen; maken; toewijzen; overleveren",
+      "gloss_en": "to give, used with greatest latitude of application (put, make, etc.)",
+      "usage_nl": [
+        "gaf",
+        "werpen",
+        "leggen",
+        "doen",
+        "wedergeven",
+        "geven",
+        "zal",
+        "zult",
+        "geef",
+        "worden",
+        "werd",
+        "ganselijk",
+        "heb",
+        "leg",
+        "worde",
+        "heeft",
+        "had",
+        "gegeven",
+        "boven",
+        "zou",
+        "stelde",
+        "levere",
+        "gave",
+        "ik",
+        "geeft",
+        "hebben",
+        "geve",
+        "stel",
+        "uitspreken",
+        "voorstel",
+        "maak",
+        "gevet",
+        "mildelijk",
+        "steken",
+        "stellen",
+        "zetten",
+        "toegelaten",
+        "gevende",
+        "legden",
+        "hebt",
+        "zette",
+        "maken",
+        "dat",
+        "ware",
+        "voorgesteld",
+        "hij",
+        "acht",
+        "maakt",
+        "zwijgt",
+        "verheven"
+      ],
+      "usage_en": [
+        "gave",
+        "cast",
+        "put",
+        "putting",
+        "give",
+        "make",
+        "given",
+        "surely",
+        "avenge",
+        "appoint",
+        "add",
+        "set",
+        "made",
+        "deliver",
+        "giveth",
+        "delivered",
+        "them",
+        "shewed",
+        "lay",
+        "giving",
+        "send",
+        "yield",
+        "shew",
+        "turn",
+        "bestow",
+        "givest",
+        "thrust",
+        "suffered",
+        "up",
+        "laid",
+        "cause",
+        "were",
+        "count",
+        "grant",
+        "bringeth",
+        "direct",
+        "yelled",
+        "apply",
+        "ascribe",
+        "assign",
+        "be healed",
+        "bring forth",
+        "hither",
+        "charge",
+        "come",
+        "commit",
+        "consider",
+        "cry",
+        "deliver up",
+        "distribute",
+        "do",
+        "doubtless",
+        "without fail",
+        "fasten",
+        "frame",
+        "get",
+        "give forth",
+        "over",
+        "hang up",
+        "have",
+        "indeed",
+        "lay unto charge",
+        "give leave",
+        "lend",
+        "let out",
+        "lie",
+        "lift up",
+        "o that",
+        "occupy",
+        "offer",
+        "ordain",
+        "pay",
+        "perform",
+        "place",
+        "pour",
+        "print",
+        "pull",
+        "put forth",
+        "recompense",
+        "render",
+        "requite",
+        "restore",
+        "send out",
+        "set forth",
+        "shoot forth up",
+        "sing",
+        "slander",
+        "strike",
+        "sub- mit",
+        "suffer",
+        "take",
+        "trade",
+        "utter",
+        "weep",
+        "willingly",
+        "withdraw",
+        "would to god",
+        "yield."
+      ]
+    },
+    "H6213": {
+      "strong": "H6213",
+      "language": "hebrew",
+      "lemma": "עָשָׂה",
+      "translit": "ʻâsâh",
+      "gloss_nl": "maken; doen; volbrengen; handelen; bereiden",
+      "gloss_en": "to do or make, in the broadest sense and widest application",
+      "usage_nl": [
+        "deed",
+        "gemaakt",
+        "maakte",
+        "doet",
+        "heb",
+        "doen",
+        "heeft",
+        "maken",
+        "bereiden",
+        "hebben",
+        "was",
+        "worden",
+        "deden",
+        "had",
+        "zult",
+        "geoefend",
+        "hebt",
+        "hadden",
+        "kan",
+        "deedt",
+        "maakt",
+        "doe",
+        "verkregen",
+        "verkrijgen",
+        "doende",
+        "ik",
+        "gedaan",
+        "houdt",
+        "houden",
+        "zal",
+        "voeren",
+        "voert",
+        "besnijden",
+        "verrichtte",
+        "hij",
+        "zij",
+        "gij",
+        "bereidden",
+        "maker"
+      ],
+      "usage_en": [
+        "did",
+        "made",
+        "doest",
+        "done",
+        "do",
+        "offer",
+        "make",
+        "sacrifice",
+        "doeth",
+        "ordained",
+        "offered",
+        "so",
+        "executed",
+        "didst",
+        "perform",
+        "shewing",
+        "keep",
+        "deal",
+        "gotten",
+        "get",
+        "doing",
+        "execute",
+        "wrought",
+        "observe",
+        "committed",
+        "commit",
+        "maketh",
+        "pare",
+        "about",
+        "shewed",
+        "dress",
+        "dressed",
+        "maker",
+        "accomplish",
+        "procured",
+        "advance",
+        "appoint",
+        "apt",
+        "be at",
+        "become",
+        "bear",
+        "bestow",
+        "bring forth",
+        "bruise",
+        "be busy",
+        "certainly",
+        "have the charge of",
+        "deal with",
+        "deck",
+        "displease",
+        "ready dress-ed",
+        "put in execute-ion",
+        "exercise",
+        "fashion",
+        "feast",
+        "fight- ing man",
+        "finish",
+        "fit",
+        "fly",
+        "follow",
+        "fulfill",
+        "furnish",
+        "gather",
+        "go about",
+        "govern",
+        "grant",
+        "great",
+        "hinder",
+        "hold a feast",
+        "indeed",
+        "be industrious",
+        "journey",
+        "labour",
+        "maintain",
+        "be meet",
+        "be occupied",
+        "officer",
+        "bring come to pass",
+        "pracise",
+        "prepare",
+        "procure",
+        "provide",
+        "put",
+        "requite",
+        "serve",
+        "set",
+        "shew",
+        "sin",
+        "spend",
+        "surely",
+        "take",
+        "thoroughly",
+        "trim",
+        "very",
+        "vex",
+        "be warr- ior",
+        "work-man",
+        "yield",
+        "use."
+      ]
+    },
+    "H5869": {
+      "strong": "H5869",
+      "language": "hebrew",
+      "lemma": "עַיִן",
+      "translit": "ʻayin",
+      "gloss_nl": "oog; bron; aanzien; inzicht; oogopslag",
+      "gloss_en": "an eye (literally or figuratively); by analogy, a fountain (as the eye of the landscape)",
+      "usage_nl": [
+        "ogen",
+        "waterfonteinen",
+        "goed",
+        "oog",
+        "fonteinen"
+      ],
+      "usage_en": [
+        "sight",
+        "eyes",
+        "fountains",
+        "think",
+        "eye",
+        "thee",
+        "presence",
+        "fountain",
+        "seemeth",
+        "affliction",
+        "outward appearance",
+        "before",
+        "think best",
+        "colour",
+        "conceit",
+        "be content",
+        "countenance",
+        "displease",
+        "eye-brow",
+        "-d",
+        "-sight",
+        "face",
+        "favour",
+        "furrow from the margin",
+        "him",
+        "humble",
+        "knowledge",
+        "look",
+        "well",
+        "me",
+        "open-ly",
+        "not please",
+        "regard",
+        "resemblance",
+        "them",
+        "us",
+        "you-rselves."
+      ]
+    },
+    "H996": {
+      "strong": "H996",
+      "language": "hebrew",
+      "lemma": "בֵּין",
+      "translit": "bêyn",
+      "gloss_nl": null,
+      "gloss_en": "between (repeated before each noun, often with other particles); also as a conjunction, either...or",
+      "usage_nl": [
+        "tussen"
+      ],
+      "usage_en": [
+        "among",
+        "asunder",
+        "at",
+        "between -twixt...and",
+        "from the widest",
+        "in",
+        "out of",
+        "whether it be...or",
+        "within."
+      ]
+    },
+    "H1471": {
+      "strong": "H1471",
+      "language": "hebrew",
+      "lemma": "גּוֹי",
+      "translit": "gôwy",
+      "gloss_nl": "volk; natie; heidenen; vreemde volkeren",
+      "gloss_en": "a foreign nation; hence, a Gentile; also (figuratively) a troop of animals, or a flight of locusts",
+      "usage_nl": [
+        "volk",
+        "heidenen",
+        "volks",
+        "volken"
+      ],
+      "usage_en": [
+        "nation",
+        "heathen",
+        "nations",
+        "gentiles",
+        "gentile",
+        "people."
+      ]
+    },
+    "H1980": {
+      "strong": "H1980",
+      "language": "hebrew",
+      "lemma": "הָלַךְ",
+      "translit": "hâlak",
+      "gloss_nl": null,
+      "gloss_en": "to walk (in a great variety of applications, literally and figuratively)",
+      "usage_nl": [
+        "heen",
+        "wandelt",
+        "hebt",
+        "wandelde",
+        "hebben",
+        "gaat",
+        "heengaan",
+        "henengaan",
+        "wandelen",
+        "gingen",
+        "toe",
+        "ging",
+        "henen",
+        "henentrekken",
+        "heeft",
+        "gaan",
+        "komen",
+        "ga",
+        "en",
+        "nagewandeld"
+      ],
+      "usage_en": [
+        "went",
+        "goeth",
+        "came",
+        "walk",
+        "go",
+        "walketh",
+        "on",
+        "walking",
+        "come",
+        "walked",
+        "gone",
+        "up",
+        "all along",
+        "apace",
+        "behave self",
+        "on continually",
+        "be conversant",
+        "depart",
+        "be eased",
+        "enter",
+        "exercise self",
+        "follow",
+        "forth",
+        "forward",
+        "get",
+        "go about",
+        "abroad",
+        "along",
+        "away",
+        "out",
+        "up and down",
+        "greater",
+        "grow",
+        "be wont to haunt",
+        "lead",
+        "march",
+        "more and more",
+        "move self",
+        "needs",
+        "pass away",
+        "be at the point",
+        "quite",
+        "run along",
+        "send",
+        "speedily",
+        "spread",
+        "still",
+        "surely",
+        "tale-bearer",
+        "travel-ler",
+        "walk abroad",
+        "to and fro",
+        "to places",
+        "wander",
+        "wax",
+        "way- faring man",
+        "be weak",
+        "whirl."
+      ]
+    },
+    "H6908": {
+      "strong": "H6908",
+      "language": "hebrew",
+      "lemma": "קָבַץ",
+      "translit": "qâbats",
+      "gloss_nl": null,
+      "gloss_en": "to grasp, i.e. collect",
+      "usage_nl": [
+        "verzamelen",
+        "vergaderen",
+        "verzamel",
+        "verzamelde",
+        "zich",
+        "vergaderd",
+        "worden",
+        "zullen"
+      ],
+      "usage_en": [
+        "gather",
+        "gathered",
+        "together",
+        "assemble selves",
+        "gather bring together",
+        "selves together",
+        "up",
+        "heap",
+        "resort",
+        "surely",
+        "take up."
+      ]
+    },
+    "H5439": {
+      "strong": "H5439",
+      "language": "hebrew",
+      "lemma": "סָבִיב",
+      "translit": "çâbîyb",
+      "gloss_nl": null,
+      "gloss_en": "(as noun) a circle, neighbour, or environs; but chiefly (as adverb, with or without preposition) around",
+      "usage_nl": [
+        "rondom"
+      ],
+      "usage_en": [
+        "about",
+        "place",
+        "round about",
+        "circuit",
+        "compass",
+        "on every side."
+      ]
+    },
+    "H935": {
+      "strong": "H935",
+      "language": "hebrew",
+      "lemma": "בּוֹא",
+      "translit": "bôwʼ",
+      "gloss_nl": "komen; ingaan; brengen; arriveren; binnengaan",
+      "gloss_en": "to go or come (in a wide variety of applications)",
+      "usage_nl": [
+        "ga",
+        "gaan",
+        "dragen",
+        "ingaan",
+        "komen",
+        "ging",
+        "is",
+        "zijn",
+        "brengen",
+        "hebben",
+        "kwam",
+        "inga",
+        "inleide",
+        "zij",
+        "kwamen",
+        "waren",
+        "lijdt",
+        "brachten",
+        "gingen",
+        "aankwamen",
+        "ingaat",
+        "komt",
+        "gaat",
+        "daarin",
+        "gekomen",
+        "zullen",
+        "kwaamt",
+        "inkomen",
+        "inkomt",
+        "ingebracht",
+        "inbracht",
+        "brengt",
+        "in",
+        "zijt",
+        "inkomet",
+        "heengaat",
+        "ondergaat",
+        "gegaan",
+        "kome",
+        "zijnde",
+        "zult",
+        "ondergaan",
+        "ben",
+        "gebracht",
+        "zal",
+        "inbrengen",
+        "inbreng",
+        "breng",
+        "bracht",
+        "ik",
+        "inbrenge"
+      ],
+      "usage_en": [
+        "come",
+        "bring",
+        "goeth",
+        "went",
+        "in",
+        "down",
+        "brought",
+        "out",
+        "came",
+        "abide",
+        "abideth",
+        "go",
+        "fallen",
+        "coming",
+        "entrance",
+        "goest",
+        "bringeth",
+        "pass",
+        "employ",
+        "enter",
+        "comest",
+        "up",
+        "cometh",
+        "entered",
+        "apply",
+        "attain",
+        "be",
+        "befall",
+        "besiege",
+        "bring forth",
+        "into",
+        "to pass",
+        "call",
+        "carry",
+        "certainly",
+        "cause",
+        "let",
+        "thing for to come against",
+        "upon",
+        "depart",
+        "doubtless again",
+        "eat",
+        "cause to enter in",
+        "-tering",
+        "-trance",
+        "-try",
+        "be fallen",
+        "fetch",
+        "follow",
+        "get",
+        "give",
+        "go down",
+        "to war",
+        "grant",
+        "have",
+        "indeed",
+        "in- vade",
+        "lead",
+        "lift up",
+        "mention",
+        "pull in",
+        "put",
+        "resort",
+        "run down",
+        "send",
+        "set",
+        "well stricken in age",
+        "surely",
+        "take in",
+        "way."
+      ]
+    },
+    "H127": {
+      "strong": "H127",
+      "language": "hebrew",
+      "lemma": "אֲדָמָה",
+      "translit": "ʼădâmâh",
+      "gloss_nl": null,
+      "gloss_en": "soil (from its general redness)",
+      "usage_nl": [
+        "land",
+        "aardbodem",
+        "lands",
+        "aardrijk"
+      ],
+      "usage_en": [
+        "land",
+        "earth",
+        "ground",
+        "country",
+        "husband-man -ry",
+        "land."
+      ]
+    },
+    "H776": {
+      "strong": "H776",
+      "language": "hebrew",
+      "lemma": "אֶרֶץ",
+      "translit": "ʼerets",
+      "gloss_nl": "land; aarde; gebied; de wereld",
+      "gloss_en": "the earth (at large, or partitively a land)",
+      "usage_nl": [
+        "egypteland",
+        "land",
+        "lands",
+        "aarde",
+        "lande",
+        "aardrijks",
+        "aardrijk",
+        "aardbodems"
+      ],
+      "usage_en": [
+        "land",
+        "earth",
+        "country",
+        "ground",
+        "world",
+        "common",
+        "field",
+        "natins",
+        "way",
+        "wilderness",
+        "world."
+      ]
+    },
+    "H2022": {
+      "strong": "H2022",
+      "language": "hebrew",
+      "lemma": "הַר",
+      "translit": "har",
+      "gloss_nl": null,
+      "gloss_en": "a mountain or range of hills (sometimes used figuratively)",
+      "usage_nl": [
+        "berg",
+        "gebergte",
+        "bergen",
+        "olijfberg",
+        "bergs"
+      ],
+      "usage_en": [
+        "mount",
+        "mountains",
+        "hills",
+        "mountain",
+        "hill",
+        "hill country",
+        "mount-ain",
+        "promotion."
+      ]
+    },
+    "H4428": {
+      "strong": "H4428",
+      "language": "hebrew",
+      "lemma": "מֶלֶךְ",
+      "translit": "melek",
+      "gloss_nl": "koning; vorst; alleenheerser",
+      "gloss_en": "a king",
+      "usage_nl": [
+        "koningen",
+        "koning",
+        "konings"
+      ],
+      "usage_en": [
+        "kings",
+        "king",
+        "king's",
+        "royal."
+      ]
+    },
+    "H5750": {
+      "strong": "H5750",
+      "language": "hebrew",
+      "lemma": "עוֹד",
+      "translit": "ʻôwd",
+      "gloss_nl": null,
+      "gloss_en": "properly, iteration or continuance; used only adverbially (with or without preposition), again, repeatedly, still, more",
+      "usage_nl": [
+        "meer"
+      ],
+      "usage_en": [
+        "else",
+        "since",
+        "again",
+        "all life long",
+        "at all",
+        "besides",
+        "but",
+        "further-more",
+        "henceforth",
+        "any longer",
+        "any more-over",
+        "once",
+        "be still",
+        "when",
+        "good",
+        "the while having being",
+        "as",
+        "because",
+        "whether",
+        "while yet within."
+      ]
+    },
+    "H8147": {
+      "strong": "H8147",
+      "language": "hebrew",
+      "lemma": "שְׁנַיִם",
+      "translit": "shᵉnayim",
+      "gloss_nl": null,
+      "gloss_en": "two; also (as ordinal) twofold",
+      "usage_nl": [
+        "beiden",
+        "twee",
+        "beide",
+        "twaalf",
+        "dubbele",
+        "twaalfde"
+      ],
+      "usage_en": [
+        "them",
+        "two",
+        "both",
+        "twelve",
+        "double",
+        "twelfth",
+        "couple",
+        "second",
+        "twain",
+        "twenty sixscore thousand",
+        "twice",
+        "two."
+      ]
+    },
+    "H4467": {
+      "strong": "H4467",
+      "language": "hebrew",
+      "lemma": "מַמְלָכָה",
+      "translit": "mamlâkâh",
+      "gloss_nl": null,
+      "gloss_en": "dominion, i.e. (abstractly) the estate (rule) or (concretely) the country (realm)",
+      "usage_nl": [
+        "koninkrijk",
+        "koninkrijks",
+        "koninkrijken"
+      ],
+      "usage_en": [
+        "kingdom",
+        "kingdoms",
+        "king's",
+        "reign",
+        "royal."
+      ]
+    },
+    "H2673": {
+      "strong": "H2673",
+      "language": "hebrew",
+      "lemma": "חָצָה",
+      "translit": "châtsâh",
+      "gloss_nl": null,
+      "gloss_en": "to cut or split in two; to halve",
+      "usage_nl": [
+        "deel",
+        "helften",
+        "had"
+      ],
+      "usage_en": [
+        "divide",
+        "parts",
+        "divided",
+        "live out half",
+        "reach to the midst",
+        "participle"
+      ]
+    },
+    "H2930": {
+      "strong": "H2930",
+      "language": "hebrew",
+      "lemma": "טָמֵא",
+      "translit": "ṭâmêʼ",
+      "gloss_nl": null,
+      "gloss_en": "to be foul, especially in a ceremial or moral sense (contaminated)",
+      "usage_nl": [
+        "is",
+        "zijn",
+        "worden",
+        "verontreinigt",
+        "verontreinigen",
+        "geworden",
+        "gij",
+        "verontreinigd"
+      ],
+      "usage_en": [
+        "unclean",
+        "uncleanness",
+        "defile",
+        "defiled",
+        "polluted",
+        "defile self",
+        "pollute self",
+        "be make",
+        "make self",
+        "pronounce unclean",
+        "utterly."
+      ]
+    },
+    "H1544": {
+      "strong": "H1544",
+      "language": "hebrew",
+      "lemma": "גִּלּוּל",
+      "translit": "gillûwl",
+      "gloss_nl": null,
+      "gloss_en": "properly, a log (as round); by implication, an idol",
+      "usage_nl": [
+        "drekgoden"
+      ],
+      "usage_en": [
+        "idols",
+        "idol."
+      ]
+    },
+    "H8251": {
+      "strong": "H8251",
+      "language": "hebrew",
+      "lemma": "שִׁקּוּץ",
+      "translit": "shiqqûwts",
+      "gloss_nl": null,
+      "gloss_en": "disgusting, i.e. filthy; especially idolatrous or (concretely) an idol",
+      "usage_nl": [
+        "verfoeiselen"
+      ],
+      "usage_en": [
+        "abominations",
+        "abominable filth idol",
+        "-ation",
+        "detestable thing."
+      ]
+    },
+    "H6588": {
+      "strong": "H6588",
+      "language": "hebrew",
+      "lemma": "פֶּשַׁע",
+      "translit": "peshaʻ",
+      "gloss_nl": null,
+      "gloss_en": "a revolt (national, moral or religious)",
+      "usage_nl": [
+        "overtredingen",
+        "overtreding"
+      ],
+      "usage_en": [
+        "transgressions",
+        "transgression",
+        "rebellion",
+        "sin",
+        "trespass."
+      ]
+    },
+    "H3467": {
+      "strong": "H3467",
+      "language": "hebrew",
+      "lemma": "יָשַׁע",
+      "translit": "yâshaʻ",
+      "gloss_nl": "verlossen; redden; helpen; zegevieren",
+      "gloss_en": "properly, to be open, wide or free, i.e. (by implication) to be safe; causatively, to free or succor",
+      "usage_nl": [
+        "verlossen",
+        "verloste",
+        "zijn",
+        "verlost",
+        "heiland",
+        "beschikt",
+        "behouden",
+        "verlos"
+      ],
+      "usage_en": [
+        "save",
+        "rescue",
+        "saved",
+        "saviour",
+        "salvation",
+        "at all",
+        "avenging",
+        "defend",
+        "deliver-er",
+        "help",
+        "preserve",
+        "be safe",
+        "bring having salvation",
+        "save-iour",
+        "get victory."
+      ]
+    },
+    "H4186": {
+      "strong": "H4186",
+      "language": "hebrew",
+      "lemma": "מוֹשָׁב",
+      "translit": "môwshâb",
+      "gloss_nl": null,
+      "gloss_en": "a seat; figuratively, a site; abstractly, a session; by extension an abode (the place or the time); by implication, population",
+      "usage_nl": [
+        "woningen",
+        "woonplaatsen"
+      ],
+      "usage_en": [
+        "dwellings",
+        "habitations",
+        "dwelt",
+        "assembly",
+        "dwell in",
+        "dwelling-place",
+        "wherein that dwelt in",
+        "inhabited place",
+        "seat",
+        "sitting",
+        "situation",
+        "sojourning."
+      ]
+    },
+    "H2398": {
+      "strong": "H2398",
+      "language": "hebrew",
+      "lemma": "חָטָא",
+      "translit": "châṭâʼ",
+      "gloss_nl": null,
+      "gloss_en": "properly, to miss; hence (figuratively and generally) to sin; by inference, to forfeit, lack, expiate, repent, (causatively) lead astray, condemn",
+      "usage_nl": [
+        "ontzondigen",
+        "worden",
+        "gezondigd",
+        "zondigen",
+        "zondigt",
+        "zondige"
+      ],
+      "usage_en": [
+        "purify",
+        "purified",
+        "sinned",
+        "sinneth",
+        "sin",
+        "sinful",
+        "bear the blame",
+        "cleanse",
+        "commit sin",
+        "by fault",
+        "harm he hath done",
+        "loss",
+        "miss",
+        "make offend-er",
+        "offer for sin",
+        "purge",
+        "purify self",
+        "make reconciliation",
+        "cause",
+        "make sin-ful",
+        "-ness",
+        "trespass."
+      ]
+    },
+    "H2891": {
+      "strong": "H2891",
+      "language": "hebrew",
+      "lemma": "טָהֵר",
+      "translit": "ṭâhêr",
+      "gloss_nl": null,
+      "gloss_en": "to be pure (physical sound, clear, unadulterated; Levitically, uncontaminated; morally, innocent or holy)",
+      "usage_nl": [
+        "reinigen",
+        "worden",
+        "is",
+        "zijn",
+        "worde",
+        "wordt"
+      ],
+      "usage_en": [
+        "cleanse",
+        "clean",
+        "be make",
+        "make self",
+        "pronounce clean",
+        "cleanse self",
+        "purge",
+        "purify-ier",
+        "self."
+      ]
+    },
+    "H430": {
+      "strong": "H430",
+      "language": "hebrew",
+      "lemma": "אֱלֹהִים",
+      "translit": "ʼĕlôhîym",
+      "gloss_nl": "God; de Almachtige; rechters (in juridische context)",
+      "gloss_en": "gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative",
+      "usage_nl": [
+        "god",
+        "gods",
+        "goden",
+        "godes",
+        "gode",
+        "heere"
+      ],
+      "usage_en": [
+        "god",
+        "gods",
+        "god's",
+        "judge",
+        "angels",
+        "exceeding",
+        "god gods -dess",
+        "-ly",
+        "very great",
+        "judges",
+        "mighty."
+      ]
+    },
+    "H5650": {
+      "strong": "H5650",
+      "language": "hebrew",
+      "lemma": "עֶבֶד",
+      "translit": "ʻebed",
+      "gloss_nl": null,
+      "gloss_en": "a servant",
+      "usage_nl": [
+        "knechten",
+        "knecht",
+        "dienstknecht",
+        "dienstknechten",
+        "knechts"
+      ],
+      "usage_en": [
+        "servants",
+        "servant",
+        "bondage",
+        "manservant",
+        "bondmen",
+        "menservants",
+        "bondman",
+        "servants'",
+        "bond- servant",
+        "man- servant."
+      ]
+    },
+    "H1732": {
+      "strong": "H1732",
+      "language": "hebrew",
+      "lemma": "דָּוִד",
+      "translit": "Dâvid",
+      "gloss_nl": "David; de geliefde",
+      "gloss_en": "David, the youngest son of Jesse",
+      "usage_nl": [
+        "david"
+      ],
+      "usage_en": [
+        "david",
+        "david."
+      ]
+    },
+    "H7462": {
+      "strong": "H7462",
+      "language": "hebrew",
+      "lemma": "רָעָה",
+      "translit": "râʻâh",
+      "gloss_nl": null,
+      "gloss_en": "to tend a flock; i.e. pasture it; intransitively, to graze (literally or figuratively); generally to rule; by extension, to associate with (as a friend)",
+      "usage_nl": [
+        "hebben",
+        "weiden",
+        "herder",
+        "herders",
+        "afgeweid"
+      ],
+      "usage_en": [
+        "shepherd",
+        "feed",
+        "pastors",
+        "broken",
+        "break",
+        "companion",
+        "keep company with",
+        "devour",
+        "eat up",
+        "evil entreat",
+        "use as a friend",
+        "make friendship with",
+        "herdman",
+        "keep sheep -er",
+        "pastor",
+        "shearing house",
+        "wander",
+        "waste."
+      ]
+    },
+    "H4941": {
+      "strong": "H4941",
+      "language": "hebrew",
+      "lemma": "מִשְׁפָּט",
+      "translit": "mishpâṭ",
+      "gloss_nl": "oordeel; recht; rechtspraak; verordening; rechtszaak",
+      "gloss_en": "properly, a verdict (favorable or unfavorable) pronounced judicially, especially a sentence or formal decree (human or (participant's) divine law, individual or collective), including the act, the place, the suit, the crime, and the penalty; abstractly, justice, including a participant's right or privilege (statutory or customary), or even a style",
+      "usage_nl": [
+        "rechtzaak",
+        "rechts",
+        "wijze",
+        "gericht",
+        "rechten",
+        "recht",
+        "oordeel",
+        "gerecht",
+        "gerichte",
+        "gerichten"
+      ],
+      "usage_en": [
+        "cause",
+        "judgment",
+        "manner",
+        "judgments",
+        "due",
+        "worthy",
+        "right",
+        "of",
+        "custom",
+        "ordinance",
+        "ordinances",
+        "adversary",
+        "ceremony",
+        "charge",
+        "crime",
+        "desert",
+        "determination",
+        "discretion",
+        "disposing",
+        "fashion",
+        "form",
+        "to be judged",
+        "just-ice",
+        "-ly",
+        "manner of law-ful",
+        "measure",
+        "due order",
+        "sentence",
+        "usest",
+        "wrong."
+      ]
+    },
+    "H3212": {
+      "strong": "H3212",
+      "language": "hebrew",
+      "lemma": "יָלַךְ",
+      "translit": "yâlak",
+      "gloss_nl": null,
+      "gloss_en": "to walk (literally or figuratively); causatively, to carry (in various senses)",
+      "usage_nl": [
+        "voort",
+        "ging",
+        "gingen",
+        "doorwandelden",
+        "gaan",
+        "wandelen",
+        "voorttrekken",
+        "ga",
+        "gaat",
+        "heeft",
+        "wandelende",
+        "heengaat",
+        "henen",
+        "zijn",
+        "heen",
+        "door",
+        "zijt",
+        "volgt",
+        "liep",
+        "toog",
+        "hij",
+        "navolgen",
+        "volgde",
+        "komt",
+        "wandelt",
+        "henengaan",
+        "zij",
+        "leidde",
+        "nawandeldet",
+        "nagewandeld",
+        "leidt",
+        "nawandelen"
+      ],
+      "usage_en": [
+        "departed",
+        "went",
+        "through",
+        "go",
+        "walking",
+        "walk",
+        "walkest",
+        "led",
+        "take",
+        "in",
+        "gone",
+        "bring",
+        "followed",
+        "follow",
+        "ran",
+        "back",
+        "now",
+        "come",
+        "on",
+        "wentest",
+        "walked",
+        "again",
+        "away",
+        "bear",
+        "carry away",
+        "come away",
+        "depart",
+        "flow",
+        "follow-ing",
+        "get away",
+        "hence",
+        "him",
+        "cause to",
+        "made go away",
+        "-ing",
+        "-ne",
+        "one's way",
+        "out",
+        "grow",
+        "lead forth",
+        "let down",
+        "march",
+        "prosper",
+        "pursue",
+        "cause to run",
+        "spread",
+        "take away -journey",
+        "vanish",
+        "cause to walk-ing",
+        "wax",
+        "be weak."
+      ]
+    },
+    "H2708": {
+      "strong": "H2708",
+      "language": "hebrew",
+      "lemma": "חֻקָּה",
+      "translit": "chuqqâh",
+      "gloss_nl": null,
+      "gloss_en": "{an enactment; hence, an appointment (of time, space, quantity, labor or usage)}",
+      "usage_nl": [
+        "inzetting",
+        "inzettingen"
+      ],
+      "usage_en": [
+        "statute",
+        "ordinance",
+        "statutes",
+        "appointed",
+        "custom",
+        "manner",
+        "site",
+        "statute."
+      ]
+    },
+    "H8104": {
+      "strong": "H8104",
+      "language": "hebrew",
+      "lemma": "שָׁמַר",
+      "translit": "shâmar",
+      "gloss_nl": null,
+      "gloss_en": "properly, to hedge about (as with thorns), i.e. guard; generally, to protect, attend to, etc.",
+      "usage_nl": [
+        "onderhouden",
+        "houden",
+        "waarnemen",
+        "waarnamen",
+        "wachten",
+        "bewaart",
+        "behoudt",
+        "u",
+        "waarneemt",
+        "onderhoudt",
+        "waar",
+        "vlijtig",
+        "hield",
+        "houdt",
+        "uzelven",
+        "naarstiglijk",
+        "bewaren",
+        "waarnemende",
+        "nemen",
+        "houdende",
+        "onderhielden",
+        "gaf",
+        "op",
+        "wachters"
+      ],
+      "usage_en": [
+        "keep",
+        "observe",
+        "kept",
+        "heed",
+        "beware",
+        "diligently",
+        "keepeth",
+        "keeping",
+        "observed",
+        "marked",
+        "watchmen",
+        "beward",
+        "be circumspect",
+        "take heed to self",
+        "keep-er",
+        "self",
+        "mark",
+        "look narrowly",
+        "preserve",
+        "regard",
+        "reserve",
+        "save self",
+        "sure",
+        "that lay wait for",
+        "watch-man."
+      ]
+    },
+    "H3427": {
+      "strong": "H3427",
+      "language": "hebrew",
+      "lemma": "יָשַׁב",
+      "translit": "yâshab",
+      "gloss_nl": "wonen; zitten; verblijven; gevestigd zijn",
+      "gloss_en": "properly, to sit down (specifically as judge. in ambush, in quiet); by implication, to dwell, to remain; causatively, to settle, to marry",
+      "usage_nl": [
+        "zich",
+        "zat",
+        "woonde",
+        "wonen",
+        "verbleef",
+        "blijven",
+        "inwoners",
+        "woont",
+        "bewonen",
+        "zijn",
+        "gebleven",
+        "woonden",
+        "gij",
+        "bleeft",
+        "gewoond",
+        "wij",
+        "zit",
+        "ik",
+        "zitten",
+        "hebt",
+        "samenwonen",
+        "hebben",
+        "blijft",
+        "blijve",
+        "blijf",
+        "bleef",
+        "moge",
+        "neder",
+        "gezeten",
+        "worden"
+      ],
+      "usage_en": [
+        "down",
+        "sat",
+        "dwelt",
+        "dwell",
+        "abode",
+        "sit",
+        "inhabitants",
+        "in",
+        "abide",
+        "remained",
+        "inhabit",
+        "sittest",
+        "dwellest",
+        "sitteth",
+        "remain",
+        "ease",
+        "tarry",
+        "set",
+        "inhabited",
+        "inhabitant",
+        "make to abide-ing",
+        "continue",
+        "cause to",
+        "make to dwell-ing",
+        "ease self",
+        "endure",
+        "establish",
+        "fail",
+        "habitation",
+        "haunt",
+        "make to inhabit-ant",
+        "make to keep house",
+        "lurking",
+        "marry-ing",
+        "bring again to place",
+        "return",
+        "seat",
+        "set-tle",
+        "down- sit-down",
+        "still",
+        "-ting down",
+        "-ting place -uate",
+        "take",
+        "tarry."
+      ]
+    },
+    "H3290": {
+      "strong": "H3290",
+      "language": "hebrew",
+      "lemma": "יַעֲקֹב",
+      "translit": "Yaʻăqôb",
+      "gloss_nl": null,
+      "gloss_en": "Jaakob, the Israelitish patriarch",
+      "usage_nl": [
+        "jakob",
+        "jakobs"
+      ],
+      "usage_en": [
+        "jacob",
+        "jacob."
+      ]
+    },
+    "H1": {
+      "strong": "H1",
+      "language": "hebrew",
+      "lemma": "אָב",
+      "translit": "ʼâb",
+      "gloss_nl": "vader; voorvader; stamvader",
+      "gloss_en": "father, in a literal and immediate, or figurative and remote application",
+      "usage_nl": [
+        "vader",
+        "vaders",
+        "vaderlijk",
+        "vaderen"
+      ],
+      "usage_en": [
+        "father's",
+        "chief",
+        "fathers'",
+        "fathers",
+        "father",
+        "patrimony",
+        "fore- father-less",
+        "principal. compare names in 'abi-'."
+      ]
+    },
+    "H5769": {
+      "strong": "H5769",
+      "language": "hebrew",
+      "lemma": "עוֹלָם",
+      "translit": "ʻôwlâm",
+      "gloss_nl": "eeuwigheid; voor altijd; voortdurend",
+      "gloss_en": "properly, concealed, i.e. the vanishing point; generally, time out of mind (past or future), i.e. (practically) eternity; frequentatively, adverbial (especially with prepositional prefix) always",
+      "usage_nl": [
+        "eeuwigen",
+        "eeuwige",
+        "eeuwigheid",
+        "eeuwiglijk",
+        "ouds",
+        "eeuwig",
+        "oude"
+      ],
+      "usage_en": [
+        "everlasting",
+        "ever",
+        "old",
+        "lasting",
+        "eternal",
+        "never",
+        "time",
+        "alway-s",
+        "ancient time",
+        "any more",
+        "continuance",
+        "for",
+        "n- ever-lasting",
+        "-more",
+        "of old",
+        "long time",
+        "of old time",
+        "perpetual",
+        "at any time",
+        "beginning of the world without end. compare h5331 נֶצַח",
+        "h5703 עַד."
+      ]
+    },
+    "H5387": {
+      "strong": "H5387",
+      "language": "hebrew",
+      "lemma": "נָשִׂיא",
+      "translit": "nâsîyʼ",
+      "gloss_nl": null,
+      "gloss_en": "properly, an exalted one, i.e. a king or sheik; also a rising mist",
+      "usage_nl": [
+        "overste",
+        "oversten"
+      ],
+      "usage_en": [
+        "prince",
+        "princes",
+        "captain",
+        "chief",
+        "cloud",
+        "governor",
+        "ruler",
+        "vapour."
+      ]
+    },
+    "H5704": {
+      "strong": "H5704",
+      "language": "hebrew",
+      "lemma": "עַד",
+      "translit": "ʻad",
+      "gloss_nl": null,
+      "gloss_en": "as far (or long, or much) as, whether of space (even unto) or time (during, while, until) or degree (equally with)",
+      "usage_nl": [
+        "dat",
+        "tot",
+        "hoe",
+        "als",
+        "in",
+        "totdat",
+        "op",
+        "ondertussen",
+        "aan"
+      ],
+      "usage_en": [
+        "that",
+        "unto",
+        "for",
+        "against",
+        "and",
+        "as",
+        "at",
+        "before",
+        "by that",
+        "even to",
+        "for-asmuch as",
+        "hither- to",
+        "how long",
+        "into",
+        "as long much as",
+        "so that",
+        "till",
+        "toward",
+        "until",
+        "when",
+        "while",
+        "as yet."
+      ]
+    },
+    "H1285": {
+      "strong": "H1285",
+      "language": "hebrew",
+      "lemma": "בְּרִית",
+      "translit": "bᵉrîyth",
+      "gloss_nl": "verbond; overeenkomst; plechtige belofte",
+      "gloss_en": "a compact (because made by passing between pieces of flesh)",
+      "usage_nl": [
+        "verbond",
+        "verbonds"
+      ],
+      "usage_en": [
+        "covenant",
+        "confederacy",
+        "con- feder-ate",
+        "league."
+      ]
+    },
+    "H7965": {
+      "strong": "H7965",
+      "language": "hebrew",
+      "lemma": "שָׁלוֹם",
+      "translit": "shâlôwm",
+      "gloss_nl": "vrede; welzijn; heil; compleetheid; gezondheid",
+      "gloss_en": "safe, i.e. (figuratively) well, happy, friendly; also (abstractly) welfare, i.e. health, prosperity, peace",
+      "usage_nl": [
+        "vredes",
+        "vrede",
+        "vreedzaam"
+      ],
+      "usage_en": [
+        "peace",
+        "do",
+        "familiar",
+        "fare",
+        "favour",
+        "friend",
+        "great",
+        "good health",
+        "perfect",
+        "such as be at peace-able",
+        "-ably",
+        "prosper-ity",
+        "-ous",
+        "rest",
+        "safe-ty",
+        "salute",
+        "welfare",
+        "all is",
+        "be well",
+        "wholly."
+      ]
+    },
+    "H3772": {
+      "strong": "H3772",
+      "language": "hebrew",
+      "lemma": "כָּרַת",
+      "translit": "kârath",
+      "gloss_nl": null,
+      "gloss_en": "to cut (off, down or asunder); by implication, to destroy or consume; specifically, to covenant (i.e. make an alliance or bargain, originally by cutting flesh and passing between the pieces)",
+      "usage_nl": [
+        "maakten",
+        "zij",
+        "worden",
+        "gesnedene",
+        "heeft",
+        "gemaakt",
+        "maken",
+        "had",
+        "uitgeroeid",
+        "houwen",
+        "afhouwen",
+        "uitgesneden",
+        "maakt",
+        "ik",
+        "heb",
+        "uitroeien",
+        "uitroeide"
+      ],
+      "usage_en": [
+        "made",
+        "off",
+        "cut",
+        "make",
+        "down",
+        "maketh",
+        "lose",
+        "be chewed",
+        "be con-feder- ate",
+        "covenant",
+        "cut down",
+        "destroy",
+        "fail",
+        "feller",
+        "be freed",
+        "hew down",
+        "make a league covenant",
+        "perish",
+        "utterly",
+        "want."
+      ]
+    },
+    "H7235": {
+      "strong": "H7235",
+      "language": "hebrew",
+      "lemma": "רָבָה",
+      "translit": "râbâh",
+      "gloss_nl": null,
+      "gloss_en": "to increase (in whatever respect)",
+      "usage_nl": [
+        "boogschutter",
+        "maken",
+        "nemen",
+        "vermenigvuldigd",
+        "vele",
+        "vermenigvuldigdet",
+        "vermenigvuldigen",
+        "vermenigvuldige",
+        "vermenigvuldigt",
+        "zijn",
+        "vermenigvuldigende",
+        "vermenigvuldiget",
+        "bleef",
+        "maakt",
+        "veel",
+        "vermenigvuldigde",
+        "menigvuldiglijk"
+      ],
+      "usage_en": [
+        "archer",
+        "more",
+        "many",
+        "multiplied",
+        "increase",
+        "multiply",
+        "long",
+        "continued",
+        "increaseth",
+        "increased",
+        "abundantly",
+        "much",
+        "bring in abundance -antly",
+        "archer by mistake for h7232 רָבַב",
+        "be in authority",
+        "bring up",
+        "continue",
+        "enlarge",
+        "excel",
+        "exceeding-ly",
+        "be full of",
+        "be",
+        "make great-er",
+        "-ly",
+        "-ness",
+        "grow up",
+        "heap",
+        "be long",
+        "give",
+        "have",
+        "make",
+        "use many a time",
+        "any",
+        "give the",
+        "have more in number",
+        "ask",
+        "be so",
+        "gather",
+        "over",
+        "take",
+        "yield much greater",
+        "make to multiply",
+        "nourish",
+        "plenty-eous",
+        "process of time",
+        "sore",
+        "store",
+        "thoroughly",
+        "very."
+      ]
+    },
+    "H4720": {
+      "strong": "H4720",
+      "language": "hebrew",
+      "lemma": "מִקְדָּשׁ",
+      "translit": "miqdâsh",
+      "gloss_nl": null,
+      "gloss_en": "a consecrated thing or place, especially, a palace, sanctuary (whether of Jehovah or of idols) or asylum",
+      "usage_nl": [
+        "heiligdom",
+        "heiligdoms"
+      ],
+      "usage_en": [
+        "sanctuary",
+        "chapel",
+        "hallowed part",
+        "holy place",
+        "sanctuary."
+      ]
+    },
+    "H8432": {
+      "strong": "H8432",
+      "language": "hebrew",
+      "lemma": "תָּוֶךְ",
+      "translit": "tâvek",
+      "gloss_nl": null,
+      "gloss_en": "a bisection, i.e. (by implication) the centre",
+      "usage_nl": [
+        "midden",
+        "onder",
+        "binnen"
+      ],
+      "usage_en": [
+        "midst",
+        "among",
+        "in",
+        "wherein",
+        "half",
+        "home",
+        "unto",
+        "within",
+        "into",
+        "among-st",
+        "between",
+        "there-",
+        "where-",
+        "in-to",
+        "middle",
+        "mid-night",
+        "midst among",
+        "out of",
+        "through",
+        "with-in."
+      ]
+    },
+    "H4908": {
+      "strong": "H4908",
+      "language": "hebrew",
+      "lemma": "מִשְׁכָּן",
+      "translit": "mishkân",
+      "gloss_nl": null,
+      "gloss_en": "a residence (including a shepherd's hut, the lair of animals, figuratively, the grave; also the Temple); specifically, the Tabernacle (properly, its wooden walls)",
+      "usage_nl": [
+        "tabernakel",
+        "woningen"
+      ],
+      "usage_en": [
+        "tabernacle",
+        "habitations",
+        "dwelleth",
+        "dwelling place",
+        "habitation",
+        "tent."
+      ]
+    },
+    "H3045": {
+      "strong": "H3045",
+      "language": "hebrew",
+      "lemma": "יָדַע",
+      "translit": "yâdaʻ",
+      "gloss_nl": "kennen; weten; begrijpen; ervaren; erkennen",
+      "gloss_en": "to know (properly, to ascertain by seeing); used in a great variety of senses, figuratively, literally, euphemistically and inferentially (including observation, care, recognition; and causatively, instruction, designation, punishment, etc.)",
+      "usage_nl": [
+        "geweten",
+        "weten",
+        "heeft",
+        "hebben",
+        "hadden",
+        "worden",
+        "ervarene",
+        "kent",
+        "weet",
+        "maken",
+        "wetet",
+        "kendet",
+        "maakte",
+        "bekent",
+        "heb",
+        "hebt",
+        "kennen",
+        "zult",
+        "zijnde",
+        "verstaan",
+        "wistet",
+        "ken",
+        "kenden",
+        "achtte",
+        "had",
+        "bekende",
+        "worde",
+        "erkenne",
+        "kennis",
+        "onderwezen",
+        "gijlieden",
+        "gij",
+        "wete",
+        "kende",
+        "zijn"
+      ],
+      "usage_en": [
+        "wot",
+        "know",
+        "known",
+        "sure",
+        "knowledge",
+        "knoweth",
+        "teach",
+        "knowest",
+        "knewest",
+        "consider",
+        "knew",
+        "understand",
+        "perceive",
+        "taught",
+        "shewed",
+        "acknowledge",
+        "acquaintance-ted with",
+        "advise",
+        "answer",
+        "appoint",
+        "assuredly",
+        "be aware",
+        "un- awares",
+        "can-not",
+        "certainly",
+        "comprehend",
+        "could they",
+        "cunning",
+        "declare",
+        "be diligent",
+        "can",
+        "cause to discern",
+        "discover",
+        "endued with",
+        "familiar friend",
+        "famous",
+        "feel",
+        "can have",
+        "be ig- norant",
+        "instruct",
+        "kinsfolk",
+        "kinsman",
+        "cause to let",
+        "make know",
+        "come to give",
+        "have",
+        "take knowledge",
+        "have knowledge",
+        "be",
+        "make",
+        "make to be",
+        "make self known",
+        "be learned",
+        "lie by man",
+        "mark",
+        "privy to",
+        "prognosticator",
+        "regard",
+        "have respect",
+        "skilful",
+        "shew",
+        "can man of skill",
+        "be sure",
+        "of a surety",
+        "can tell",
+        "have understanding",
+        "will be",
+        "wist",
+        "wit",
+        "wot."
+      ]
+    },
+    "H6942": {
+      "strong": "H6942",
+      "language": "hebrew",
+      "lemma": "קָדַשׁ",
+      "translit": "qâdash",
+      "gloss_nl": null,
+      "gloss_en": "to be (causatively, make, pronounce or observe as) clean (ceremonially or morally)",
+      "usage_nl": [
+        "heiligen",
+        "heilige",
+        "worde",
+        "heiligt",
+        "hebt"
+      ],
+      "usage_en": [
+        "hallow",
+        "sanctify",
+        "hallowed",
+        "defiled",
+        "sanctified",
+        "appoint",
+        "bid",
+        "consecrate",
+        "dedicate",
+        "defile",
+        "be",
+        "keep holy-er",
+        "place",
+        "keep",
+        "prepare",
+        "proclaim",
+        "purify",
+        "sanctify-ied one",
+        "self",
+        "wholly."
+      ]
+    }
+  }
+}
