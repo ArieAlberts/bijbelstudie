@@ -57,12 +57,23 @@ function pageTitle(lang, parasha, title) {
   return `${head} | Parasja.nl`;
 }
 
+// Add genuine reading context only when a published study has a short summary.
+// A snippet is a preview, not a Google ranking factor or a fixed-length quota.
+function richReadingDescription(description, lang, name, reference) {
+  const base = metaDescription(description);
+  if (base.length >= 115) return base;
+  const context = lang === 'nl'
+    ? `Lees parasja ${name}${reference ? ' (' + reference + ')' : ''}: de Thoralezing met uitleg en een werkblad om zelf de Bijbeltekst te onderzoeken.`
+    : `Explore parsha ${name}${reference ? ' (' + reference + ')' : ''}, its Torah reading, explanatory study and worksheet for examining Scripture yourself.`;
+  return metaDescription(base ? base + (/[.!?]$/.test(base) ? ' ' : '. ') + context : context);
+}
+
 const L = {
   nl: { ogLocale: 'nl_NL', ogAlt: 'en_US', skip: 'Naar de inhoud', parasjaLabel: 'Parasja',
         navHome: 'Zelf de parasja lezen',
         indexTitle: 'Parasja van de week', indexDesc: 'Een parasja is het wekelijkse leesgedeelte uit de Thora. Hier vind je de uitgewerkte lezingen in de volgorde van Genesis tot en met Deuteronomium.',
         indexHeadTitle: 'Parasja van de week – Thoralezing, Haftara en uitleg',
-        indexMetaDesc: 'Ontdek de parasja van de week en lees de Thora, Haftara en waar beschikbaar de evangelielezing, met Bijbelstudie, uitleg en een werkblad.',
+        indexMetaDesc: 'Ontdek de parasja van de week, met Thora, Haftara en waar beschikbaar de evangelielezing. Lees de uitleg en bestudeer de Schrift zelf met een werkblad.',
         thisWeek: 'Komende sjabbat', torahLabel: 'Thora',
         otherReadings: 'Alle parasjalezingen',
         currentMissing: 'Voor de komende sjabbat is hier nog geen uitgewerkte lezing gepubliceerd. Je kunt de andere parasjalezingen hieronder lezen of zelf de Thora onderzoeken met het werkblad.',
@@ -73,7 +84,7 @@ const L = {
         navHome: 'Read the parashah yourself',
         indexTitle: "This Week's Torah Portion (Parsha)", indexDesc: 'A parashah is the weekly Torah portion. Find the published readings in the order of Genesis through Deuteronomy.',
         indexHeadTitle: "This Week's Torah Portion (Parsha) – Readings and Haftarah",
-        indexMetaDesc: "Find this week's Torah portion (parsha) with haftarah, explanations, Bible study and worksheets for reading the Scriptures yourself.",
+        indexMetaDesc: "Find this week's Torah portion (parsha), haftarah and any accompanying Gospel passage. Read the explanations and explore Scripture yourself with a worksheet.",
         thisWeek: 'Upcoming Shabbat', torahLabel: 'Torah',
         otherReadings: 'All parashah readings',
         currentMissing: 'A study for the coming Shabbat has not yet been published here. Explore other readings below, or study the Torah with the worksheet.',
@@ -291,7 +302,10 @@ for (const name of fs.readdirSync(sourceDir).filter(x => x.endsWith('.md'))) {
     if (!bodyExists) continue; // strict: no language fallback
     const title = (lang === 'nl' ? (d.title_nl || d.label?.nl) : (d.title_en || d.label?.en)) || d.parasha || slug;
     const summary = text((lang === 'nl' ? d.summary_nl : d.summary_en) || L[lang].defaultDesc);
-    const desc = metaDescription((lang === 'nl' ? (d.meta_description_nl || d.summary_nl) : (d.meta_description_en || d.summary_en)) || body || L[lang].defaultDesc);
+    const descriptionSource = (lang === 'nl' ? (d.meta_description_nl || d.summary_nl) : (d.meta_description_en || d.summary_en)) || body || L[lang].defaultDesc;
+    const parashaName = d.label?.[lang] || d.parasha || slug;
+    const parashaRef = d.passages?.find(p => p.role === 'parasha')?.ref?.[lang] || '';
+    const desc = richReadingDescription(descriptionSource, lang, parashaName, parashaRef);
     add(urlFor(lang, slug), '0.8', lastmod);
     published[lang].push({ slug, d, title, summary, desc, body, nlExists, enExists });
   }
