@@ -266,7 +266,8 @@ const staticPages = [
   '/nl/handleiding.html', '/en/handbook.html',
   '/nl/contact.html', '/en/contact.html',
   '/nl/privacy.html', '/en/privacy.html',
-  '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/'
+  '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/',
+  '/nl/het-frame/', '/en/the-frame/'
 ];
 staticPages.forEach(url => add(url, url === '/nl/' ? '1.0' : '0.6'));
 
@@ -324,12 +325,19 @@ for (const lang of ['nl', 'en']) {
   walk(articleRoot);
 }
 
+// The Frame is an independent, indexable method with editorial sample studies.
+// Read the same data file used by scripts/build-frame-pages.mjs.
+const frameSamples = JSON.parse(fs.readFileSync(path.join(root, 'content', 'frame', 'voorbeeldstudies.json'), 'utf8')).studies;
+for (const study of frameSamples) {
+  if (!/^[a-z0-9-]+$/.test(study.slug)) throw new Error('Ongeldige Frame-slug: ' + study.slug);
+  add('/nl/het-frame/' + study.slug + '/', '0.7');
+}
 const unique = [...new Map(items.map(x => [x.url, x])).values()];
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + unique.map(x => `  <url><loc>${site + x.url}</loc>${x.lastmod ? `<lastmod>${x.lastmod}</lastmod>` : ''}<priority>${x.priority}</priority></url>`).join('\n')
   + '\n</urlset>\n';
 fs.writeFileSync(path.join(distDir, 'sitemap.xml'), xml);
-fs.writeFileSync(path.join(distDir, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://www.parasja.nl/sitemap.xml\n');
+fs.writeFileSync(path.join(distDir, 'robots.txt'), 'User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: https://www.parasja.nl/sitemap.xml\n');
 
 const llmsSection = (heading, lang) => `## ${heading}\n\n` + torahSort(published[lang]).map(e => {
   const ref = e.d.passages?.[0]?.ref?.[lang];
@@ -340,6 +348,11 @@ const llms = `# Parasja.nl – Zelf de parasja lezen / Read the parashah yoursel
 > Bilingual (Dutch/English) study site for the weekly Torah portion (parashah) by Arie Alberts. Each reading explains the parashah with Scripture references (Statenvertaling / KJV), Hebrew background and connections to the rest of the Bible, following the Frame Method.
 
 Dutch pages live under /nl/, English pages under /en/. Each parashah page is the app itself (Bible reader plus a worksheet for your own reading and notes); the full list of URLs is in ${site}/sitemap.xml.
+
+- [Het Frame: methode voor Bijbelstudie (NL)](${site}/nl/het-frame/)
+- [The Frame: Bible study method (EN)](${site}/en/the-frame/)
+- [Volledige handleiding / Full handbook](${site}/nl/handleiding.html)
+- [Bible study examples / Voorbeeldstudies](${site}/nl/het-frame/romeinen-6/)
 
 - [Overzicht parasjalezingen (NL)](${site}/nl/parasjot/)
 - [Overview of parashah readings (EN)](${site}/en/parasjot/)
