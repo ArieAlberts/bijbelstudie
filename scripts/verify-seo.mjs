@@ -274,11 +274,11 @@ assert.match(llms, /https:\/\/www\.parasja\.nl\/en\/the-frame\//);
 // Internal editorial quality checks, not a Google ranking or word-count rule.
 // Readers and standalone study pages must provide readable substance without JS.
 function editorialWordCount(html) {
-  const main = html.match(/<main\\b[^>]*>([\\s\\S]*?)<\\/main>/i)?.[1] || '';
-  return main.replace(/<script\\b[^>]*>[\\s\\S]*?<\\/script>/gi, ' ')
-    .replace(/<style\\b[^>]*>[\\s\\S]*?<\\/style>/gi, ' ')
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
+  return main.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, ' ')
     .replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ')
-    .trim().split(/\\s+/).filter(Boolean).length;
+    .trim().split(/\s+/).filter(Boolean).length;
 }
 for (const [route, minWords] of [
   ['/nl/lezer.html', 140], ['/en/reader.html', 140],
@@ -298,7 +298,7 @@ for (const study of frameExamples) {
 for (const route of ['/nl/lezer.html','/en/reader.html','/nl/handleiding.html',
   '/en/handbook.html','/nl/het-frame/','/en/the-frame/']) {
   const html = fs.readFileSync(sitemapFile(site + route), 'utf8');
-  const desc = tagAttrs(html.match(/<head\\b[^>]*>([\\s\\S]*?)<\\/head>/i)?.[1] || '', 'meta')
+  const desc = tagAttrs(html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] || '', 'meta')
     .find(m => m.name === 'description')?.content || '';
   assert.ok(desc.length >= 100 && desc.length <= 180,
     'Important page needs a useful meta description: ' + route);
