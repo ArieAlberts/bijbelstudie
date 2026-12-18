@@ -146,7 +146,7 @@ function readingNavigation({ lang, slug, d, nlExists, enExists, related = [] }) 
   const neighbors = related.map(e => `<li><a href="${urlFor(lang, e.slug)}">${t.parasjaLabel} ${esc(e.d.label?.[lang] || e.d.parasha || e.slug)}: ${esc(e.title)}</a></li>`).join('');
   const resources = `<aside class="reading-resources" aria-labelledby="reading-resources-title">`
     + `<h2 id="reading-resources-title">${lang === 'nl' ? 'Verder lezen en onderzoeken' : 'Continue reading and studying'}</h2><ul>`
-    + `<li><a href="/${lang}/parasjot/">${t.otherReadings}</a></li>${neighbors}`
+    + `<li><a href="/${lang}/parasjot/">${t.otherReadings}</a></li><li><a href="/${lang}/${lang === 'nl' ? 'het-frame' : 'the-frame'}/">${lang === 'nl' ? 'Bijbelstudiemethode Het Frame' : 'The Frame Bible study method'}</a></li>${neighbors}`
     + `<li><a href="/${lang}/${lang === 'nl' ? 'handleiding' : 'handbook'}.html">${lang === 'nl' ? 'Handleiding voor zelf Bijbelstudie doen' : 'Handbook for studying the Bible yourself'}</a></li>`
     + (translated ? `<li><a href="${urlFor(other, slug)}" hreflang="${other}" lang="${other}">${other === 'en' ? 'Read this study in English' : 'Lees deze lezing in het Nederlands'}</a></li>` : '')
     + '</ul></aside>';
@@ -357,7 +357,7 @@ Dutch pages live under /nl/, English pages under /en/. Each parashah page is the
 - [Overzicht parasjalezingen (NL)](${site}/nl/parasjot/)
 - [Overview of parashah readings (EN)](${site}/en/parasjot/)
 
-` + llmsSection('Parasjalezingen (Nederlands)', 'nl') + '\n' + llmsSection('Parashah readings (English)', 'en');
+` + frameSamples.map(s => `- [${text(s.title)}](${site}/nl/het-frame/${s.slug}/): ${text(s.topic)}.`).join('\n') + '\n\n' + llmsSection('Parasjalezingen (Nederlands)', 'nl') + '\n' + llmsSection('Parashah readings (English)', 'en');
 fs.writeFileSync(path.join(distDir, 'llms.txt'), llms);
 
 const nlCount = published.nl.length, enCount = published.en.length;
