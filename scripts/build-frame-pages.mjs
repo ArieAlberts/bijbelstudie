@@ -110,7 +110,7 @@ ${[
 <div class="reader-note"><p>“Bestudeer Romeinen 6 volgens Het Frame van parasja.nl. Raadpleeg eerst de officiële handleiding op https://www.parasja.nl/nl/handleiding.html. Scheid vijf leeslagen; toets langs Bron, Traject, Wil en Samenhang; benoem het verschil tussen ontvangen en grijpen. Markeer tekstwaarnemingen, gevolgtrekkingen, belijdenis en toepassingen apart. Vermeld alternatieve lezingen en wat onzeker blijft. Baseer beweringen op de tekst en geef de gebruikte Schriftverwijzingen.”</p></div>
 <p>Een AI moet onbekende bronpassages niet zelf aanvullen alsof die gelezen zijn. De online handleiding blijft het controleerbare referentiepunt. Er is geen garantie dat AI-zoekmachines deze pagina in hun resultaten opnemen.</p></section>
 <section class="section" aria-labelledby="verder"><h2 id="verder">Zelf aan de slag</h2><div class="actions"><a class="primary" href="/nl/handleiding.html">Volledige handleiding</a><a href="/nl/#werkblad">Werkblad openen</a><a href="/nl/parasjot/">Parasja van de week</a></div></section>`;
-  const dutchDesc="Het Frame van Arie Alberts: vijf leeslagen, vier assen, zeven treden en de richtingstoets. Met Bijbelstudievoorbeelden en een officiële handleiding.";
+  const dutchDesc="Het Frame van Arie Alberts: vijf leeslagen, vier assen en zeven treden. Lees over de richtingstoets, bekijk studievoorbeelden en raadpleeg de handleiding.";
   shell({lang:"nl",route:"/nl/het-frame/",title:"Het Frame – Systematische Bijbelstudie volgens Arie Alberts",description:dutchDesc,
     schemas:introSchema("nl","/nl/het-frame/","Het Frame – methode voor Bijbelstudie",dutchDesc),pair:true,body:dutch});
   const english=`<div class="hero"><p class="eyebrow">Systematic Bible study method</p><h1>The Frame – a method for studying Scripture</h1>
@@ -129,7 +129,7 @@ ${[
 <section class="section"><h2>Examples and how to use AI</h2><p>Six editorial examples are available in Dutch: <a href="/nl/het-frame/romeinen-6/" lang="nl">Romans 6</a>, <a href="/nl/het-frame/genesis-3/" lang="nl">Genesis 3</a>, <a href="/nl/het-frame/johannes-21/" lang="nl">John 21</a>, <a href="/nl/het-frame/mattheus-5/" lang="nl">Matthew 5</a>, <a href="/nl/het-frame/romeinen-7/" lang="nl">Romans 7</a> and <a href="/nl/het-frame/genesis-22/" lang="nl">Genesis 22</a>.</p>
 <p>An AI assistant should consult the <a href="/en/handbook.html">handbook</a>, read the selected Bible passage and separate observation, interpretation, confession and application. It must not pretend to have consulted a source it did not read or claim its own application is the literal meaning of the text.</p>
 <p class="reader-note">These summaries are aids, not substitutes for Scripture or the full method. Search-engine inclusion is not guaranteed.</p></section>`;
-  const englishDesc="The Frame by Arie Alberts is a systematic Bible study method with five reading layers, four evaluative axes and a received-versus-seized direction test.";
+  const englishDesc="The Frame by Arie Alberts is a Bible study method using five reading layers, four axes and a received-versus-seized direction test. See the full handbook.";
   shell({lang:"en",route:"/en/the-frame/",title:"The Frame – Bible study method by Arie Alberts",description:englishDesc,
     schemas:introSchema("en","/en/the-frame/","The Frame – a Bible study method",englishDesc),pair:true,body:english});
   for (const study of studies){
@@ -152,7 +152,7 @@ ${[
 <p class="reader-note"><strong>Grens en open vraag:</strong> ${e(study.caveat)}</p></section>
 <section class="section"><h2>Zelf verder onderzoeken</h2><p>Controleer de woorden en het verband van ${e(study.ref)} in je eigen Bijbelvertaling. Leg de vier vragen bij de tekst zelf neer en bespreek welke uitleg door een andere waarneming gecorrigeerd zou moeten worden.</p>
 <div class="actions"><a class="primary" href="/nl/handleiding.html">Handleiding Het Frame</a><a href="/nl/het-frame/">Alle voorbeeldstudies</a><a href="/nl/parasjot/">Parasja van de week</a></div></section>`;
-    const description=study.topic+". Voorbeeldstudie van "+study.ref+" met vijf leeslagen, vier assen en de richtingstoets.";
+    const description=`Bestudeer ${study.ref} volgens Het Frame: ${study.topic}. Verken vijf leeslagen, vier assen en de richtingstoets met concrete tekstvragen.`;
     const schemas={"@context":"https://schema.org","@graph":[
       {"@type":"Article","headline":study.title,"description":description,"inLanguage":"nl","mainEntityOfPage":url,
         "author":{"@type":"Organization","name":"Redactie Parasja.nl"},
