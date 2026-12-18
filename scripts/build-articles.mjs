@@ -39,6 +39,7 @@ const UI = {
       ['nl/parasjot/', 'Parasja van de week', 'weekly'],
       ['nl/#waarom-deze-website', 'Waarom deze website', 'why'],
       ['nl/#methode', 'Over de methode', 'method'],
+      ['nl/het-frame/', 'Het Frame', 'frame'],
       ['nl/handleiding.html', 'Handleiding', 'handbook'],
       ['nl/artikelen/', 'Artikelen', 'articles'],
       ['nl/contact.html', 'Contact', 'contact']
@@ -70,6 +71,7 @@ const UI = {
       ['en/parasjot/', "This week's Torah portion", 'weekly'],
       ['en/#waarom-deze-website', 'Why this website', 'why'],
       ['en/#method', 'About the method', 'method'],
+      ['en/the-frame/', 'The Frame', 'frame'],
       ['en/handbook.html', 'Handbook', 'handbook'],
       ['en/artikelen/', 'Articles', 'articles'],
       ['en/contact.html', 'Contact', 'contact']
