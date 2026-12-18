@@ -57,12 +57,23 @@ function pageTitle(lang, parasha, title) {
   return `${head} | Parasja.nl`;
 }
 
+// Add genuine reading context only when a published study has a short summary.
+// A snippet is a preview, not a Google ranking factor or a fixed-length quota.
+function richReadingDescription(description, lang, name, reference) {
+  const base = metaDescription(description);
+  if (base.length >= 115) return base;
+  const context = lang === 'nl'
+    ? `Lees parasja ${name}${reference ? ' (' + reference + ')' : ''}: de Thoralezing met uitleg en een werkblad om zelf de Bijbeltekst te onderzoeken.`
+    : `Explore parsha ${name}${reference ? ' (' + reference + ')' : ''}, its Torah reading, explanatory study and worksheet for examining Scripture yourself.`;
+  return metaDescription(base ? base + (/[.!?]$/.test(base) ? ' ' : '. ') + context : context);
+}
+
 const L = {
   nl: { ogLocale: 'nl_NL', ogAlt: 'en_US', skip: 'Naar de inhoud', parasjaLabel: 'Parasja',
         navHome: 'Zelf de parasja lezen',
         indexTitle: 'Parasja van de week', indexDesc: 'Een parasja is het wekelijkse leesgedeelte uit de Thora. Hier vind je de uitgewerkte lezingen in de volgorde van Genesis tot en met Deuteronomium.',
         indexHeadTitle: 'Parasja van de week – Thoralezing, Haftara en uitleg',
-        indexMetaDesc: 'Ontdek de parasja van de week en lees de Thora, Haftara en waar beschikbaar de evangelielezing, met Bijbelstudie, uitleg en een werkblad.',
+        indexMetaDesc: 'Ontdek de parasja van de week, met Thora, Haftara en waar beschikbaar de evangelielezing. Lees de uitleg en bestudeer de Schrift zelf met een werkblad.',
         thisWeek: 'Komende sjabbat', torahLabel: 'Thora',
         otherReadings: 'Alle parasjalezingen',
         currentMissing: 'Voor de komende sjabbat is hier nog geen uitgewerkte lezing gepubliceerd. Je kunt de andere parasjalezingen hieronder lezen of zelf de Thora onderzoeken met het werkblad.',
@@ -73,7 +84,7 @@ const L = {
         navHome: 'Read the parashah yourself',
         indexTitle: "This Week's Torah Portion (Parsha)", indexDesc: 'A parashah is the weekly Torah portion. Find the published readings in the order of Genesis through Deuteronomy.',
         indexHeadTitle: "This Week's Torah Portion (Parsha) – Readings and Haftarah",
-        indexMetaDesc: "Find this week's Torah portion (parsha) with haftarah, explanations, Bible study and worksheets for reading the Scriptures yourself.",
+        indexMetaDesc: "Find this week's Torah portion (parsha), haftarah and any accompanying Gospel passage. Read the explanations and explore Scripture yourself with a worksheet.",
         thisWeek: 'Upcoming Shabbat', torahLabel: 'Torah',
         otherReadings: 'All parashah readings',
         currentMissing: 'A study for the coming Shabbat has not yet been published here. Explore other readings below, or study the Torah with the worksheet.',
@@ -146,7 +157,7 @@ function readingNavigation({ lang, slug, d, nlExists, enExists, related = [] }) 
   const neighbors = related.map(e => `<li><a href="${urlFor(lang, e.slug)}">${t.parasjaLabel} ${esc(e.d.label?.[lang] || e.d.parasha || e.slug)}: ${esc(e.title)}</a></li>`).join('');
   const resources = `<aside class="reading-resources" aria-labelledby="reading-resources-title">`
     + `<h2 id="reading-resources-title">${lang === 'nl' ? 'Verder lezen en onderzoeken' : 'Continue reading and studying'}</h2><ul>`
-    + `<li><a href="/${lang}/parasjot/">${t.otherReadings}</a></li>${neighbors}`
+    + `<li><a href="/${lang}/parasjot/">${t.otherReadings}</a></li><li><a href="/${lang}/${lang === 'nl' ? 'het-frame' : 'the-frame'}/">${lang === 'nl' ? 'Bijbelstudiemethode Het Frame' : 'The Frame Bible study method'}</a></li>${neighbors}`
     + `<li><a href="/${lang}/${lang === 'nl' ? 'handleiding' : 'handbook'}.html">${lang === 'nl' ? 'Handleiding voor zelf Bijbelstudie doen' : 'Handbook for studying the Bible yourself'}</a></li>`
     + (translated ? `<li><a href="${urlFor(other, slug)}" hreflang="${other}" lang="${other}">${other === 'en' ? 'Read this study in English' : 'Lees deze lezing in het Nederlands'}</a></li>` : '')
     + '</ul></aside>';
@@ -266,7 +277,8 @@ const staticPages = [
   '/nl/handleiding.html', '/en/handbook.html',
   '/nl/contact.html', '/en/contact.html',
   '/nl/privacy.html', '/en/privacy.html',
-  '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/'
+  '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/',
+  '/nl/het-frame/', '/en/the-frame/'
 ];
 staticPages.forEach(url => add(url, url === '/nl/' ? '1.0' : '0.6'));
 
@@ -290,7 +302,10 @@ for (const name of fs.readdirSync(sourceDir).filter(x => x.endsWith('.md'))) {
     if (!bodyExists) continue; // strict: no language fallback
     const title = (lang === 'nl' ? (d.title_nl || d.label?.nl) : (d.title_en || d.label?.en)) || d.parasha || slug;
     const summary = text((lang === 'nl' ? d.summary_nl : d.summary_en) || L[lang].defaultDesc);
-    const desc = metaDescription((lang === 'nl' ? (d.meta_description_nl || d.summary_nl) : (d.meta_description_en || d.summary_en)) || body || L[lang].defaultDesc);
+    const descriptionSource = (lang === 'nl' ? (d.meta_description_nl || d.summary_nl) : (d.meta_description_en || d.summary_en)) || body || L[lang].defaultDesc;
+    const parashaName = d.label?.[lang] || d.parasha || slug;
+    const parashaRef = d.passages?.find(p => p.role === 'parasha')?.ref?.[lang] || '';
+    const desc = richReadingDescription(descriptionSource, lang, parashaName, parashaRef);
     add(urlFor(lang, slug), '0.8', lastmod);
     published[lang].push({ slug, d, title, summary, desc, body, nlExists, enExists });
   }
@@ -324,12 +339,19 @@ for (const lang of ['nl', 'en']) {
   walk(articleRoot);
 }
 
+// The Frame is an independent, indexable method with editorial sample studies.
+// Read the same data file used by scripts/build-frame-pages.mjs.
+const frameSamples = JSON.parse(fs.readFileSync(path.join(root, 'content', 'frame', 'voorbeeldstudies.json'), 'utf8')).studies;
+for (const study of frameSamples) {
+  if (!/^[a-z0-9-]+$/.test(study.slug)) throw new Error('Ongeldige Frame-slug: ' + study.slug);
+  add('/nl/het-frame/' + study.slug + '/', '0.7');
+}
 const unique = [...new Map(items.map(x => [x.url, x])).values()];
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + unique.map(x => `  <url><loc>${site + x.url}</loc>${x.lastmod ? `<lastmod>${x.lastmod}</lastmod>` : ''}<priority>${x.priority}</priority></url>`).join('\n')
   + '\n</urlset>\n';
 fs.writeFileSync(path.join(distDir, 'sitemap.xml'), xml);
-fs.writeFileSync(path.join(distDir, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://www.parasja.nl/sitemap.xml\n');
+fs.writeFileSync(path.join(distDir, 'robots.txt'), 'User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: https://www.parasja.nl/sitemap.xml\n');
 
 const llmsSection = (heading, lang) => `## ${heading}\n\n` + torahSort(published[lang]).map(e => {
   const ref = e.d.passages?.[0]?.ref?.[lang];
@@ -341,10 +363,15 @@ const llms = `# Parasja.nl – Zelf de parasja lezen / Read the parashah yoursel
 
 Dutch pages live under /nl/, English pages under /en/. Each parashah page is the app itself (Bible reader plus a worksheet for your own reading and notes); the full list of URLs is in ${site}/sitemap.xml.
 
+- [Het Frame: methode voor Bijbelstudie (NL)](${site}/nl/het-frame/)
+- [The Frame: Bible study method (EN)](${site}/en/the-frame/)
+- [Volledige handleiding / Full handbook](${site}/nl/handleiding.html)
+- [Bible study examples / Voorbeeldstudies](${site}/nl/het-frame/romeinen-6/)
+
 - [Overzicht parasjalezingen (NL)](${site}/nl/parasjot/)
 - [Overview of parashah readings (EN)](${site}/en/parasjot/)
 
-` + llmsSection('Parasjalezingen (Nederlands)', 'nl') + '\n' + llmsSection('Parashah readings (English)', 'en');
+` + frameSamples.map(s => `- [${text(s.title)}](${site}/nl/het-frame/${s.slug}/): ${text(s.topic)}.`).join('\n') + '\n\n' + llmsSection('Parasjalezingen (Nederlands)', 'nl') + '\n' + llmsSection('Parashah readings (English)', 'en');
 fs.writeFileSync(path.join(distDir, 'llms.txt'), llms);
 
 const nlCount = published.nl.length, enCount = published.en.length;

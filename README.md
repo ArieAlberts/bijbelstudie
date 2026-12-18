@@ -83,3 +83,12 @@ npm run build
 ## 📄 Licentie & Bronvermelding
 
 Dit project is gepubliceerd onder de MIT Licentie. Lexicongrondwoorden en gegevens van STEPBible / OpenScriptures zijn verwerkt onder de Creative Commons Attribution 4.0 International (CC BY 4.0) licentie.
+
+## AI-vindbaarheid en Het Frame
+
+- De **gepubliceerde handleiding** (`content/handleiding/handleiding.md`) blijft de inhoudelijke bron voor de methode; scheid deze van de v5-onderzoeksdocumenten die nog in review kunnen zijn.
+- `npm run build:frame` genereert `/nl/het-frame/`, `/en/the-frame/` en zes geïllustreerde Nederlandstalige voorbeeldstudies uit `content/frame/voorbeeldstudies.json`. Deze voorbeelden zijn redactioneel en geen vastgestelde lezing van de auteur.
+- De normale `npm run build` en `npm run build:seo` nemen de Frame-pagina's op vóórdat de definitieve sitemap, `robots.txt` en `llms.txt` worden aangemaakt.
+- `robots.txt` staat `OAI-SearchBot` en `ChatGPT-User` expliciet toe. Dit verandert niets aan eventuele hosting- of firewallregels. `GPTBot` (training) is een andere crawler; daarvoor is geen nieuw beleid ingesteld.
+- Het bestaande `scripts/indexnow.mjs` meldt na succesvolle GitHub Pages-deploy de sitemap-URL's bij de IndexNow-deelnemers aan, **niet** rechtstreeks bij ChatGPT. Controleer dat de verificatiesleutel `public/e0995e195501bfb5d3b5908638a230f0.txt` op de live host bereikbaar is.
+- Bing Webmaster Tools moet afzonderlijk door de site-eigenaar worden verbonden. Sitemaps, IndexNow en `llms.txt` garanderen geen crawling, indexering, rankings of vermelding door AI-systemen.

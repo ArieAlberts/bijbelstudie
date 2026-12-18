@@ -11,12 +11,14 @@
     "build:docs": "node scripts/build-docs.mjs",
     "build:articles": "node scripts/build-articles.mjs",
     "build:handbook": "node scripts/build-handbook.mjs",
+    "build:frame": "node scripts/build-frame-pages.mjs",
     "build:assets": "node scripts/copy-static-assets.mjs",
     "build:bible": "node scripts/build-bible-data.mjs",
-    "build": "npm run build:passages && npm run build:epub && npm run build:docs && npm run build:downloads && npm run build:handbook && npm run build:articles && npm run build:assets && npm run build:bible && vite build && node scripts/build-parasja-pages.mjs && npm run verify:seo",
-    "build:seo": "npm run build:passages && npm run build:downloads && npm run build:handbook && npm run build:articles && npm run build:assets && npm run build:bible && vite build && node scripts/build-parasja-pages.mjs && npm run verify:seo",
+    "build": "npm run build:passages && npm run build:epub && npm run build:docs && npm run build:downloads && npm run build:handbook && npm run build:articles && npm run build:assets && npm run build:bible && vite build && npm run build:frame && node scripts/build-parasja-pages.mjs && npm run verify:seo",
+    "build:seo": "npm run build:passages && npm run build:downloads && npm run build:handbook && npm run build:articles && npm run build:assets && npm run build:bible && vite build && npm run build:frame && node scripts/build-parasja-pages.mjs && npm run verify:seo",
     "preview": "vite preview",
-    "verify:seo": "node scripts/verify-seo.mjs"
+    "verify:seo": "node scripts/verify-seo.mjs && node scripts/audit-visible-content.mjs",
+    "audit:content": "node scripts/audit-visible-content.mjs"
   },
   "dependencies": {
     "html-to-docx": "^1.8.0",
