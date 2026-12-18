@@ -55,7 +55,8 @@ const staticRoutes = [
   '/nl/contact.html', '/en/contact.html',
   '/nl/privacy.html', '/en/privacy.html',
   '/nl/parasjot/', '/en/parasjot/',
-  '/nl/artikelen/', '/en/artikelen/'
+  '/nl/artikelen/', '/en/artikelen/',
+  '/nl/het-frame/', '/en/the-frame/'
 ];
 for (const route of staticRoutes) {
   assert.ok(urls.has(site + route), 'Important static URL missing from sitemap: ' + route);
@@ -247,9 +248,35 @@ for (const [lang, titleStart, h1] of [
     'Homepage must link to weekly landing page: ' + lang);
 }
 
+// Published Frame examples are discoverable, consistent and cite the official guide.
+const frameExamples = JSON.parse(fs.readFileSync(path.join('content', 'frame', 'voorbeeldstudies.json'), 'utf8')).studies;
+assert.equal(frameExamples.length, 6, 'Expected six distinct editorial Frame examples');
+for (const study of frameExamples) {
+  const route = '/nl/het-frame/' + study.slug + '/';
+  const file = sitemapFile(site + route);
+  assert.ok(urls.has(site + route), 'Frame example absent from sitemap: ' + route);
+  assert.ok(fs.existsSync(file), 'Frame example page missing: ' + route);
+  const html = fs.readFileSync(file, 'utf8');
+  assert.match(html, /De vijf leeslagen toegepast/, 'Study must separate five reading layers');
+  assert.match(html, /Vier assen van Het Frame/, 'Study must test all four axes');
+  assert.match(html, /Tekst, gevolgtrekking of toepassing/, 'Study must separate the nature of claims');
+  assert.ok(html.includes('href="/nl/handleiding.html"'), 'Study must link the official Frame handbook');
+}
+const frameNl = fs.readFileSync(sitemapFile(site + '/nl/het-frame/'), 'utf8');
+const frameEn = fs.readFileSync(sitemapFile(site + '/en/the-frame/'), 'utf8');
+assert.match(frameNl, /Het Frame – een systematische methode voor Bijbelstudie/);
+assert.match(frameNl, /De zeven treden van een studie/);
+assert.match(frameNl, /Hoe kan een AI-assistent Het Frame toepassen/);
+assert.match(frameEn, /The Frame – a method for studying Scripture/);
+const llms = fs.readFileSync(path.join(root, 'llms.txt'), 'utf8');
+assert.match(llms, /https:\/\/www\.parasja\.nl\/nl\/het-frame\//);
+assert.match(llms, /https:\/\/www\.parasja\.nl\/en\/the-frame\//);
 const robots = fs.readFileSync(path.join(root, 'robots.txt'), 'utf8');
 assert.ok(robots.includes('Sitemap: ' + site + '/sitemap.xml'),
   'robots.txt must advertise the canonical sitemap');
+for (const bot of ['OAI-SearchBot', 'ChatGPT-User']) {
+  assert.ok(robots.includes('User-agent: ' + bot + '\nAllow: /'), 'OpenAI crawler not allowed: ' + bot);
+}
 // Publication contract: Wajera and Chaje Sara must preserve bilingual, indexable
 // book-layout pages. Full production builds also require all twelve PDF/DOCX files.
 const readingReleases = [
