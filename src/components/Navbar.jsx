@@ -153,6 +153,7 @@ export default function Navbar({ activeView, setActiveView, lang, setLang, selec
     printPage: 'Print / opslaan als PDF',
     waaromWebsite: 'Waarom deze website',
     method: 'Over de methode',
+    frameMethod: 'Het Frame',
     handbook: 'Handleiding',
     articles: 'Artikelen',
     contact: 'Contact',
@@ -168,6 +169,7 @@ export default function Navbar({ activeView, setActiveView, lang, setLang, selec
     printPage: 'Print / save as PDF',
     waaromWebsite: 'Why this website',
     method: 'About the method',
+    frameMethod: 'The Frame',
     handbook: 'Handbook',
     articles: 'Articles',
     contact: 'Contact',
@@ -231,6 +233,14 @@ export default function Navbar({ activeView, setActiveView, lang, setLang, selec
             onClick={() => handleNav('method')}
           >
             {labels.method}
+          </a>
+
+          <a
+            href={lang === 'nl' ? '/nl/het-frame/' : '/en/the-frame/'}
+            className="nav-link"
+            onClick={closeMenu}
+          >
+            {labels.frameMethod}
           </a>
 
           <a
@@ -360,6 +370,15 @@ export default function Navbar({ activeView, setActiveView, lang, setLang, selec
           >
             <HelpCircle className="nav-icon" aria-hidden="true" />
             <span>{labels.method}</span>
+          </a>
+
+          <a
+            href={lang === 'nl' ? '/nl/het-frame/' : '/en/the-frame/'}
+            className="nav-link"
+            onClick={closeMenu}
+          >
+            <BookOpen className="nav-icon" aria-hidden="true" />
+            <span>{labels.frameMethod}</span>
           </a>
 
           <a
