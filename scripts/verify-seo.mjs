@@ -56,7 +56,7 @@ const staticRoutes = [
   '/nl/privacy.html', '/en/privacy.html',
   '/nl/parasjot/', '/en/parasjot/',
   '/nl/artikelen/', '/en/artikelen/',
-  '/nl/het-frame/', '/en/the-frame/'
+  '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/'
 ];
 for (const route of staticRoutes) {
   assert.ok(urls.has(site + route), 'Important static URL missing from sitemap: ' + route);
@@ -397,3 +397,18 @@ for (const name of ['FRAME-METHODE.md','FRAME-METHOD-EN.md','FRAME-METHODE.json'
 const transfer=JSON.parse(fs.readFileSync(path.join(root,'frame','FRAME-METHODE.json'),'utf8'));
 assert.equal(transfer.layers.length,5);assert.equal(transfer.axes.length,4);assert.equal(transfer.stages.length,8);assert.equal(transfer.status_values.length,4);assert.equal(transfer.use_values.length,3);assert.equal(transfer.observation.length,5);
 assert.ok(frameNl.includes('/frame/FRAME-METHODE.md'));assert.ok(frameEn.includes('/frame/FRAME-METHOD-EN.md'));
+
+assert.equal(transfer.package_version,'1.1');
+for(const [lang,name,route] of [['nl','FRAME-METHODE','/frame/'],['en','FRAME-METHOD-EN','/frame/en/']]){
+  const md=fs.readFileSync(path.join(root,'frame',name+'.md'),'utf8');
+  const txt=fs.readFileSync(path.join(root,'frame',name+'.txt'),'utf8');
+  assert.equal(txt,md,'Offline TXT differs from Markdown');
+  const html=fs.readFileSync(sitemapFile(site+route),'utf8');
+  assert.doesNotMatch(html,/<script\b/i,'Protocol should work without JavaScript');
+  assert.ok(html.includes('href="/frame/'+name+'.txt" download'));
+  assert.ok(llms.includes(site+route));
+  assert.ok(llms.includes('/frame/'+name+'.txt'));
+  assert.equal((html.match(/<h2>/g)||[]).length,(md.match(/^## /gm)||[]).length);
+  assert.ok(md.includes(transfer.starter_prompt[lang]));
+  assert.ok(md.includes(transfer.output_format[lang]));
+}

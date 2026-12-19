@@ -1,6 +1,6 @@
 # Het Frame — universeel overdrachtsprotocol
 
-Methodiek: Arie Alberts | Overdrachtspakket 1.0 | Normatieve bron: gepubliceerde Nederlandse handleiding v2.0 (19 oktober 2026). Dit protocol is een redactionele afleiding, geen nieuwe officiële methodiekversie.
+Methodiek: Arie Alberts | Overdrachtspakket 1.1 (19 december 2026) | Normatieve bron: gepubliceerde Nederlandse handleiding v2.0 (19 oktober 2026). Dit protocol is een redactionele afleiding, geen nieuwe officiële methodiekversie.
 
 https://www.parasja.nl/nl/handleiding.html
 
@@ -9,6 +9,13 @@ Bronbestand op GitHub: https://github.com/ArieAlberts/bijbelstudie/blob/main/con
 Bijbelstudie is de oorspronkelijke toepassing. Gebruik buiten Bijbelstudie is een expliciete methodologische analogie; empirische analyse en confessionele duiding blijven onderscheiden.
 
 De tekst is het land; de uitleg is de kaart. Buiten Bijbelstudie: de onderzochte werkelijkheid corrigeert het model. De richtingstoets blijft horizon, geen vooraf opgelegde uitkomst.
+
+## Doel, invoer en uitvoer
+
+- **Doel**: Onderzoek een afgebakend object controleerbaar en corrigeerbaar; onderscheid wat gegeven is, wat wordt geïnterpreteerd en wat verantwoord kan worden toegepast.
+- **Invoer**: Tekst, bewering, vraag, casus, dataset of beleid; gewenste scope en beschikbare bronnen. Vermeld ontbrekende bronnen; verzin niets. Kies bij een niet-theologisch onderwerp de algemeen-methodologische toepassing.
+- **Uitvoer**: Gebruik de vaste rapportkoppen onderaan. Geef bronverwijzingen per dragende claim; onderscheid waarneming, verklaring, belijdenis en toepassing. Meld expliciet wanneer een stap niet uitvoerbaar is.
+- **Zelfstandig gebruik**: Dit bestand bevat de werkroute; geen internet, account, plug-in of andere bestanden zijn vereist om de route uit te voeren op aangeleverd materiaal. Zonder actuele gegevens geen actuele feitelijke claims. De handleiding blijft de normatieve bron indien bereikbaar.
 
 ## Vijf lagen — houd de volgorde vast
 
@@ -80,6 +87,19 @@ De tekst is het land; de uitleg is de kaart. Buiten Bijbelstudie: de onderzochte
 - **Noem geraadpleegde bronnen, datum, tegenbewijs, onzekerheid en wat een conclusie zou weerleggen. Als de normatieve bron niet bereikbaar is, meld dit en gebruik het protocol alleen als afgeleide bron.**
 - **Bouw na het scharnier een concreet bewoonbaar alternatief; geen opgelegde vrucht, geen zondebok, geen gesloten systeem.**
 
-## Startopdracht
+## Vast rapportformat (uitvoeringsconventie)
 
-Onderzoek [onderwerp] volgens Het Frame van Arie Alberts (parasja.nl). Lees eerst de normatieve handleiding of dit overdrachtsprotocol als die niet bereikbaar is; vermeld welke bron je werkelijk las. Doorloop de waarnemingsronde, vijf lagen, vier assen, dubbele statustoekenning en zeven treden. Houd de richtingstoets voorlopig en vergelijk alternatieve verklaringen. Rapporteer per dragende claim bewijs, status en toegestaan gebruik. Benoem zowel vervorming als bewoonbaar alternatief, tegenbewijs, grenzen en open vragen.
+- **1. Afbakening en bronnen** — vraag, object, bronnen daadwerkelijk gelezen, datum/versie, beperkingen.
+- **2. Waarnemingsronde** — feitelijke gegevens, zwaartepunt, tegenaanwijzingen en vooronderstellingen.
+- **3. Vijf lagen** — afzonderlijk; bij seculier onderzoek markeer belijdenis als niet van toepassing, zonder die uit de oorspronkelijke methode te schrappen.
+- **4. Vier assen** — per as: bevinding, bewijs, tegenstem en onzekerheid.
+- **5. Claimregister** — per dragende bewering: claim-ID, bewering, bron/vindplaats, epistemische status, gebruiksstatus, onderbouwing en mogelijke weerlegging.
+- **6. Zeven treden** — per trede: bevinding, volgende handeling en doorgangsgrens. Stop of noteer onzekerheid wanneer de grond ontbreekt; ga niet van een suggestie naar een dwingende toepassing.
+- **7. Richtingstoets en alternatief** — toets aan concrete aanwijzingen; vergelijk minstens één plausibel alternatief als beschikbaar. Benoem wat niet beheerst kan worden, vrijwilligheid en verantwoordelijkheid.
+- **8. Eindtoets en conclusie** — wat is dragend, suggestief, niet bewezen of confessioneel; voorstel, voorwaarden, tegenbewijs en open vragen.
+
+De acht rapportkoppen zijn een redactionele uitvoerconventie, geen achtste trede of nieuwe methodologische laag. Bij medische, juridische, financiële of andere specialistische vragen blijven de normale bewijs- en beroepsgrenzen gelden.
+
+## AI-startprompt (kopieerbaar)
+
+Onderzoek [onderwerp] met Het Frame van Arie Alberts. Gebruik de volledige bijgevoegde protocoltekst of lees https://www.parasja.nl/frame/; bij voorkeur controleer ook de normatieve handleiding. Meld welke tekst je daadwerkelijk kon lezen, welke versie en welke bronnen ontbreken. Volg alle vijf lagen, de waarnemingsronde, vier assen, dubbele statustoekenning, zeven treden en richtingstoets. Gebruik de acht rapportkoppen. Forceer geen conclusie, diagnose of confessionele duiding bij een seculier onderwerp. Als de methode niet bereikbaar is, vraag om het tekstbestand in plaats van de methode te verzinnen.
