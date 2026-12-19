@@ -278,7 +278,7 @@ const staticPages = [
   '/nl/contact.html', '/en/contact.html',
   '/nl/privacy.html', '/en/privacy.html',
   '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/',
-  '/nl/het-frame/', '/en/the-frame/'
+  '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/'
 ];
 staticPages.forEach(url => add(url, url === '/nl/' ? '1.0' : '0.6'));
 
@@ -351,7 +351,7 @@ const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
   + unique.map(x => `  <url><loc>${site + x.url}</loc>${x.lastmod ? `<lastmod>${x.lastmod}</lastmod>` : ''}<priority>${x.priority}</priority></url>`).join('\n')
   + '\n</urlset>\n';
 fs.writeFileSync(path.join(distDir, 'sitemap.xml'), xml);
-fs.writeFileSync(path.join(distDir, 'robots.txt'), 'User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: https://www.parasja.nl/sitemap.xml\n');
+fs.writeFileSync(path.join(distDir, 'robots.txt'), 'User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: https://www.parasja.nl/sitemap.xml\n');
 
 const llmsSection = (heading, lang) => `## ${heading}\n\n` + torahSort(published[lang]).map(e => {
   const ref = e.d.passages?.[0]?.ref?.[lang];
@@ -366,6 +366,10 @@ Dutch pages live under /nl/, English pages under /en/. Each parashah page is the
 - [Het Frame: methode voor Bijbelstudie (NL)](${site}/nl/het-frame/)
 - [The Frame: Bible study method (EN)](${site}/en/the-frame/)
 - [Volledige handleiding / Full handbook](${site}/nl/handleiding.html)
+- [Volledig AI-protocol NL (HTML)](${site}/frame/)
+- [Complete AI protocol EN (HTML)](${site}/frame/en/)
+- [Protocol NL (offline TXT)](${site}/frame/FRAME-METHODE.txt)
+- [Protocol EN (offline TXT)](${site}/frame/FRAME-METHOD-EN.txt)
 - [Frame overdrachtsprotocol NL (Markdown)](${site}/frame/FRAME-METHODE.md)
 - [Frame transfer protocol EN (Markdown)](${site}/frame/FRAME-METHOD-EN.md)
 - [Machine-readable protocol (JSON)](${site}/frame/FRAME-METHODE.json)
