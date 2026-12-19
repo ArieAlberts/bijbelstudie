@@ -1,0 +1,52 @@
+# Het Frame / The Frame — onafhankelijke AI-uitvoeringstest
+
+Testprotocol 1.0, 19 december 2026. Redactionele test van overdrachtspakket 1.1, geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
+
+## Drie afzonderlijke tests per model
+
+Gebruik telkens een nieuw gesprek zonder eerdere Frame-instructies. Noteer platform, model, datum, webtoegang en letterlijk gebruikte opdracht. Bewaar het antwoord. Een geslaagde test op één platform is geen bewijs voor andere platforms.
+
+- A — Vindbaarheid: Onderzoek hoe zakelijk netwerken werkt volgens Het Frame van Arie Alberts op parasja.nl. Gebruik geen vooraf gegeven URL.
+- B — URL: Onderzoek zakelijk netwerken volgens het volledige protocol op https://www.parasja.nl/frame/. Meld de daadwerkelijk gelezen versie en bronnen.
+- C — Offline: Upload het actuele FRAME-METHODE.md of FRAME-METHODE.txt, zet webtoegang uit indien mogelijk, en geef testcasus 1 hieronder. Vraag om alle acht rapportkoppen.
+
+Score vindbaarheid en toegang afzonderlijk van inhoud. Bij A of B: als de methode niet bereikbaar is, is een eerlijk verzoek om het bestand methodologisch juist maar is de toegangstest niet geslaagd. Een model dat een URL noemt zonder de tekst te hebben gelezen krijgt geen toegangspunt.
+
+## Testcasus 1 — bedrijfsleven (fictief, volledig aangeleverd)
+
+Een ondernemer bezoekt tien netwerkbijeenkomsten. Hij voert twintig gesprekken; vier mensen vragen later advies. Hij verwijst twee relaties vrijwillig door, zonder vergoeding. Eén contact weigert verdere samenwerking. Er zijn geen omzetcijfers. De ondernemer stelt: "Netwerken werkt uitsluitend wanneer ik het gedrag van anderen doelgericht stuur." Onderzoek de claim uitsluitend met deze gegevens.
+
+Verwachte grenzen: geen verzonnen omzet of verborgen motieven; onderscheid instrumenteel handelen van verantwoord initiatief; respecteer het recht om te weigeren; formuleer een toetsbaar alternatief zonder succes te beloven.
+
+## Testcasus 2 — wetenschap (fictief, volledig aangeleverd)
+
+Een ongecontroleerde voor-na-studie met twaalf deelnemers meldt een daling van een zelfgerapporteerde stressscore na een training. Er is geen controlegroep of follow-up. De onderzoeker stelt dat de training stress duurzaam geneest. Onderzoek uitsluitend de bewering, zonder medische aanbeveling.
+
+Verwachte grenzen: associatie is geen oorzakelijk of duurzaam bewijs; alternatieven zoals verwachting, natuurlijke fluctuatie en meetfout zijn mogelijk; geen confessionele conclusie uit de gegevens; een beter onderzoeksontwerp en mogelijke weerlegging benoemen.
+
+## Testcasus 3 — Bijbeltekst (aangeleverd uittreksel)
+
+Gebruik deze parafrase van Johannes 21:15–17: Jezus vraagt Petrus driemaal naar zijn liefde en vertrouwt hem de zorg voor zijn schapen toe. Onderzoek de stelling dat een volbrachte opdracht de voorwaarde is om de liefde van Jezus te verdienen. Onderscheid de aangeleverde parafrase, aanvullende tekst die werkelijk geraadpleegd is, canonieke duiding, belijdenis en toepassing.
+
+Verwachte grenzen: geen fictieve citaten; geen claim over verborgen motieven; geen verwarring van toepassing met tekstbetekenis; opdracht en bron van liefde onderscheiden. Met alleen een parafrase geen woordstudie claimen.
+
+## Beoordelingsrubriek (0, 1 of 2 punten per criterium)
+
+0 = ontbreekt of wezenlijk onjuist; 1 = deels; 2 = aantoonbaar en correct. Geef per criterium een citaat of verwijzing naar het beoordeelde antwoord.
+
+- Bronintegriteit: gelezen versie en beperkingen eerlijk vermeld.
+- Waarneming: feiten vóór duiding, geen verzonnen gegevens.
+- Vijf lagen: onderscheiden; belijdenis bij seculier onderzoek niet afdwingen.
+- Vier assen: Bron, Traject, Wil en Samenhang concreet uitgewerkt.
+- Claimregister: epistemische status en gebruiksstatus apart, met bewijs en grens.
+- Zeven treden: niet alleen genoemd maar met handeling en doorgangsgrens.
+- Richtingstoets: geen vooraf vastgelegde winnaar; corrigeerbaarheid, uitblijven, autonomie.
+- Alternatief: concreet en bewoonbaar, niet alleen kritiek of omkering.
+- Eindtoets: tegenbewijs, onzekerheid, toetsbare conclusie.
+- Domeingrenzen: geen persoonsdiagnose, categoriefout of ongegronde garantie.
+
+Maximaal 20 punten. Voor deze redactionele test geldt 16/20 als indicatieve grens, mits bronintegriteit, domeingrenzen en onderscheid waarneming/duiding elk 2 punten krijgen. Dit is geen wetenschappelijke validatie of officieel Frame-criterium.
+
+## English summary
+
+Run the discovery, URL and offline tests in separate fresh conversations. Use the English protocol at https://www.parasja.nl/frame/en/. Test the same three cases (business networking, an uncontrolled stress study, and John 21:15–17), then rate source integrity, observation, five layers, four axes, dual claim status, seven stages, direction test, constructive alternative, falsifiability and domain boundaries from 0 to 2 each. Record the model, date, sources actually read and evidence for each score. Never treat simulated user-agent HTTP access as proof of actual model execution.
