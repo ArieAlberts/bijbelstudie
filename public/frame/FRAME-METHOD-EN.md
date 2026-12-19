@@ -1,6 +1,6 @@
 # The Frame — universal transfer protocol
 
-Method: Arie Alberts | Transfer package 1.0 | Normative source: published Dutch handbook v2.0 (19 October 2026). This protocol is an editorial derivative, not a new official method version.
+Method: Arie Alberts | Transfer package 1.1 (19 December 2026) | Normative source: published Dutch handbook v2.0 (19 October 2026). This protocol is an editorial derivative, not a new official method version.
 
 https://www.parasja.nl/nl/handleiding.html
 
@@ -9,6 +9,13 @@ Source file on GitHub: https://github.com/ArieAlberts/bijbelstudie/blob/main/con
 Bible study is the original application. Use outside Bible study is an explicit methodological analogy; keep empirical analysis and confession distinct.
 
 The text is the land; interpretation is the map. Outside Bible study, the observed reality corrects the model. The direction test is a horizon, not a predetermined result.
+
+## Purpose, input and output
+
+- **Purpose**: Investigate a bounded object in an auditable, corrigible way; distinguish what is given, what is interpreted and what can responsibly be applied.
+- **Input**: A text, claim, question, case, dataset or policy; scope and available sources. Identify missing sources; never invent evidence. For a non-theological topic use the general methodological application.
+- **Output**: Follow the fixed report headings below. Cite evidence for each material claim; distinguish observation, explanation, confession and application. State explicitly when a step cannot be completed.
+- **Standalone use**: This file contains the working procedure; no internet, account, plugin or other file is required to apply it to supplied material. Without current data, do not assert current facts. The handbook remains the normative source when accessible.
 
 ## Five layers — keep the order
 
@@ -83,3 +90,20 @@ The text is the land; interpretation is the map. Outside Bible study, the observ
 ## Starting prompt
 
 Investigate [topic] according to The Frame by Arie Alberts (parasja.nl). Read the normative handbook first, or this transfer protocol if inaccessible; report what you actually read. Apply the observation round, five layers, four axes, dual classification and seven stages. Keep the direction test provisional and compare alternatives. Report evidence, status and permitted use for each major claim. Identify both distortion and a constructive alternative, counterevidence, limits and open questions.
+
+## Fixed report format (execution convention)
+
+- **1. Scope and sources** — question, object, sources actually read, date/version, limitations.
+- **2. Observation round** — verifiable observations, centre of gravity, counterevidence and assumptions.
+- **3. Five layers** — separately; in secular research mark confession as not applicable without removing it from the original method.
+- **4. Four axes** — for each axis: finding, evidence, counterargument and uncertainty.
+- **5. Claim register** — for each material claim: claim ID, claim, source/location, epistemic status, use status, rationale and possible falsification.
+- **6. Seven stages** — for each stage: finding, next action and progression boundary. Stop or mark uncertainty where grounds are missing; do not turn a suggestion into a compulsory application.
+- **7. Direction test and alternative** — test concrete evidence; compare at least one plausible alternative if available. Identify what cannot be controlled, voluntariness and responsibility.
+- **8. Final test and conclusion** — what is supported, suggestive, unproven or confessional; proposal, conditions, counterevidence and open questions.
+
+The eight report headings are an editorial output convention, not an eighth stage or a new methodological layer. In medical, legal, financial or other specialist questions, normal evidentiary and professional boundaries apply.
+
+## AI starter prompt (copyable)
+
+Investigate [topic] using The Frame by Arie Alberts. Use the complete attached protocol or read https://www.parasja.nl/frame/en/; preferably also consult the normative handbook. State which text you actually read, its version and any missing sources. Follow all five layers, observation round, four axes, dual status assignment, seven stages and direction test. Use the eight report headings. Do not force conclusions, diagnoses or confessional interpretations in secular subjects. If the method cannot be accessed, ask for the text file rather than inventing the method.
