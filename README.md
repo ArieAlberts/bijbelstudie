@@ -92,3 +92,8 @@ Dit project is gepubliceerd onder de MIT Licentie. Lexicongrondwoorden en gegeve
 - `robots.txt` staat `OAI-SearchBot` en `ChatGPT-User` expliciet toe. Dit verandert niets aan eventuele hosting- of firewallregels. `GPTBot` (training) is een andere crawler; daarvoor is geen nieuw beleid ingesteld.
 - Het bestaande `scripts/indexnow.mjs` meldt na succesvolle GitHub Pages-deploy de sitemap-URL's bij de IndexNow-deelnemers aan, **niet** rechtstreeks bij ChatGPT. Controleer dat de verificatiesleutel `public/e0995e195501bfb5d3b5908638a230f0.txt` op de live host bereikbaar is.
 - Bing Webmaster Tools moet afzonderlijk door de site-eigenaar worden verbonden. Sitemaps, IndexNow en `llms.txt` garanderen geen crawling, indexering, rankings of vermelding door AI-systemen.
+
+
+### Overdrachtspakket Het Frame (1.0)
+
+Gebruik de [Nederlandse handleiding v2.0](https://www.parasja.nl/nl/handleiding.html) als normatieve bron. De overdrachtsteksten zijn redactionele afleidingen, geen nieuwe officiële methodiekversie. [Protocol NL](public/frame/FRAME-METHODE.md) · [Protocol EN](public/frame/FRAME-METHOD-EN.md) · [JSON](public/frame/FRAME-METHODE.json) · [Werkblad](public/frame/FRAME-WERKBLAD.md). PDF's worden tijdens de productiebouw gegenereerd onder /frame/; de bronbestanden zijn rechtstreeks beschikbaar in deze repository. De live-controle rapporteert HTTP-status, redirects en contenttypes voor de normale client en gesimuleerde bot-user-agents; dit bewijst geen daadwerkelijke bottoegang of indexering.

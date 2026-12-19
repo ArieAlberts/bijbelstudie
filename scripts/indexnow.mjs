@@ -20,3 +20,6 @@ try {
 } catch (err) {
   console.warn('IndexNow submission skipped:', err.message);
 }
+
+// Independent post-deploy availability diagnostic (never evidence of search indexation).
+await import('./verify-live-frame.mjs');

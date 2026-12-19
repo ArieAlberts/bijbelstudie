@@ -366,6 +366,12 @@ Dutch pages live under /nl/, English pages under /en/. Each parashah page is the
 - [Het Frame: methode voor Bijbelstudie (NL)](${site}/nl/het-frame/)
 - [The Frame: Bible study method (EN)](${site}/en/the-frame/)
 - [Volledige handleiding / Full handbook](${site}/nl/handleiding.html)
+- [Frame overdrachtsprotocol NL (Markdown)](${site}/frame/FRAME-METHODE.md)
+- [Frame transfer protocol EN (Markdown)](${site}/frame/FRAME-METHOD-EN.md)
+- [Machine-readable protocol (JSON)](${site}/frame/FRAME-METHODE.json)
+- [Overdrachtshandleiding (PDF)](${site}/frame/FRAME-HANDLEIDING.pdf)
+- [Werkblad (PDF)](${site}/frame/FRAME-WERKBLAD.pdf)
+- [GitHub fallback](https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame)
 - [Bible study examples / Voorbeeldstudies](${site}/nl/het-frame/romeinen-6/)
 
 - [Overzicht parasjalezingen (NL)](${site}/nl/parasjot/)

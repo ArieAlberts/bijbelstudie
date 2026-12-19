@@ -388,3 +388,12 @@ for (const reading of readingReleases) {
   }
 }
 console.log('SEO build verified:', urls.size, 'sitemap URLs; title, description, canonical, headings, hreflang and sitemap coverage OK');
+
+// Transfer package must be present in dist and advertised by llms.txt.
+for (const name of ['FRAME-METHODE.md','FRAME-METHOD-EN.md','FRAME-METHODE.json','FRAME-HANDLEIDING.pdf','FRAME-WERKBLAD.pdf']) {
+  const file=path.join(root,'frame',name);assert.ok(fs.existsSync(file),'Missing Frame transfer file: '+name);assert.ok(llms.includes('/frame/'+name),'Missing llms link: '+name);
+  if(name.endsWith('.pdf'))assert.equal(fs.readFileSync(file).subarray(0,5).toString(),'%PDF-');
+}
+const transfer=JSON.parse(fs.readFileSync(path.join(root,'frame','FRAME-METHODE.json'),'utf8'));
+assert.equal(transfer.layers.length,5);assert.equal(transfer.axes.length,4);assert.equal(transfer.stages.length,8);assert.equal(transfer.status_values.length,4);assert.equal(transfer.use_values.length,3);assert.equal(transfer.observation.length,5);
+assert.ok(frameNl.includes('/frame/FRAME-METHODE.md'));assert.ok(frameEn.includes('/frame/FRAME-METHOD-EN.md'));
