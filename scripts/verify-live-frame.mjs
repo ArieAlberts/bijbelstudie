@@ -6,7 +6,7 @@ const raw='https://raw.githubusercontent.com/ArieAlberts/bijbelstudie/main/publi
 const names=['FRAME-METHODE','FRAME-METHOD-EN'];
 const source=Object.fromEntries(await Promise.all(names.map(async n=>[n,await fs.readFile(dir+n+'.md','utf8')])));
 const protocol=JSON.parse(await fs.readFile(dir+'FRAME-METHODE.json','utf8'));
-const routes=['/','/nl/handleiding.html','/nl/het-frame/','/frame/','/frame/en/','/llms.txt','/robots.txt','/sitemap.xml','/frame/FRAME-METHODE.md','/frame/FRAME-METHOD-EN.md','/frame/FRAME-METHODE.txt','/frame/FRAME-METHOD-EN.txt','/frame/FRAME-METHODE.json','/frame/FRAME-HANDLEIDING.pdf','/frame/FRAME-WERKBLAD.pdf','/frame/FRAME-TEST.md'];
+const routes=['/','/nl/handleiding.html','/nl/het-frame/','/frame/','/frame/en/','/llms.txt','/robots.txt','/sitemap.xml','/frame/FRAME-METHODE.md','/frame/FRAME-METHOD-EN.md','/frame/FRAME-METHODE.txt','/frame/FRAME-METHOD-EN.txt','/frame/FRAME-METHODE.json','/frame/FRAME-HANDLEIDING.pdf','/frame/FRAME-WERKBLAD.pdf','/frame/FRAME-TEST.md','/frame/het-frame-skill.zip','/frame/the-frame-skill.zip'];
 const agents=['Frame-Publication-Check/1.1','OAI-SearchBot','ChatGPT-User','GPTBot','ClaudeBot','Claude-SearchBot','Googlebot'];
 let passed=0,failed=0;
 const normalize=s=>s.replace(/\r\n/g,'\n').trimEnd();
@@ -26,6 +26,7 @@ async function probe(url,ua,route){
     const match=route.match(/(FRAME-METHODE|FRAME-METHOD-EN)\.(md|txt)$/);
     if(match){if(normalize(body)!==normalize(source[match[1]]))issues.push('protocol body differs from checked-out source');if(!/text\/(plain|markdown)/i.test(type))issues.push('unexpected text content type');}
     if(route.endsWith('.json')){try{if(JSON.stringify(JSON.parse(body))!==JSON.stringify(protocol))issues.push('JSON differs from source');}catch{issues.push('invalid JSON');}}
+    if(route.endsWith('.zip')&&(new Uint8Array(bytes)[0]!==80||new Uint8Array(bytes)[1]!==75))issues.push('invalid ZIP');
     if(route.endsWith('.pdf')&&!body.startsWith('%PDF-'))issues.push('invalid PDF');
     if(route==='/llms.txt'||route==='/sitemap.xml')for(const p of ['/frame/','/frame/en/'])if(!body.includes(host+p))issues.push('missing '+p);
     if(route==='/robots.txt'&&!body.includes('User-agent: *\nAllow: /'))issues.push('general crawler rule changed');
