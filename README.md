@@ -89,11 +89,14 @@ Dit project is gepubliceerd onder de MIT Licentie. Lexicongrondwoorden en gegeve
 - De **gepubliceerde handleiding** (`content/handleiding/handleiding.md`) blijft de inhoudelijke bron voor de methode; scheid deze van de v5-onderzoeksdocumenten die nog in review kunnen zijn.
 - `npm run build:frame` genereert `/nl/het-frame/`, `/en/the-frame/` en zes geïllustreerde Nederlandstalige voorbeeldstudies uit `content/frame/voorbeeldstudies.json`. Deze voorbeelden zijn redactioneel en geen vastgestelde lezing van de auteur.
 - De normale `npm run build` en `npm run build:seo` nemen de Frame-pagina's op vóórdat de definitieve sitemap, `robots.txt` en `llms.txt` worden aangemaakt.
-- `robots.txt` staat `OAI-SearchBot` en `ChatGPT-User` expliciet toe. Dit verandert niets aan eventuele hosting- of firewallregels. `GPTBot` (training) is een andere crawler; daarvoor is geen nieuw beleid ingesteld.
+- `robots.txt` staat `OAI-SearchBot` en `ChatGPT-User` expliciet toe. Dit verandert niets aan eventuele hosting- of firewallregels. `GPTBot` (training) is een andere crawler en wordt sinds overdrachtspakket 1.1 expliciet toegestaan, evenals ClaudeBot, Claude-SearchBot en Google-Extended. Een allow-regel garandeert geen toegang, indexering of training.
 - Het bestaande `scripts/indexnow.mjs` meldt na succesvolle GitHub Pages-deploy de sitemap-URL's bij de IndexNow-deelnemers aan, **niet** rechtstreeks bij ChatGPT. Controleer dat de verificatiesleutel `public/e0995e195501bfb5d3b5908638a230f0.txt` op de live host bereikbaar is.
 - Bing Webmaster Tools moet afzonderlijk door de site-eigenaar worden verbonden. Sitemaps, IndexNow en `llms.txt` garanderen geen crawling, indexering, rankings of vermelding door AI-systemen.
 
 
-### Overdrachtspakket Het Frame (1.0)
+### Overdrachtspakket Het Frame (1.1, 19 december 2026)
 
 Gebruik de [Nederlandse handleiding v2.0](https://www.parasja.nl/nl/handleiding.html) als normatieve bron. De overdrachtsteksten zijn redactionele afleidingen, geen nieuwe officiële methodiekversie. [Protocol NL](public/frame/FRAME-METHODE.md) · [Protocol EN](public/frame/FRAME-METHOD-EN.md) · [JSON](public/frame/FRAME-METHODE.json) · [Werkblad](public/frame/FRAME-WERKBLAD.md). PDF's worden tijdens de productiebouw gegenereerd onder /frame/; de bronbestanden zijn rechtstreeks beschikbaar in deze repository. De live-controle rapporteert HTTP-status, redirects en contenttypes voor de normale client en gesimuleerde bot-user-agents; dit bewijst geen daadwerkelijke bottoegang of indexering.
+
+
+**Gebruik zonder installatie:** [volledig protocol NL (HTML)](https://www.parasja.nl/frame/) · [English HTML](https://www.parasja.nl/frame/en/) · [TXT NL](https://www.parasja.nl/frame/FRAME-METHODE.txt) · [TXT EN](https://www.parasja.nl/frame/FRAME-METHOD-EN.txt). De Markdown- en TXT-versie zijn zelfstandig. Voeg een bestand toe aan een nieuw AI-gesprek of aan de kennisbestanden van een eigen AI-assistent. Zie [onafhankelijke uitvoeringstest](public/frame/FRAME-TEST.md) om vindbaarheid, toegang en uitvoering afzonderlijk te meten. De live-controle test ook HTML, TXT en de publieke raw-GitHub-bron en vergelijkt die met de versie in de repository. Gesimuleerde botnamen zijn geen bewijs dat de echte bots de pagina hebben bezocht.
