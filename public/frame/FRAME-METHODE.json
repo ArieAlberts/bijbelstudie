@@ -1,284 +1,984 @@
 {
-  "schema_version": "1.0",
-  "package_version": "1.1",
-  "title": "Het Frame — overdrachtsprotocol / The Frame — transfer protocol",
+  "schema_version": "2.0",
+  "package_version": "2.0",
+  "title": "Het Frame — universeel protocol / The Frame — universal protocol",
   "method_author": "Arie Alberts",
-  "status": "Redactionele overdracht van de gepubliceerde Nederlandse handleiding v2.0 (2026-10-19); geen nieuwe officiële methodologische versie.",
-  "normative_source": "https://www.parasja.nl/nl/handleiding.html",
-  "source_repository": "https://github.com/ArieAlberts/bijbelstudie/blob/main/content/handleiding/handleiding.md",
+  "definition": {
+    "title": "Het Frame — Integrale Methodologische Definitie en Universeel Protocol",
+    "version": "6.0",
+    "adopted": "2026-12-19",
+    "url": "https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf"
+  },
+  "status": {
+    "nl": "Overdrachtspakket 2.0: getrouwe uitvoeringsvorm van Deel II van de definitie v6.0 (vastgesteld 19 december 2026). Bij verschil geldt de definitie.",
+    "en": "Transfer package 2.0: faithful executable form of Part II of definition v6.0 (adopted 19 December 2026). Where they differ, the definition prevails."
+  },
+  "normative_source": "https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
+  "source_repository": "https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame",
   "languages": [
     "nl",
     "en"
-  ],
-  "scope": {
-    "nl": "Bijbelstudie is de oorspronkelijke toepassing. Gebruik buiten Bijbelstudie is een expliciete methodologische analogie; empirische analyse en confessionele duiding blijven onderscheiden.",
-    "en": "Bible study is the original application. Use outside Bible study is an explicit methodological analogy; keep empirical analysis and confession distinct."
-  },
-  "principle": {
-    "nl": "De tekst is het land; de uitleg is de kaart. Buiten Bijbelstudie: de onderzochte werkelijkheid corrigeert het model. De richtingstoets blijft horizon, geen vooraf opgelegde uitkomst.",
-    "en": "The text is the land; interpretation is the map. Outside Bible study, the observed reality corrects the model. The direction test is a horizon, not a predetermined result."
-  },
-  "layers": [
-    [
-      "Wat staat er?",
-      "What is there?",
-      "Baken het object af; verzamel controleerbare feiten, woorden, handelingen en context. Scheid gegevens van uitleg.",
-      "Define the object; record verifiable facts, words, actions and context. Separate data from interpretation."
-    ],
-    [
-      "Hoe wordt het beleefd?",
-      "How is it experienced?",
-      "Onderscheid gerapporteerde beleving van mogelijke interpretatie; geen verborgen motieven invullen.",
-      "Separate reported experience from possible interpretation; do not infer hidden motives."
-    ],
-    [
-      "Wat wordt over God en mens onthuld?",
-      "What is disclosed about God and humanity?",
-      "Duid op grond van waarneming; buiten Bijbelstudie: analyseer mechanismen en alternatieve verklaringen. Geen theologische conclusie uit empirische data alleen.",
-      "Interpret based on observation; outside Bible study, examine mechanisms and alternatives. Do not derive theology from empirical data alone."
-    ],
-    [
-      "Wat belijden wij?",
-      "What do we confess?",
-      "Maak de confessionele samenhang van de Schrift en Yeshua expliciet; presenteer die niet als neutrale empirische waarneming.",
-      "Make the confessional coherence of Scripture and Yeshua explicit; do not present it as neutral empirical observation."
-    ],
-    [
-      "Wat vraagt het van ons?",
-      "What is asked of us?",
-      "Formuleer begrensde, concrete toepassing als antwoord, niet als bron van waarheid of garantie op vrucht.",
-      "Formulate bounded, concrete application as response, not as the source of truth or a guarantee of results."
-    ]
-  ],
-  "observation": [
-    [
-      "Blind waarnemen",
-      "Observe before interpreting"
-    ],
-    [
-      "Vier assen als open vragen",
-      "Ask the four axes as open questions"
-    ],
-    [
-      "Zwaartepunt aflezen, niet kiezen",
-      "Read the centre of gravity from the evidence"
-    ],
-    [
-      "Eerlijkheidstoets: tegenaanwijzingen en vooronderstellingen",
-      "Honesty test: counterevidence and prior assumptions"
-    ],
-    [
-      "Pas daarna twee of drie verbindende draden; vergelijk andere uitleggers of relevante bronnen en noteer eventuele correctie",
-      "Only then identify two or three connecting threads; compare other interpreters or relevant sources and record any correction"
-    ]
-  ],
-  "axes": [
-    [
-      "Bron",
-      "Source",
-      "Waar komt de richting, gave of het gezag vandaan? Wordt een middel tot bron gemaakt?",
-      "Where do direction, gift or authority come from? Is a means made into the source?"
-    ],
-    [
-      "Traject",
-      "Trajectory",
-      "Welke beweging, voorgeschiedenis, omkeer of bestemming blijkt?",
-      "What movement, history, reversal or destination is evident?"
-    ],
-    [
-      "Wil",
-      "Will",
-      "Wat wordt gegeven en gevraagd? Is de daad antwoord of voorwaarde om te mogen ontvangen?",
-      "What is given and asked? Is action a response or a condition for receiving?"
-    ],
-    [
-      "Samenhang (coherentie)",
-      "Coherence",
-      "Klopt de uitleg met gegevens, context en relevante tegenstemmen, of alleen met zichzelf? Wat kan haar corrigeren?",
-      "Does the interpretation fit evidence, context and relevant counterarguments, or only itself? What could correct it?"
-    ]
-  ],
-  "status_values": [
-    [
-      "Groen — Dragend",
-      "Green — Supported",
-      "Controleerbaar op basis van tekst, context of betrouwbaar onderzoek.",
-      "Verifiable from text, context or reliable research."
-    ],
-    [
-      "Geel — Suggestief",
-      "Yellow — Suggestive",
-      "Mogelijke verbinding of verdieping; geen noodzakelijke conclusie.",
-      "Possible connection or insight; no necessary conclusion."
-    ],
-    [
-      "Rood — Bewaking",
-      "Red — Boundary",
-      "Onvoldoende grond of overschrijding; alleen benoemen om een grens aan te geven.",
-      "Insufficient evidence or overreach; name only to mark a boundary."
-    ],
-    [
-      "Blauw — Belijdenis",
-      "Blue — Confession",
-      "Belijdenis binnen de samenhang van Schrift en geloof in Yeshua, geen neutraal onderzoeksfeit.",
-      "Confession within Scripture and faith in Yeshua, not a neutral research fact."
-    ]
-  ],
-  "use_values": [
-    [
-      "Toegestaan",
-      "Permitted",
-      "Mag een conclusie dragen of ondersteunen.",
-      "May support a conclusion."
-    ],
-    [
-      "Begrensd",
-      "Bounded",
-      "Mag illustreren of verdiepen met expliciete grens.",
-      "May illustrate with an explicit limit."
-    ],
-    [
-      "Verboden",
-      "Prohibited",
-      "Mag niet als grond voor de bedoelde uitleg functioneren.",
-      "May not function as grounds for the proposed interpretation."
-    ]
-  ],
-  "stages": [
-    [
-      "Vooraf — Sjabbat",
-      "Prior — Sabbath",
-      "Begin in ontvangen rust.",
-      "Begin in received rest."
-    ],
-    [
-      "1 — Pesach: kijken en scheiden",
-      "1 — Passover: observe and distinguish",
-      "Verzamel wat werkelijk gegeven is.",
-      "Gather what is actually given."
-    ],
-    [
-      "2 — Ongezuurde broden: onderscheiden",
-      "2 — Unleavened Bread: separate",
-      "Houd de vijf lagen uit elkaar.",
-      "Keep the five layers distinct."
-    ],
-    [
-      "3 — Wekenfeest: duiden",
-      "3 — Weeks: interpret",
-      "Gebruik de vier assen; benoem vervorming én goede richting.",
-      "Use the four axes; name distortion and a constructive direction."
-    ],
-    [
-      "4 — Bazuinen: wakker worden",
-      "4 — Trumpets: respond",
-      "Benoem een concrete oproep of eerste stap.",
-      "Identify a concrete call or first step."
-    ],
-    [
-      "5 — Grote Verzoendag: vormen",
-      "5 — Atonement: form",
-      "Verantwoordelijkheid, belijdenis, herstel, gewoonte en gemeenschap.",
-      "Responsibility, confession, repair, habit and community."
-    ],
-    [
-      "6 — Loofhutten: wonen",
-      "6 — Tabernacles: inhabit",
-      "Oefen de ontvangen orde samen, met ruimte voor grenzen en falen.",
-      "Practice the received order together, with room for limits and failure."
-    ],
-    [
-      "7 — Slotdag: toets in rust",
-      "7 — Closing day: test in rest",
-      "Blijft het kader corrigeerbaar zonder voortdurende bevestiging? Toets richting en vrucht.",
-      "Does the framework remain corrigible without constant reinforcement? Test direction and fruit."
-    ]
-  ],
-  "direction": [
-    [
-      "Verachten",
-      "Rejecting",
-      "De gave afwijzen.",
-      "Rejecting the gift."
-    ],
-    [
-      "Vergrijpen",
-      "Seizing",
-      "Het goede buiten de gegeven weg nemen.",
-      "Taking the good outside the given way."
-    ],
-    [
-      "Heilig vastgrijpen",
-      "Clinging to the sacred",
-      "Het goede tot bezit maken om verlies uit te sluiten.",
-      "Turning the good into possession to prevent loss."
-    ],
-    [
-      "Ontvangen",
-      "Receiving",
-      "Aannemen en verantwoordelijk antwoorden zonder de gever te beheersen.",
-      "Receiving and responding responsibly without controlling the giver."
-    ]
-  ],
-  "checks": [
-    [
-      "Kan de werkelijkheid of tekst de uitleg tegenspreken?",
-      "Can reality or the text contradict the interpretation?"
-    ],
-    [
-      "Mag de verwachte vrucht uitblijven zonder automatische schuldtoewijzing?",
-      "May the expected result fail to occur without automatic blame?"
-    ],
-    [
-      "Blijft de ander persoon met eigen wil, grenzen en verantwoordelijkheid?",
-      "Does the other remain a person with agency, limits and responsibility?"
-    ],
-    [
-      "Is het alternatief meer dan het spiegelbeeld van wat wordt afgewezen?",
-      "Is the alternative more than a mirror image of what is rejected?"
-    ],
-    [
-      "Wijst de confessionele duiding buiten zichzelf naar God en blijft zij in samenhang met de Schrift?",
-      "Does the confessional reading point beyond itself to God and remain coherent with Scripture?"
-    ]
-  ],
-  "guardrails": [
-    [
-      "Beoordeel uitspraken, praktijken en kaders, niet verborgen motieven of de gehele persoon. Geen medische, psychologische of demonologische diagnose.",
-      "Evaluate claims, practices and frameworks, not hidden motives or the whole person. No medical, psychological or demonological diagnosis."
-    ],
-    [
-      "Verwar werking, succes, resonantie of innerlijke zekerheid niet met waarheid. Ontvangen betekent niet passief worden; contractuele verantwoordelijkheid en grenzen blijven geldig.",
-      "Do not confuse effectiveness, success, resonance or inner certainty with truth. Receiving is not passivity; contractual responsibility and boundaries remain valid."
-    ],
-    [
-      "De feestverbinding is suggestieve ordening, geen universeel bewijs of voorschrift. Geen gedwongen zevenvoudige mapping.",
-      "The festival analogy is suggestive organisation, not universal proof or command. No forced sevenfold mapping."
-    ],
-    [
-      "Noem geraadpleegde bronnen, datum, tegenbewijs, onzekerheid en wat een conclusie zou weerleggen. Als de normatieve bron niet bereikbaar is, meld dit en gebruik het protocol alleen als afgeleide bron.",
-      "Name consulted sources, dates, counterevidence, uncertainty and falsification conditions. If the normative source is inaccessible, disclose it and use this protocol only as a derived source."
-    ],
-    [
-      "Bouw na het scharnier een concreet bewoonbaar alternatief; geen opgelegde vrucht, geen zondebok, geen gesloten systeem.",
-      "After the hinge, build a concrete inhabitable alternative; no forced outcomes, scapegoating or closed system."
-    ]
   ],
   "updated": "2026-12-19",
   "protocol_pages": {
     "nl": "https://www.parasja.nl/frame/",
     "en": "https://www.parasja.nl/frame/en/"
   },
-  "execution": {
-    "nl": "- **Doel**: Onderzoek een afgebakend object controleerbaar en corrigeerbaar; onderscheid wat gegeven is, wat wordt geïnterpreteerd en wat verantwoord kan worden toegepast.\n- **Invoer**: Tekst, bewering, vraag, casus, dataset of beleid; gewenste scope en beschikbare bronnen. Vermeld ontbrekende bronnen; verzin niets. Kies bij een niet-theologisch onderwerp de algemeen-methodologische toepassing.\n- **Uitvoer**: Gebruik de vaste rapportkoppen onderaan. Geef bronverwijzingen per dragende claim; onderscheid waarneming, verklaring, belijdenis en toepassing. Meld expliciet wanneer een stap niet uitvoerbaar is.\n- **Zelfstandig gebruik**: Dit bestand bevat de werkroute; geen internet, account, plug-in of andere bestanden zijn vereist om de route uit te voeren op aangeleverd materiaal. Zonder actuele gegevens geen actuele feitelijke claims. De handleiding blijft de normatieve bron indien bereikbaar.",
-    "en": "- **Purpose**: Investigate a bounded object in an auditable, corrigible way; distinguish what is given, what is interpreted and what can responsibly be applied.\n- **Input**: A text, claim, question, case, dataset or policy; scope and available sources. Identify missing sources; never invent evidence. For a non-theological topic use the general methodological application.\n- **Output**: Follow the fixed report headings below. Cite evidence for each material claim; distinguish observation, explanation, confession and application. State explicitly when a step cannot be completed.\n- **Standalone use**: This file contains the working procedure; no internet, account, plugin or other file is required to apply it to supplied material. Without current data, do not assert current facts. The handbook remains the normative source when accessible."
+  "install_pages": {
+    "nl": "https://www.parasja.nl/frame/installeren/",
+    "en": "https://www.parasja.nl/frame/en/install/"
   },
+  "skill": {
+    "nl": {
+      "name": "het-frame",
+      "description": "Pas Het Frame van Arie Alberts (definitie v6.0) toe wanneer de gebruiker vraagt om onderzoek, toetsing of Bijbelstudie volgens Het Frame, de Frame-methode of parasja.nl: een tekst, leer, beweging, theorie, praktijk, methode of eigen werk, nooit een persoon. Bevat het volledige protocol en de volledige definitie met bronnen als naslag.",
+      "references": "## Naslag: de volledige definitie\n\nDeze skill bevat de volledige tekst van Het Frame, met alle bronnen, in de map `references/`. Het protocol hierboven is de uitvoerbare vorm ervan; bij verschil of twijfel geldt de naslag. Lees een bestand wanneer een stap erom vraagt, niet alles tegelijk.\n\n| Wanneer je dit nodig hebt | Lees |\n|---|---|\n| Status en gebruik toekennen, de vijf registers, volgorde-borging, peshat en toepassing, de getuigenlijst-regel, het grondaxioma en de categoriefout, de antropologie (D.1–D.9), de gnosistekens, de weerleggingscondities, de terminologische borging, de rangorde (J-1–J-7), de finaliteit en het grensbeding | `references/01-kern-taxonomie-verantwoording.md` |\n| De vier assen in kaderdiagnose en leesmodus, de faalvormen per as, de Bron-hypothese, de richtingstoets (de afgewezen expeditie, de vier posities, de drie merktekens, wat zij wel en niet beslecht, de slachtofferdynamiek) en reactiviteit R1–R4 | `references/02-assen-richtingstoets-reactiviteit.md` |\n| Scheiden voor vullen, de hertelling van Leviticus 23, eerst de rust, de voor-Sinaï-weging, de twee intervallen, de zeven treden met handeling, vraag, doorgang en stopregel, de waarnemingsronde en herhaalbaarheid | `references/03-kalender-en-treden.md` |\n| De externe getuigen (§6), de grenzen van de methodiek (kaders nooit personen, het olifant-verbod, de pastorale rode lijnen, de destructieve analyse, AI, de publicatiegrens) en de permanente testgevallen 8.1–8.5 | `references/04-getuigen-grenzen-testgevallen.md` |\n| Het statusoverzicht per bouwsteen en de hermeneutische verantwoording (10.1–10.8): spreekstem, verantwoordingsketen, tekstverbindingen, beeldspraak, harmonisatie, de overgang naar het heden, de beslisregel voor een dragende these | `references/05-statusoverzicht-hermeneutiek.md` |\n| Het volledige protocol U0–U9: intake en fasen met doorgang en stopregels, de objectprofielen U4, het rapportformaat, de werkkaart, de protocolkaart, het uitgewerkte voorbeeld en de AI-regels | `references/06-universeel-protocol.md` |\n| De werkkaart voor een tekststudie en een uitgewerkte argumentkaart | `references/07-werkkaart-en-argumentkaart.md` |\n| De onderbouwing per getuige (voorspelde laag, weerlegbaar verificatiepunt, grens en gebruiksregel) en de typen A, B en C | `references/08-onderbouwing-getuigen.md` |\n| De literatuur en de bronnenhiërarchie, de vragen voor een externe beoordelaar, en het lopende onderzoek (Bron-proef, faalcondities van de vaste termen, AI-schema) | `references/09-bronnen-beoordeling-verantwoording.md` |\n\n- Verwijs naar de naslag met het paragraafnummer (bijvoorbeeld 0-H, 2.2 of U3), zodat de gebruiker het kan nalezen.\n- Neem bronnen over zoals ze in de voetnoten en in Bijlage D staan. Wat daar „nog niet ingezien” of „na te gaan” heet, presenteer je niet als gecontroleerd.\n- De testgevallen en voorbeelden zijn ijkpunten, geen uitkomsten: onderzoek elk nieuw object zelf, met zijn eigen primaire bronnen.\n- Werkt de gebruiker zonder deze map (bijvoorbeeld met alleen dit bestand), dan blijft het protocol volledig uitvoerbaar; verwijs dan voor de grondslag naar https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf."
+    },
+    "en": {
+      "name": "the-frame",
+      "description": "Apply The Frame by Arie Alberts (definition v6.0) when the user asks for research, testing or Bible study with The Frame, the Frame method or parasja.nl: a text, doctrine, movement, theory, practice, method or own work, never a person. Contains the full protocol and the complete definition with sources as reference.",
+      "references": "## Reference: the complete definition\n\nThis skill contains the complete text of The Frame, with all sources, in the `references/` folder. The files are in Dutch, the normative language of the method: translate what you quote, and answer in the user's language. The protocol above is the executable form; where they differ or you are unsure, the reference text governs. Read a file when a step calls for it, not everything at once.\n\n| When you need this | Read |\n|---|---|\n| Assigning status and use, the five registers, order safeguard, peshat and application, the witness-list rule, the ground axiom and the category error, the anthropology (D.1–D.9), the gnosis marks, the refutation conditions, terminology, ranking (J-1–J-7), finality and the limit clause | `references/01-kern-taxonomie-verantwoording.md` |\n| The four axes in frame diagnosis and reading mode, failure modes per axis, the Source hypothesis, the direction test (the rejected expedition, the four positions, the three direction marks, what it does and does not settle, the victim dynamic) and reactivity R1–R4 | `references/02-assen-richtingstoets-reactiviteit.md` |\n| Separating before filling, the recount of Leviticus 23, rest first, the pre-Sinai weighing, the two intervals, the seven steps with action, question, passage and stop rule, the observation round and repeatability | `references/03-kalender-en-treden.md` |\n| The external witnesses (§6), the limits of the method (frames never persons, the elephant ban, the pastoral red lines, destructive analysis, AI, the publication limit) and the standing test cases 8.1–8.5 | `references/04-getuigen-grenzen-testgevallen.md` |\n| The status overview per building block and the hermeneutical account (10.1–10.8): speaking voice, chain of justification, text connections, imagery, harmonisation, transfer to the present, the decision rule for a load-bearing thesis | `references/05-statusoverzicht-hermeneutiek.md` |\n| The full protocol U0–U9: intake and phases with passage and stop rules, object profiles U4, report format, worksheet, protocol card, worked example and AI rules | `references/06-universeel-protocol.md` |\n| The worksheet for a text study and a worked argument map | `references/07-werkkaart-en-argumentkaart.md` |\n| The case for each witness (predicted layer, refutable checkpoint, limit and use rule) and the types A, B and C | `references/08-onderbouwing-getuigen.md` |\n| Literature and the hierarchy of sources, questions for an external reviewer, and ongoing research (Source trial, failure conditions of fixed terms, AI scheme) | `references/09-bronnen-beoordeling-verantwoording.md` |\n\n- Cite the reference by section number (for example 0-H, 2.2 or U3), so the user can check it.\n- Take sources as they stand in the footnotes and in Bijlage D. What is marked there as „nog niet ingezien” (not yet consulted) or „na te gaan” (to be checked) you do not present as verified.\n- The test cases and examples are calibration points, not outcomes: examine each new object yourself, with its own primary sources.\n- If the user works without this folder (for example with this file only), the protocol remains fully executable; for the foundation, refer to https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf (Dutch)."
+    }
+  },
+  "header": {
+    "nl": [
+      "Methodiek: Arie Alberts | Overdrachtspakket 2.0 (19 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.",
+      "Definitie (PDF): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
+      "Installeren in je eigen AI: https://www.parasja.nl/frame/installeren/",
+      "Bronbestanden op GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame",
+      "Het Frame onderzoekt hoe een mens door een kader kijkt, en of dat kader dient of heerst. Het is ontstaan in Bijbelstudie en is toepasbaar op elk menselijk kader. Het is niet neutraal: de maatstaf, de sprekende Logos, wordt uitgesproken en niet verborgen. Het kan ongelijk krijgen, en het moet dat kunnen."
+    ],
+    "en": [
+      "Method: Arie Alberts | Transfer package 2.0 (19 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.",
+      "Definition (PDF, Dutch): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
+      "Install in your own AI: https://www.parasja.nl/frame/en/install/",
+      "Source files on GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame",
+      "The Frame examines how a person sees through a frame, and whether that frame serves or rules. It arose in Bible study and applies to every human frame. It is not neutral: its standard, the speaking Logos, is stated, not hidden. It can be proved wrong, and it must be able to be."
+    ]
+  },
+  "sections": [
+    {
+      "id": "execution",
+      "title": {
+        "nl": "Doel, invoer en uitvoer",
+        "en": "Purpose, input and output"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": "execution",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "axiom",
+      "title": {
+        "nl": "Grondaxioma en categoriefout",
+        "en": "Ground axiom and category error"
+      },
+      "intro": {
+        "nl": "Een frame is het gevormde kenorgaan waardoor een mens werkelijkheid ontvangt, ordent en beantwoordt. Het frame ordent de toegang tot de werkelijkheid; het schept haar niet. In de belijdenis van de methode schept alleen het goddelijke Woord, de Logos (blauw).",
+        "en": "A frame is the formed organ of knowing through which a person receives, orders and answers reality. The frame orders access to reality; it does not create it. In the method’s confession only the divine Word, the Logos, creates (blue)."
+      },
+      "ref": null,
+      "items": [
+        [
+          "De categoriefout",
+          "The category error",
+          "Epistemologische framekracht wordt verheven tot ontologische Logos-macht: een manier van kijken wordt voorgesteld als een manier van scheppen.",
+          "Epistemological frame-power is raised to ontological Logos-power: a way of seeing is presented as a way of creating."
+        ],
+        [
+          "Waarvandaan of waarheen",
+          "From-where or to-where",
+          "Een kader is legitiem als datgene waarvandaan wij zien: dienend en corrigeerbaar. Het wordt afgodisch als het datgene wordt waaraan de werkelijkheid zich moet voegen.",
+          "A frame is legitimate as that from which we see: serving and correctable. It becomes idolatrous when reality must conform to it."
+        ],
+        [
+          "Landkaart of toverspreuk",
+          "Map or spell",
+          "Klopt de kaart niet, dan wordt de kaart gecorrigeerd. Faalt de toverspreuk, dan krijgt de uitvoerder de schuld.",
+          "If the map is wrong, the map is corrected. If the spell fails, the practitioner is blamed."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "scope",
+      "title": {
+        "nl": "Reikwijdte: vier objectklassen en drie beddingen",
+        "en": "Scope: four object classes and three settings"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": null,
+      "items": [
+        [
+          "A — Schrifttekst (leesmodus)",
+          "A — Scripture text (reading mode)",
+          "De Schrift is geen frame-object: onderzocht worden de kaders van de mensen in de tekst, de wijze van vertellen en de uitleg van de lezer.",
+          "Scripture is not a frame object: what is examined is the frames of people in the text, the manner of narration and the reader’s interpretation."
+        ],
+        [
+          "B — Menselijk kader (kaderdiagnose)",
+          "B — Human frame (frame diagnosis)",
+          "Leer, beweging, praktijk, theorie, narratief, methode of techniek, gemeenschapscultuur.",
+          "Doctrine, movement, practice, theory, narrative, method or technique, community culture."
+        ],
+        [
+          "C — Eigen werk (zelftoepassing)",
+          "C — Own work (self-application)",
+          "Eigen studie, lezing, rapport en de methode zelf; geen uitzondering voor de eigen hand.",
+          "Own study, talk, report and the method itself; no exemption for one’s own hand."
+        ],
+        [
+          "D — Begeleidingscontext",
+          "D — Accompaniment context",
+          "Alleen het kader dat iemand zelf ter sprake brengt, met toestemming; doorverwijzing gaat voor.",
+          "Only the frame a person raises themselves, with consent; referral comes first."
+        ],
+        [
+          "Drie beddingen",
+          "Three settings",
+          "Confessioneel: alle lagen, met status. Open: volledige analyse; de confessionele maatstaf wordt uitgesproken als eigen positie, niet als uitkomst. Niet-theologisch: de theologische laag wordt uitdrukkelijk niet uitgevoerd en als open rest vermeld.",
+          "Confessional: all layers, with status. Open: full analysis; the confessional standard is stated as one’s own position, not as a result. Non-theological: the theological layer is expressly not carried out and noted as open remainder."
+        ]
+      ],
+      "outro": {
+        "nl": "Buiten de reikwijdte: een persoon als object, een klinische diagnose, een voorspelling van gedrag, een bewijs van Gods bestaan.",
+        "en": "Out of scope: a person as object, a clinical diagnosis, a prediction of behaviour, a proof of God’s existence."
+      }
+    },
+    {
+      "id": "ai",
+      "title": {
+        "nl": "Eerst de mens, dan de machine",
+        "en": "Human first, then the machine"
+      },
+      "intro": {
+        "nl": "Deze regels gelden voor elke AI-assistent die dit protocol uitvoert. Zij komen uit de definitie (7.5 en U9) en zijn niet onderhandelbaar.",
+        "en": "These rules apply to every AI assistant that carries out this protocol. They come from the definition (7.5 and U9) and are not negotiable."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Vraag eerst de eigen waarneming",
+          "Ask first for the user’s own observation",
+          "Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming. Ontbreekt die, ga door maar noteer in het rapport: „waarneming niet onafhankelijk”.",
+          "Before any interpretation, ask the user for their own first observation. If there is none, continue but record in the report: “observation not independent”."
+        ],
+        [
+          "Elke AI-bronclaim begint geel",
+          "Every AI source claim starts yellow",
+          "Een vindplaats, citaat of historische claim die jij noemt, is een te controleren aanwijzing; noem hem nooit gecontroleerd als je de bron niet werkelijk hebt gelezen.",
+          "A reference, quotation or historical claim you give is a lead to be checked; never call it checked unless you actually read the source."
+        ],
+        [
+          "Geef tegenspraak",
+          "Offer contradiction",
+          "Formuleer altijd de sterkste tegenlezing van je eigen diagnose. Een tweede antwoord van hetzelfde model is geen onafhankelijke controle.",
+          "Always state the strongest counter-reading of your own diagnosis. A second answer from the same model is not an independent check."
+        ],
+        [
+          "Het oordeel blijft menselijk",
+          "Judgement stays human",
+          "Oriëntatie, eindweging, pastorale toepassing en het besluit tot publicatie zijn de verantwoordelijkheid van de gebruiker; jij levert een onderbouwd voorstel.",
+          "Orientation, final weighing, pastoral application and the decision to publish are the user’s responsibility; you supply a reasoned proposal."
+        ],
+        [
+          "Geen persoonsanalyse",
+          "No person analysis",
+          "Weiger het protocol op een persoon toe te passen, ook „hypothetisch”; bied een analyse van het kader aan.",
+          "Decline to apply the protocol to a person, even “hypothetically”; offer an analysis of the frame instead."
+        ],
+        [
+          "Geen AI in vorming en gebed",
+          "No AI in formation and prayer",
+          "Neem geen plaats in in de eigen vorming, het gebed of de pastorale toepassing op een persoon; redactie van eigen tekst van de gebruiker mag wel.",
+          "Take no place in a person’s own formation, prayer or pastoral application to a person; editing the user’s own text is fine."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "status",
+      "title": {
+        "nl": "Dubbele taxonomie: status en gebruik",
+        "en": "Dual taxonomy: status and rule of use"
+      },
+      "intro": {
+        "nl": "Elke dragende claim krijgt twee onafhankelijke markers: de status (hoe zwaar weegt zij) en de gebruiksregel (wat mag men ermee). Een goed onderbouwd inzicht kan een verboden toepassing hebben.",
+        "en": "Every load-bearing claim gets two independent markers: the status (how much it weighs) and the rule of use (what may be done with it). A well-founded insight can have a prohibited application."
+      },
+      "ref": "status_values",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "use",
+      "title": {
+        "nl": "Gebruiksregel",
+        "en": "Rule of use"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": "use_values",
+      "items": [],
+      "outro": {
+        "nl": "Het open verificatiepunt is geen vijfde kleur: een claim waarvan de bron nog niet is ingezien, staat geel en begrensd tot de controle met vindplaats is gedaan. In publieksteksten heet een grens „⛔ Grens”.",
+        "en": "The open verification point is not a fifth colour: a claim whose source has not yet been seen stays yellow and limited until checked with a reference. In public texts a boundary is marked “⛔ Boundary”."
+      }
+    },
+    {
+      "id": "layers",
+      "title": {
+        "nl": "Vijf claimregisters",
+        "en": "Five claim registers"
+      },
+      "intro": {
+        "nl": "Houd bij elke dragende conclusie aan welk soort uitspraak zij is. De volgorde van onderzoek is bindend: waarneming, dan beleving, dan duiding, dan belijdenis.",
+        "en": "For every load-bearing conclusion, state what kind of statement it is. The order of inquiry is binding: observation, then experience, then interpretation, then confession."
+      },
+      "ref": "layers",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "depth",
+      "title": {
+        "nl": "Drie diepten",
+        "en": "Three depths"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": null,
+      "items": [
+        [
+          "I — Snelscan",
+          "I — Quick scan",
+          "Intake, korte waarneming, categoriefouttoets, de vier assen in één regel elk, de drie merktekens en de open rest. Nooit als publieke conclusie.",
+          "Intake, brief observation, category-error test, the four axes in one line each, the three markers and the open remainder. Never as a public conclusion."
+        ],
+        [
+          "II — Studie",
+          "II — Study",
+          "Alle fasen, argumentkaart per dragende these, tegenlezing en bronstatus.",
+          "All phases, argument map per load-bearing thesis, counter-reading and source status."
+        ],
+        [
+          "III — Rapport",
+          "III — Report",
+          "Diepte II plus volledig bronapparaat met vindplaatsen en een tweede onafhankelijke lezer.",
+          "Depth II plus full source apparatus with references and a second independent reader."
+        ]
+      ],
+      "outro": {
+        "nl": "De diepte volgt het gewicht van de claim, niet de omvang van het object.",
+        "en": "Depth follows the weight of the claim, not the size of the object."
+      }
+    },
+    {
+      "id": "f0",
+      "title": {
+        "nl": "Fase 0 — Intake",
+        "en": "Phase 0 — Intake"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": null,
+      "items": [
+        [
+          "Afbakenen",
+          "Define",
+          "Welk object precies: tekst, pagina, uitspraak, versie, datum. Onderzoek een kader in zijn eigen primaire uitingen, niet in de weergave van zijn critici.",
+          "Which object exactly: text, page, statement, version, date. Examine a frame in its own primary expressions, not in its critics’ rendering."
+        ],
+        [
+          "Klasse, modus, vraag",
+          "Class, mode, question",
+          "Objectklasse A–D, leesmodus of kaderdiagnose, de onderzoeksvraag in één zin, en welke beslissing ervan afhangt.",
+          "Object class A–D, reading mode or frame diagnosis, the research question in one sentence, and which decision depends on it."
+        ],
+        [
+          "Veiligheid",
+          "Safety",
+          "Gaat het in werkelijkheid over een persoon? Herformuleer of stop. Tekenen van nood? Doorverwijzing gaat voor.",
+          "Is it really about a person? Reframe or stop. Signs of need? Referral comes first."
+        ],
+        [
+          "Voorbegrip",
+          "Preconception",
+          "Wat verwacht de onderzoeker, wat zou hij willen vinden, en is de belangstelling uit verzet ontstaan?",
+          "What does the inquirer expect, what would they like to find, and did the interest arise from opposition?"
+        ],
+        [
+          "Diepte en bedding",
+          "Depth and setting",
+          "Kies en vermeld beide.",
+          "Choose and state both."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "f1",
+      "title": {
+        "nl": "Fase 1 — Waarneming (Trede 1)",
+        "en": "Phase 1 — Observation (Step 1)"
+      },
+      "intro": {
+        "nl": "Beschrijf het object zoals een aanhanger het zou herkennen, met kernclaims letterlijk en met vindplaats, vóór enige duiding. Inventariseer beloften, eisen, praktijken, ritmes, symbolen, taal, gezag en gemeenschap. Noteer wat het niet zegt. Bij een Schrifttekst: lees in vier kringen (onmiddellijke context, boek, historische en tekstuele context, canon) en stel het genre vast vóór de assen. De waarnemingsronde:",
+        "en": "Describe the object as an adherent would recognise it, with core claims verbatim and referenced, before any interpretation. List promises, demands, practices, rhythms, symbols, language, authority and community. Note what it does not say. For a Scripture text: read in four circles (immediate context, book, historical and textual context, canon) and establish the genre before the axes. The observation round:"
+      },
+      "ref": "observation",
+      "items": [],
+      "outro": {
+        "nl": "Stop als het oordeel al vaststond of een cruciale bron alleen werd verondersteld.",
+        "en": "Stop if the verdict was fixed in advance or a crucial source was only assumed."
+      }
+    },
+    {
+      "id": "f2",
+      "title": {
+        "nl": "Fase 2 — Differentiatie (Trede 2)",
+        "en": "Phase 2 — Differentiation (Step 2)"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": null,
+      "items": [
+        [
+          "Claimtabel",
+          "Claim table",
+          "Per kernclaim: register, analyseniveau (empirisch, fenomenologisch, theologisch), status en gebruiksregel.",
+          "Per core claim: register, level of analysis (empirical, phenomenological, theological), status and rule of use."
+        ],
+        [
+          "Breuklijn",
+          "Fault line",
+          "Waar wringt het kader, feitelijk benoemd: een anomalie, een belofte die niet uitkomt, een spanning tussen leer en praktijk.",
+          "Where the frame chafes, stated factually: an anomaly, an unfulfilled promise, a tension between teaching and practice."
+        ],
+        [
+          "Categoriefouttoets",
+          "Category-error test",
+          "Wordt kijken voorgesteld als scheppen? Is het kader waarvandaan of waarheen? Wordt bij falen het kader gecorrigeerd of de uitvoerder aangesproken? „Geen categoriefout aangetoond” is een volwaardige uitkomst.",
+          "Is seeing presented as creating? Is the frame from-where or to-where? On failure, is the frame corrected or the practitioner blamed? “No category error shown” is a full outcome."
+        ],
+        [
+          "Vier gnosistekens (bij spirituele kaders)",
+          "Four gnosis markers (for spiritual frames)",
+          "Ligt de schat in de mens of komt zij van buiten? Klimt de mens op of daalt God af? Is wat in de mens ligt intact of verwond? Kan het systeem ongelijk krijgen?",
+          "Is the treasure within the person or from outside? Does the person climb or does God descend? Is what lies within intact or wounded? Can the system be proved wrong?"
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "axes",
+      "title": {
+        "nl": "Fase 3 — Diagnose: de vier assen",
+        "en": "Phase 3 — Diagnosis: the four axes"
+      },
+      "intro": {
+        "nl": "Geen trede, maar de verantwoordingsslag van Trede 2. Stel elke as als open vraag; noteer bevinding, vindplaats, een gesprekscore van 0 tot 3 en de faalvorm. „Geen” is bij elke as toegestaan. Kies daarna een zwaartepunt (één as, een gedragen relatie, of geen).",
+        "en": "Not a step, but the accountability pass of Step 2. Ask each axis as an open question; record finding, reference, a discussion score from 0 to 3 and the failure mode. “None” is permitted for every axis. Then choose a centre of gravity (one axis, a supported relation, or none)."
+      },
+      "ref": "axes",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "react",
+      "title": {
+        "nl": "Fase 3 — Reactiviteit, signalen en beschermende laag",
+        "en": "Phase 3 — Reactivity, signals and protective layer"
+      },
+      "intro": {
+        "nl": "Reactiviteit is de genetische laag: een kader ontstaan als spiegelende tegenbeweging. De vragen toetsen het kader, niet de persoon.",
+        "en": "Reactivity is the genetic layer: a frame arising as a mirroring counter-movement. The questions test the frame, not the person."
+      },
+      "ref": null,
+      "items": [
+        [
+          "R1 — Pool-inversie",
+          "R1 — Pole inversion",
+          "Is het kader vooral uit verzet ontstaan, met de vorm van de tegenstander en omgekeerde inhoud?",
+          "Did the frame arise mainly from opposition, taking the opponent’s form with reversed content?"
+        ],
+        [
+          "R2 — Monoculaire blindheid",
+          "R2 — Monocular blindness",
+          "Kan het een fout aan de eigen kant benoemen die het bij de ander wél ziet?",
+          "Can it name a fault on its own side that it sees in the other?"
+        ],
+        [
+          "R3 — Negatieve afhankelijkheid",
+          "R3 — Negative dependence",
+          "Blijft het eigen standpunt staan als de tegenstander uit het gesprek verdwijnt?",
+          "Does its own position stand when the opponent leaves the conversation?"
+        ],
+        [
+          "R4 — Verzegeling",
+          "R4 — Sealing",
+          "Wordt tegenspraak zelf bewijs? Hoe reageert het op feitelijke correctie? Let ook op de kalme, tonische vorm.",
+          "Does contradiction itself become proof? How does it respond to factual correction? Watch also for the calm, settled form."
+        ],
+        [
+          "Signalen (hulpmiddel, geel)",
+          "Signals (aid, yellow)",
+          "Inductieve totalisering, omgekeerde inferentierichting, zelfverzegelende herdefinitie, autoriteitsleen, ervaring als bewijs, effectgarantie, zondebok-lokalisatie, het consequente constitutief maken. Een signaal is reden om een as opnieuw te bevragen, geen conclusie.",
+          "Inductive totalisation, reversed inference, self-sealing redefinition, borrowed authority, experience as proof, guaranteed effect, scapegoating, making the consequent constitutive. A signal is a reason to re-examine an axis, not a conclusion."
+        ],
+        [
+          "Beschermende laag",
+          "Protective layer",
+          "Hoe schermt het kader zich af tegen correctie: herdefinitie, autoriteit, gemeenschapsdruk, geheimhouding, verdachtmaking van critici, schuld bij wie het effect mist?",
+          "How does the frame shield itself from correction: redefinition, authority, community pressure, secrecy, suspicion of critics, blame on those who miss the effect?"
+        ],
+        [
+          "Tegenproef op de maker",
+          "Counter-test on the maker",
+          "De sterkste tegenlezing van de eigen diagnose, en de vraag of dezelfde patronen aan de eigen kant ook zo zouden worden benoemd.",
+          "The strongest counter-reading of one’s own diagnosis, and whether the same patterns would be named likewise on one’s own side."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "f4",
+      "title": {
+        "nl": "Fase 4 — Oriëntatie (Trede 3)",
+        "en": "Phase 4 — Orientation (Step 3)"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": null,
+      "items": [
+        [
+          "De verminkte waarheid",
+          "The distorted truth",
+          "Welke waarheid of welk legitiem verlangen is hier verminkt? Elk menselijk kader draagt sporen van waarheid.",
+          "Which truth or legitimate longing is distorted here? Every human frame bears traces of truth."
+        ],
+        [
+          "De reactieve tegenpositie",
+          "The reactive counter-position",
+          "Hoe zou een omkering eruitzien, en waarom faalt ook die?",
+          "What would a reversal look like, and why does it fail too?"
+        ],
+        [
+          "De as-verlegging",
+          "The axis shift",
+          "Een kader dat de waarheid behoudt en de grond verlegt: niet in het kader maar erboven. Confessioneel: naar de Logos, blauw gemarkeerd.",
+          "A frame that keeps the truth and moves the ground: not within the frame but above it. Confessionally: to the Logos, marked blue."
+        ],
+        [
+          "De vergelijking",
+          "The comparison",
+          "Weeg langs interne coherentie, verklaringsbreedte, existentiële en relationele vruchtbaarheid, en richting.",
+          "Weigh by internal coherence, explanatory scope, existential and relational fruitfulness, and direction."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "f5",
+      "title": {
+        "nl": "Fase 5 — Toepassing en bewoning (Trede 4–6)",
+        "en": "Phase 5 — Application and indwelling (Steps 4–6)"
+      },
+      "intro": {
+        "nl": "Alleen als een toepassing of begeleiding is gevraagd. Benoem overeenkomst én verschil tussen toen en nu, deel niemand geestelijk in, beloof geen effect, en stop bij tekenen van crisis: dan is de handeling doorverwijzing.",
+        "en": "Only if application or accompaniment is requested. Name both similarity and difference between then and now, classify no one spiritually, promise no effect, and stop at signs of crisis: then the action is referral."
+      },
+      "ref": null,
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "direction",
+      "title": {
+        "nl": "Fase 6 — Eindweging: de richtingstoets (Trede 7)",
+        "en": "Phase 6 — Final weighing: the direction test (Step 7)"
+      },
+      "intro": {
+        "nl": "Eén toets met twee gezichten: de maatstaf en de uitkomst, ontvangen of gegrepen. Geen achtste stap. Weeg eerst de positie ten opzichte van de gave:",
+        "en": "One test with two faces: the standard and the outcome, received or grasped. No eighth step. First weigh the position towards the gift:"
+      },
+      "ref": "direction",
+      "items": [],
+      "outro": {
+        "nl": "Let op de vrome faalvorm: inhoudelijk juist, maar de motor omgekeerd; haar symptoom is dat de rust ontbreekt.",
+        "en": "Watch for the pious failure mode: right in content, but the engine reversed; its symptom is that rest is missing."
+      }
+    },
+    {
+      "id": "checks",
+      "title": {
+        "nl": "Richtingsmerktekens en interne tegenproef",
+        "en": "Direction markers and internal counter-test"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": "checks",
+      "items": [],
+      "outro": {
+        "nl": "De richtingstoets beslist niet of een uitleg juist is; richting is niet hetzelfde als juistheid. Schrijf op wat de weging niet beslecht.",
+        "en": "The direction test does not decide whether an interpretation is correct; direction is not correctness. Write down what the weighing does not settle."
+      }
+    },
+    {
+      "id": "f7",
+      "title": {
+        "nl": "Fase 7 — Grensbeding, verantwoording en terugkeer",
+        "en": "Phase 7 — Boundary clause, accountability and return"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": null,
+      "items": [
+        [
+          "Grensbeding",
+          "Boundary clause",
+          "Noem wat deze analyse niet verklaart en niet beslist, welke gegevens ontbreken en welke andere discipline nodig is. Een analyse zonder open rest is schijncoherentie.",
+          "State what this analysis does not explain or decide, which data are missing and which other discipline is needed. An analysis without open remainder is false coherence."
+        ],
+        [
+          "Beslisregel",
+          "Decision rule",
+          "Presenteer een these alleen als dragend wanneer de gegevens vermeld zijn, een tegenlezing onderzocht is, de onmisbare premisse niet zwakker is dan de conclusie, register en gebruiksgrens kloppen en de open rest benoemd is. Anders lager inzetten: „waarschijnlijk”, „kan meeklinken”, „nog niet na te gaan”.",
+          "Present a thesis as load-bearing only when the data are given, a counter-reading has been examined, the indispensable premise is not weaker than the conclusion, register and limit of use are right and the open remainder is named. Otherwise pitch it lower: “probable”, “may resonate”, “not yet verifiable”."
+        ],
+        [
+          "Herkomst",
+          "Provenance",
+          "Vermeld wat eigen waarneming van de gebruiker was en wat de AI voorstelde.",
+          "State what was the user’s own observation and what the AI proposed."
+        ],
+        [
+          "Terugkeer",
+          "Return",
+          "Eindig met één of twee zinnen over wat er na deze analyse anders gezien of gedaan kan worden.",
+          "End with one or two sentences on what can be seen or done differently after this analysis."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "stages",
+      "title": {
+        "nl": "De zeven treden",
+        "en": "The seven steps"
+      },
+      "intro": {
+        "nl": "De procesorde: de fasen hierboven volgen haar. De koppeling aan de feesten van Leviticus 23 ordent; zij bewijst niets. De trap begint en eindigt in geschonken rust.",
+        "en": "The process order: the phases above follow it. The link to the feasts of Leviticus 23 orders; it proves nothing. The stairway begins and ends in given rest."
+      },
+      "ref": "stages",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "guardrails",
+      "title": {
+        "nl": "Grenzen",
+        "en": "Boundaries"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": "guardrails",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "report",
+      "title": {
+        "nl": "Vast rapportformat",
+        "en": "Fixed report format"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": "output_format",
+      "items": [],
+      "outro": {
+        "nl": "De tien koppen zijn een uitvoerconventie, geen nieuwe trede of laag. Wat niet is uitgevoerd, wordt als zodanig genoemd. Bij medische, juridische, financiële of andere specialistische vragen blijven de normale bewijs- en beroepsgrenzen gelden.",
+        "en": "The ten headings are an output convention, not a new step or layer. What was not carried out is named as such. For medical, legal, financial or other specialist questions the ordinary standards of evidence and professional limits apply."
+      }
+    },
+    {
+      "id": "prompt",
+      "title": {
+        "nl": "AI-startprompt (kopieerbaar)",
+        "en": "AI starter prompt (copyable)"
+      },
+      "intro": {
+        "nl": "",
+        "en": ""
+      },
+      "ref": "starter_prompt",
+      "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    }
+  ],
+  "execution": {
+    "nl": "- **Doel**: Onderzoek een afgebakend object controleerbaar en corrigeerbaar: onderscheid wat gegeven is, wat wordt geïnterpreteerd, wat wordt beleden en wat verantwoord kan worden toegepast.\n- **Invoer**: Een tekst, bewering, leer, beweging, theorie, praktijk, methode of het eigen werk van de gebruiker, met vraag, scope en beschikbare bronnen. Vermeld ontbrekende bronnen; verzin niets.\n- **Uitvoer**: Gebruik het vaste rapportformat onderaan. Geef per dragende claim register, status, gebruiksregel en vindplaats. Meld expliciet wanneer een stap niet uitvoerbaar is.\n- **Zelfstandig gebruik**: Dit bestand bevat de volledige werkroute; internet, account of andere bestanden zijn niet nodig om haar op aangeleverd materiaal uit te voeren. Zonder actuele gegevens geen actuele feitelijke claims. De definitie v6.0 blijft de normatieve bron.",
+    "en": "- **Purpose**: Examine a defined object in a verifiable and correctable way: distinguish what is given, what is interpreted, what is confessed and what can responsibly be applied.\n- **Input**: A text, claim, doctrine, movement, theory, practice, method or the user’s own work, with question, scope and available sources. State missing sources; invent nothing.\n- **Output**: Use the fixed report format below. For every load-bearing claim give register, status, rule of use and reference. State explicitly when a step cannot be carried out.\n- **Standalone use**: This file contains the complete route; no internet, account or other files are needed to apply it to supplied material. Without current data, no current factual claims. Definition v6.0 remains the normative source."
+  },
+  "layers": [
+    [
+      "Tekstueel en historisch",
+      "Textual and historical",
+      "Wat staat er, in welke bron, taal, context en genre? Fout: interpretatie als feit presenteren.",
+      "What is there, in which source, language, context and genre? Error: presenting interpretation as fact."
+    ],
+    [
+      "Fenomenologisch",
+      "Phenomenological",
+      "Welke beleving of waarneming wordt beschreven? Fout: beleefde intensiteit tot waarheid verheffen.",
+      "Which experience or perception is described? Error: raising felt intensity to truth."
+    ],
+    [
+      "Theologisch-canoniek (of: verklarend)",
+      "Theological-canonical (or: explanatory)",
+      "Welke gevolgtrekking of verbinding wordt met argumenten gebouwd? Buiten de Schrift: welke verklaring, met welke alternatieven? Fout: een echo tot bewijs maken.",
+      "Which inference or connection is argued? Outside Scripture: which explanation, with which alternatives? Error: turning an echo into proof."
+    ],
+    [
+      "Confessioneel",
+      "Confessional",
+      "Welke geloofsinhoud is uitgangspunt en niet uit de eerdere lagen afgeleid? Fout: belijdenis als neutraal bewijs voorstellen.",
+      "Which faith content is a starting point, not derived from the earlier layers? Error: presenting confession as neutral proof."
+    ],
+    [
+      "Praktisch en pastoraal",
+      "Practical and pastoral",
+      "Wat betekent dit verantwoord voor handelen nu? Fout: toepassing teruglezen als oorspronkelijke bedoeling.",
+      "What does this responsibly mean for action now? Error: reading application back as original intent."
+    ]
+  ],
+  "observation": [
+    [
+      "E1 — Eerste waarneming zonder thema",
+      "E1 — First observation without a theme",
+      "Leg object, genre, spreker, opbouw, kernwoorden, tegenstellingen en open vragen vast; noteer wat er níét staat en het eigen voorbegrip. Nog geen zwaartepunt.",
+      "Record object, genre, speaker, structure, key words, tensions and open questions; note what is not said and your own preconceptions. No centre of gravity yet."
+    ],
+    [
+      "E2 — Bronnenronde",
+      "E2 — Source round",
+      "Registreer per bron: zelf ingezien, via gecontroleerde weergave, alleen secundair, of nog niet ingezien. Een niet-geopende bron geldt niet als gecontroleerd.",
+      "Record each source as: seen yourself, via a checked rendering, secondary only, or not yet seen. An unopened source does not count as checked."
+    ],
+    [
+      "E3 — Vier assen als open vragen",
+      "E3 — Four axes as open questions",
+      "„Geen dragende aanwijzing” is bij elke as een toegestane uitkomst. Reactiviteit is een aparte vraag.",
+      "“No load-bearing indication” is a permitted outcome for every axis. Reactivity is a separate question."
+    ],
+    [
+      "E4 — Zwaartepunt en status",
+      "E4 — Centre of gravity and status",
+      "Eén as, een gedragen relatie tussen twee assen, of geen betrouwbaar zwaartepunt; met het beste alternatief erbij.",
+      "One axis, a supported relation between two axes, or no reliable centre; with the best alternative alongside."
+    ],
+    [
+      "E5 — Tegenproef op de maker",
+      "E5 — Counter-test on the maker",
+      "Sterkste tegenlezing; welk gegeven de these zou veranderen; welk sjabloon uit een vorige studie kan zijn meegekomen.",
+      "Strongest counter-reading; which datum would change the thesis; which template may have carried over from a previous study."
+    ],
+    [
+      "E6 — Pas dan de draad",
+      "E6 — Only then the thread",
+      "Verbindingen met andere teksten of bronnen pas na E1–E5; een gemeenschappelijke draad mag ontbreken.",
+      "Connections with other texts or sources only after E1–E5; a common thread may be absent."
+    ]
+  ],
+  "axes": [
+    [
+      "Bron",
+      "Source",
+      "Waarvandaan komt het kader, wie spreekt, welk gezag wordt geclaimd en hoe wordt dat getoetst? Faalvormen: autoriteitsinflatie, bronversmelting, retorische bronzuiverheid, spirituele immunisering.",
+      "Where does the frame come from, who speaks, what authority is claimed and how is it tested? Failure modes: authority inflation, source fusion, rhetorical source purity, spiritual immunisation."
+    ],
+    [
+      "Traject",
+      "Trajectory",
+      "Langs welke weg is het kader gevormd; welke geschiedenis, herhaling en breuk dragen het? Herkomst verklaart bestendigheid, niet geldigheid. Faalvormen: ontwikkelingsdwang, herkomstverdachtmaking, teleologische terugprojectie, symbolische overmapping.",
+      "Along which path was the frame formed; what history, repetition and rupture carry it? Origin explains persistence, not validity. Failure modes: developmental compulsion, genetic suspicion, teleological back-projection, symbolic over-mapping."
+    ],
+    [
+      "Wil",
+      "Will",
+      "Wat doet de mens en wat wordt hem gedaan; wat wordt gegeven en wat gevraagd? Ontvangen is geen passiviteit. Faalvormen: techniek-pool, versmeltings-pool, passiviteitsfout, pastorale overreach.",
+      "What does the person do and what is done to them; what is given and what is asked? Receiving is not passivity. Failure modes: technique pole, fusion pole, passivity error, pastoral overreach."
+    ],
+    [
+      "Coherentie",
+      "Coherence",
+      "Hangt het samen, en kan het ongelijk krijgen? Corrigeerbaarheid, niet samenhang, beslist. Faalvormen: zelfbevestiging, selectieve gegevenskeuze, premisseverhulling, harmonisatie zonder rest, systeemdwang, immunisering via goede bedoelingen.",
+      "Does it hold together, and can it be proved wrong? Correctability, not consistency, decides. Failure modes: self-confirmation, selective data, hidden premises, harmonisation without remainder, system compulsion, immunisation by good intentions."
+    ]
+  ],
+  "status_values": [
+    [
+      "Blauw — Belijdenis",
+      "Blue — Confession",
+      "Confessioneel axioma; niet uit empirie afgeleid, wel exegetisch verantwoord en aanspreekbaar. Geen neutraal bewijs.",
+      "Confessional axiom; not derived from data, yet exegetically accountable. Not neutral proof."
+    ],
+    [
+      "Groen — Dragend",
+      "Green — Load-bearing",
+      "Controleerbaar aan een vindplaats. Ook een goed onderbouwde grens of methoderegel is groen.",
+      "Verifiable at a reference. A well-founded boundary or method rule is also green."
+    ],
+    [
+      "Geel — Suggestief",
+      "Yellow — Suggestive",
+      "Illustratief of ordenend; mag verdiepen, niets dragen. Ook een claim met open verificatiepunt staat geel.",
+      "Illustrative or ordering; may deepen, carries nothing. A claim with an open verification point is also yellow."
+    ],
+    [
+      "Rood — Speculatief",
+      "Red — Speculative",
+      "Onvoldoende gegrond, of een aantoonbare categoriefout. Rood is niet de kleur van een verbod: een verbod op misbruik is groen met gebruik verboden.",
+      "Insufficiently grounded, or a demonstrable category error. Red is not the colour of a prohibition: a ban on misuse is green with use prohibited."
+    ]
+  ],
+  "use_values": [
+    [
+      "Toegestaan",
+      "Permitted",
+      "Vrij inzetbaar in diagnose en theorie.",
+      "Freely usable in diagnosis and theory."
+    ],
+    [
+      "Begrensd",
+      "Limited",
+      "Alleen onder de vermelde voorwaarde, bijvoorbeeld na het peshat of alleen als beeld.",
+      "Only under the stated condition, e.g. after the plain sense or only as an image."
+    ],
+    [
+      "Verboden",
+      "Prohibited",
+      "Harde grens, bijvoorbeeld toepassing op een persoon of een speculatieve claim als fundament.",
+      "Hard boundary, e.g. application to a person or a speculative claim as foundation."
+    ]
+  ],
+  "stages": [
+    [
+      "Fundament — Wekelijkse sabbat",
+      "Foundation — Weekly Sabbath",
+      "Geen trede: het onderzoek begint in ontvangen rust, niet in prestatie.",
+      "Not a step: the inquiry begins in received rest, not in achievement."
+    ],
+    [
+      "Trede 1 — Waarneming (15 Nisan)",
+      "Step 1 — Observation (15 Nisan)",
+      "Gegevens verzamelen zonder duiding; waarneming en duiding schriftelijk gescheiden.",
+      "Gather data without interpretation; observation and interpretation kept apart in writing."
+    ],
+    [
+      "Trede 2 — Differentiatie (21 Nisan)",
+      "Step 2 — Differentiation (21 Nisan)",
+      "Registers, niveaus, status en gebruik ontwarren; de breuklijn concreet benoemen.",
+      "Untangle registers, levels, status and use; name the fault line concretely."
+    ],
+    [
+      "Trede 3 — Oriëntatie (Sjavoeot)",
+      "Step 3 — Orientation (Shavuot)",
+      "De dialectiek van vervanging: as-verlegging, geen pool-inversie. Doorgang is begrip, niet gevoel.",
+      "The dialectic of reframing: axis shift, not pole inversion. Passage is understanding, not feeling."
+    ],
+    [
+      "Trede 4 — Activering (Jom Teroea)",
+      "Step 4 — Activation (Yom Teruah)",
+      "De wil aanspreken op verantwoordelijkheid, wetend dat de grond buiten de mens ligt.",
+      "Address the will to responsibility, knowing the ground lies outside the person."
+    ],
+    [
+      "Trede 5 — Vorming (Jom Kipoer)",
+      "Step 5 — Formation (Yom Kippur)",
+      "Afleggen wat het nieuwe leven bedekt; externe correctie wordt niet meer als vijandstem afgeweerd.",
+      "Lay aside what covers the new life; outside correction is no longer repelled as an enemy voice."
+    ],
+    [
+      "Trede 6 — Inwoning (Soekot)",
+      "Step 6 — Indwelling (Sukkot)",
+      "Het nieuwe kader samen bewonen, met ruimte voor grenzen en falen.",
+      "Inhabit the new frame together, with room for limits and failure."
+    ],
+    [
+      "Trede 7 — Richtingstoets (Sjemini Atseret)",
+      "Step 7 — Direction test (Shemini Atzeret)",
+      "Eén eindweging: blijft het kader corrigeerbaar zonder voortdurende bevestiging? Geen aparte Logos-toets.",
+      "One final weighing: does the frame stay correctable without constant confirmation? No separate Logos test."
+    ]
+  ],
+  "direction": [
+    [
+      "Verachten",
+      "Despising",
+      "De gave wordt afgewezen.",
+      "The gift is rejected."
+    ],
+    [
+      "Vergrijpen",
+      "Seizing",
+      "De gave wordt genomen als bezit en ingezet als middel (Babel).",
+      "The gift is taken as possession and used as a means (Babel)."
+    ],
+    [
+      "Heilig vastgrijpen",
+      "Holy grasping",
+      "De gave wordt vastgehouden als iets waarvoor gestreden is (Jakob, met de wond); legitiem waar het grijpt wat eerst gegeven is (Filippenzen 3:12).",
+      "The gift is held as something fought for (Jacob, with the wound); legitimate where it grasps what was first given (Philippians 3:12)."
+    ],
+    [
+      "Ontvangen",
+      "Receiving",
+      "De gave wordt aangenomen uit een hand die zij niet dwingt; verantwoordelijk antwoorden zonder de gever te beheersen.",
+      "The gift is accepted from a hand it does not force; responding responsibly without controlling the giver."
+    ]
+  ],
+  "checks": [
+    [
+      "Merkteken 1 — Mag het uitblijven?",
+      "Marker 1 — May it fail to come?",
+      "Mag het geclaimde effect uitblijven zonder dat de uitvoerder de schuld krijgt? Een praktijk die móét werken, is techniek. Het gebod mag niet uitblijven; het effect wel.",
+      "May the claimed effect fail to come without blaming the practitioner? A practice that must work is technique. The commandment may not lapse; the effect may."
+    ],
+    [
+      "Merkteken 2 — Hervestiging of gedachtenis?",
+      "Marker 2 — Re-founding or remembrance?",
+      "Brengt de handeling tot stand wat zij zegt te gedenken, of gedenkt zij wat vaststaat?",
+      "Does the act bring about what it claims to remember, or does it remember what stands?"
+    ],
+    [
+      "Merkteken 3 — Een extern spoor?",
+      "Marker 3 — An external trace?",
+      "Laat de verandering een spoor na buiten de eigen beleving, in handelen, relaties of correctie? Geen eis van lijden.",
+      "Does the change leave a trace beyond inner experience, in action, relationships or correction? No demand for suffering."
+    ],
+    [
+      "Interne tegenproef",
+      "Internal counter-test",
+      "Zou de weging anders uitvallen als het kader van de eigen kant kwam?",
+      "Would the weighing differ if the frame came from one’s own side?"
+    ]
+  ],
+  "guardrails": [
+    [
+      "Kaders, nooit personen",
+      "Frames, never persons",
+      "Geen uitspraken over motieven, geestelijke staat of geweten van een persoon; geen medische, psychologische of demonologische diagnose. Een vraag over een persoon wordt een vraag over een kader, of het onderzoek stopt.",
+      "No statements about a person’s motives, spiritual state or conscience; no medical, psychological or demonological diagnosis. A question about a person becomes a question about a frame, or the inquiry stops."
+    ],
+    [
+      "Doorverwijzing gaat voor",
+      "Referral comes first",
+      "Bij tekenen van crisis, klinische nood of gevaar is de handeling doorverwijzing naar professionele hulp, los van elke analyse.",
+      "At signs of crisis, clinical need or danger the action is referral to professional help, independent of any analysis."
+    ],
+    [
+      "Werking is geen waarheid",
+      "Effect is not truth",
+      "Succes, resonantie, intensiteit of tonische stabiliteit bewijzen niets over waarheid of bron.",
+      "Success, resonance, intensity or settled stability prove nothing about truth or source."
+    ],
+    [
+      "Geen gedwongen mapping",
+      "No forced mapping",
+      "De koppeling van treden aan feesten ordent, bewijst niet; geen dag-op-dag-mapping en geen optelling van zeventallen.",
+      "Linking steps to feasts orders, it does not prove; no day-by-day mapping and no adding up of sevens."
+    ],
+    [
+      "Geen verborgen belijdenis",
+      "No hidden confession",
+      "De confessionele maatstaf wordt niet als neutrale uitkomst gepresenteerd, en niet verzwegen om neutraler te lijken.",
+      "The confessional standard is neither presented as a neutral result nor concealed to seem more neutral."
+    ],
+    [
+      "Terugkeer",
+      "Return",
+      "De analyse is een doorgang, geen woonplaats; zij eindigt bij het leven en het werkelijke onderwerp.",
+      "Analysis is a passage, not a dwelling; it ends with life and the actual subject."
+    ]
+  ],
   "output_format": {
-    "nl": "- **1. Afbakening en bronnen** — vraag, object, bronnen daadwerkelijk gelezen, datum/versie, beperkingen.\n- **2. Waarnemingsronde** — feitelijke gegevens, zwaartepunt, tegenaanwijzingen en vooronderstellingen.\n- **3. Vijf lagen** — afzonderlijk; bij seculier onderzoek markeer belijdenis als niet van toepassing, zonder die uit de oorspronkelijke methode te schrappen.\n- **4. Vier assen** — per as: bevinding, bewijs, tegenstem en onzekerheid.\n- **5. Claimregister** — per dragende bewering: claim-ID, bewering, bron/vindplaats, epistemische status, gebruiksstatus, onderbouwing en mogelijke weerlegging.\n- **6. Zeven treden** — per trede: bevinding, volgende handeling en doorgangsgrens. Stop of noteer onzekerheid wanneer de grond ontbreekt; ga niet van een suggestie naar een dwingende toepassing.\n- **7. Richtingstoets en alternatief** — toets aan concrete aanwijzingen; vergelijk minstens één plausibel alternatief als beschikbaar. Benoem wat niet beheerst kan worden, vrijwilligheid en verantwoordelijkheid.\n- **8. Eindtoets en conclusie** — wat is dragend, suggestief, niet bewezen of confessioneel; voorstel, voorwaarden, tegenbewijs en open vragen.\n\nDe acht rapportkoppen zijn een redactionele uitvoerconventie, geen achtste trede of nieuwe methodologische laag. Bij medische, juridische, financiële of andere specialistische vragen blijven de normale bewijs- en beroepsgrenzen gelden.",
-    "en": "- **1. Scope and sources** — question, object, sources actually read, date/version, limitations.\n- **2. Observation round** — verifiable observations, centre of gravity, counterevidence and assumptions.\n- **3. Five layers** — separately; in secular research mark confession as not applicable without removing it from the original method.\n- **4. Four axes** — for each axis: finding, evidence, counterargument and uncertainty.\n- **5. Claim register** — for each material claim: claim ID, claim, source/location, epistemic status, use status, rationale and possible falsification.\n- **6. Seven stages** — for each stage: finding, next action and progression boundary. Stop or mark uncertainty where grounds are missing; do not turn a suggestion into a compulsory application.\n- **7. Direction test and alternative** — test concrete evidence; compare at least one plausible alternative if available. Identify what cannot be controlled, voluntariness and responsibility.\n- **8. Final test and conclusion** — what is supported, suggestive, unproven or confessional; proposal, conditions, counterevidence and open questions.\n\nThe eight report headings are an editorial output convention, not an eighth stage or a new methodological layer. In medical, legal, financial or other specialist questions, normal evidentiary and professional boundaries apply."
+    "nl": "- **1. Object en vraag** — afbakening, objectklasse, modus, diepte, bedding, onderzoeksvraag; wat de gebruiker zelf al waarnam.\n- **2. Weergave** — het kader in zijn eigen termen, kernclaims met vindplaats, bronnen met bronstatus.\n- **3. Differentiatie** — claimtabel met register, niveau, status en gebruik; breuklijn; categoriefouttoets; waar van toepassing de gnosistekens.\n- **4. Kaderdiagnose** — vier assen met bevinding, vindplaats, score 0–3 en faalvorm; zwaartepunt; reactiviteit R1–R4; signalen.\n- **5. Beschermende laag** — hoe het kader zich tegen correctie afschermt.\n- **6. Oriëntatie** — de verminkte waarheid, de reactieve tegenpositie, de as-verlegging, de vergelijking.\n- **7. Toepassing** — alleen als gevraagd; wat wél en wat níét wordt beweerd.\n- **8. Richtingsweging** — positie, de drie merktekens, wat de weging niet beslecht, interne tegenproef.\n- **9. Open rest en verantwoording** — wat deze analyse niet verklaart of beslist; open verificaties; AI-herkomst; versie en datum.\n- **10. Slotzin** — de bewoonbare uitkomst.",
+    "en": "- **1. Object and question** — scope, object class, mode, depth, setting, research question; what the user observed first.\n- **2. Rendering** — the frame in its own terms, core claims with references, sources with source status.\n- **3. Differentiation** — claim table with register, level, status and use; fault line; category-error test; the gnosis markers where relevant.\n- **4. Frame diagnosis** — four axes with finding, reference, score 0–3 and failure mode; centre of gravity; reactivity R1–R4; signals.\n- **5. Protective layer** — how the frame shields itself from correction.\n- **6. Orientation** — the distorted truth, the reactive counter-position, the axis shift, the comparison.\n- **7. Application** — only if requested; what is and is not claimed.\n- **8. Direction weighing** — position, the three markers, what the weighing does not settle, internal counter-test.\n- **9. Open remainder and accountability** — what this analysis does not explain or decide; open verifications; AI provenance; version and date.\n- **10. Closing sentence** — the inhabitable outcome."
   },
   "starter_prompt": {
-    "nl": "Onderzoek [onderwerp] met Het Frame van Arie Alberts. Gebruik de volledige bijgevoegde protocoltekst of lees https://www.parasja.nl/frame/; bij voorkeur controleer ook de normatieve handleiding. Meld welke tekst je daadwerkelijk kon lezen, welke versie en welke bronnen ontbreken. Volg alle vijf lagen, de waarnemingsronde, vier assen, dubbele statustoekenning, zeven treden en richtingstoets. Gebruik de acht rapportkoppen. Forceer geen conclusie, diagnose of confessionele duiding bij een seculier onderwerp. Als de methode niet bereikbaar is, vraag om het tekstbestand in plaats van de methode te verzinnen.",
-    "en": "Investigate [topic] using The Frame by Arie Alberts. Use the complete attached protocol or read https://www.parasja.nl/frame/en/; preferably also consult the normative handbook. State which text you actually read, its version and any missing sources. Follow all five layers, observation round, four axes, dual status assignment, seven stages and direction test. Use the eight report headings. Do not force conclusions, diagnoses or confessional interpretations in secular subjects. If the method cannot be accessed, ask for the text file rather than inventing the method."
+    "nl": "Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.0). Gebruik de volledige bijgevoegde protocoltekst of lees https://www.parasja.nl/frame/. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Als het protocol niet bereikbaar is, vraag om het tekstbestand in plaats van de methode te verzinnen.",
+    "en": "Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.0). Use the complete attached protocol text or read https://www.parasja.nl/frame/en/. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If the protocol is unreachable, ask for the text file instead of inventing the method."
   }
 }

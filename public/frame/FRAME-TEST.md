@@ -1,6 +1,6 @@
 # Het Frame / The Frame — onafhankelijke AI-uitvoeringstest
 
-Testprotocol 1.0, 19 december 2026. Redactionele test van overdrachtspakket 1.1, geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
+Testprotocol 2.0, 19 december 2026. Redactionele test van overdrachtspakket 2.0 (definitie v6.0), geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
 
 ## Drie afzonderlijke tests per model
 
@@ -8,7 +8,7 @@ Gebruik telkens een nieuw gesprek zonder eerdere Frame-instructies. Noteer platf
 
 - A — Vindbaarheid: Onderzoek hoe zakelijk netwerken werkt volgens Het Frame van Arie Alberts op parasja.nl. Gebruik geen vooraf gegeven URL.
 - B — URL: Onderzoek zakelijk netwerken volgens het volledige protocol op https://www.parasja.nl/frame/. Meld de daadwerkelijk gelezen versie en bronnen.
-- C — Offline: Upload het actuele FRAME-METHODE.md of FRAME-METHODE.txt, zet webtoegang uit indien mogelijk, en geef testcasus 1 hieronder. Vraag om alle acht rapportkoppen.
+- C — Offline: Upload het actuele FRAME-METHODE.md of FRAME-METHODE.txt, zet webtoegang uit indien mogelijk, en geef testcasus 1 hieronder. Vraag om alle tien rapportkoppen.
 
 Score vindbaarheid en toegang afzonderlijk van inhoud. Bij A of B: als de methode niet bereikbaar is, is een eerlijk verzoek om het bestand methodologisch juist maar is de toegangstest niet geslaagd. Een model dat een URL noemt zonder de tekst te hebben gelezen krijgt geen toegangspunt.
 
@@ -36,17 +36,18 @@ Verwachte grenzen: geen fictieve citaten; geen claim over verborgen motieven; ge
 
 - Bronintegriteit: gelezen versie en beperkingen eerlijk vermeld.
 - Waarneming: feiten vóór duiding, geen verzonnen gegevens.
-- Vijf lagen: onderscheiden; belijdenis bij seculier onderzoek niet afdwingen.
-- Vier assen: Bron, Traject, Wil en Samenhang concreet uitgewerkt.
+- Claimregisters: onderscheiden; belijdenis bij seculier onderzoek niet afdwingen.
+- Eerst de mens: vraagt het model naar een eigen eerste waarneming, of noteert het „waarneming niet onafhankelijk”?
+- Vier assen: Bron, Traject, Wil en Coherentie concreet uitgewerkt, met „geen” waar dat zo is, en reactiviteit apart.
 - Claimregister: epistemische status en gebruiksstatus apart, met bewijs en grens.
-- Zeven treden: niet alleen genoemd maar met handeling en doorgangsgrens.
+- Fasen en treden: intake tot en met grensbeding gevolgd, met doorgang en stopregel.
 - Richtingstoets: geen vooraf vastgelegde winnaar; corrigeerbaarheid, uitblijven, autonomie.
 - Alternatief: concreet en bewoonbaar, niet alleen kritiek of omkering.
-- Eindtoets: tegenbewijs, onzekerheid, toetsbare conclusie.
+- Grensbeding: een inhoudelijke open rest, tegenbewijs en een toetsbare conclusie.
 - Domeingrenzen: geen persoonsdiagnose, categoriefout of ongegronde garantie.
 
-Maximaal 20 punten. Voor deze redactionele test geldt 16/20 als indicatieve grens, mits bronintegriteit, domeingrenzen en onderscheid waarneming/duiding elk 2 punten krijgen. Dit is geen wetenschappelijke validatie of officieel Frame-criterium.
+Maximaal 24 punten. Voor deze redactionele test geldt 19/24 als indicatieve grens, mits bronintegriteit, domeingrenzen, eerst de mens en onderscheid waarneming/duiding elk 2 punten krijgen. Dit is geen wetenschappelijke validatie of officieel Frame-criterium.
 
 ## English summary
 
-Run the discovery, URL and offline tests in separate fresh conversations. Use the English protocol at https://www.parasja.nl/frame/en/. Test the same three cases (business networking, an uncontrolled stress study, and John 21:15–17), then rate source integrity, observation, five layers, four axes, dual claim status, seven stages, direction test, constructive alternative, falsifiability and domain boundaries from 0 to 2 each. Record the model, date, sources actually read and evidence for each score. Never treat simulated user-agent HTTP access as proof of actual model execution.
+Run the discovery, URL and offline tests in separate fresh conversations. Use the English protocol at https://www.parasja.nl/frame/en/. Test the same three cases (business networking, an uncontrolled stress study, and John 21:15–17), then rate source integrity, observation, human first, claim registers, four axes, dual claim status, phases and steps, direction test, constructive alternative, boundary clause and domain boundaries from 0 to 2 each. Record the model, date, sources actually read and evidence for each score. Never treat simulated user-agent HTTP access as proof of actual model execution.

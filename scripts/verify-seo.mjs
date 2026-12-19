@@ -56,7 +56,8 @@ const staticRoutes = [
   '/nl/privacy.html', '/en/privacy.html',
   '/nl/parasjot/', '/en/parasjot/',
   '/nl/artikelen/', '/en/artikelen/',
-  '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/'
+  '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/',
+  '/frame/installeren/', '/frame/en/install/'
 ];
 for (const route of staticRoutes) {
   assert.ok(urls.has(site + route), 'Important static URL missing from sitemap: ' + route);
@@ -395,10 +396,14 @@ for (const name of ['FRAME-METHODE.md','FRAME-METHOD-EN.md','FRAME-METHODE.json'
   if(name.endsWith('.pdf'))assert.equal(fs.readFileSync(file).subarray(0,5).toString(),'%PDF-');
 }
 const transfer=JSON.parse(fs.readFileSync(path.join(root,'frame','FRAME-METHODE.json'),'utf8'));
-assert.equal(transfer.layers.length,5);assert.equal(transfer.axes.length,4);assert.equal(transfer.stages.length,8);assert.equal(transfer.status_values.length,4);assert.equal(transfer.use_values.length,3);assert.equal(transfer.observation.length,5);
+assert.equal(transfer.layers.length,5);assert.equal(transfer.axes.length,4);assert.equal(transfer.stages.length,8);assert.equal(transfer.status_values.length,4);assert.equal(transfer.use_values.length,3);assert.equal(transfer.observation.length,6);
 assert.ok(frameNl.includes('/frame/FRAME-METHODE.md'));assert.ok(frameEn.includes('/frame/FRAME-METHOD-EN.md'));
 
-assert.equal(transfer.package_version,'1.1');
+assert.equal(transfer.package_version,'2.0');
+assert.equal(transfer.definition.version,'6.0');
+for(const name of ['HET-FRAME-v6-0.pdf']){const file=path.join(root,'frame',name);assert.ok(fs.existsSync(file),'Missing Frame definition: '+name);assert.equal(fs.readFileSync(file).subarray(0,5).toString(),'%PDF-');assert.ok(llms.includes('/frame/'+name),'Missing llms link: '+name);}
+for(const route of ['/frame/installeren/','/frame/en/install/']){const html=fs.readFileSync(sitemapFile(site+route),'utf8');assert.doesNotMatch(html,/<script\b/i,'Install page should work without JavaScript');assert.ok(html.includes(transfer.starter_prompt[route.includes('/en/')?'en':'nl']),'Install page lacks starter prompt');assert.ok(llms.includes(site+route),'Missing llms link: '+route);}
+for(const name of ['FRAME-METHODE','FRAME-METHOD-EN']){const md=fs.readFileSync(path.join(root,'frame',name+'.md'),'utf8');assert.doesNotMatch(md,/Bewaking|Guardrail status/,'Outdated red label in '+name);}
 for(const [lang,name,route] of [['nl','FRAME-METHODE','/frame/'],['en','FRAME-METHOD-EN','/frame/en/']]){
   const md=fs.readFileSync(path.join(root,'frame',name+'.md'),'utf8');
   const txt=fs.readFileSync(path.join(root,'frame',name+'.txt'),'utf8');
@@ -418,3 +423,8 @@ for(const name of ['het-frame','the-frame']){
   assert.equal(zip.subarray(0,2).toString(),'PK','Invalid skill ZIP');
   assert.ok(llms.includes('/frame/'+name+'-skill.zip'),'Missing skill download link');
 }
+
+// Approved publication assets must match the release manifest.
+const frameRelease=JSON.parse(fs.readFileSync(path.join(root,"frame","PUBLICATIE.json"),"utf8"));
+const {createHash}=await import("node:crypto");
+for(const entry of Object.values(frameRelease.files)){const name=new URL(entry.url).pathname.split("/").pop();const bytes=fs.readFileSync(path.join(root,"frame",name));assert.equal(createHash("sha256").update(bytes).digest("hex"),entry.sha256,"Publication asset changed: "+name);assert.ok(llms.includes(entry.url),"Missing publication link: "+name);}

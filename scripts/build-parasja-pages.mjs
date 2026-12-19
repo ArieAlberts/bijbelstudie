@@ -278,7 +278,8 @@ const staticPages = [
   '/nl/contact.html', '/en/contact.html',
   '/nl/privacy.html', '/en/privacy.html',
   '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/',
-  '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/'
+  '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/',
+  '/frame/installeren/', '/frame/en/install/'
 ];
 staticPages.forEach(url => add(url, url === '/nl/' ? '1.0' : '0.6'));
 
@@ -365,9 +366,17 @@ Dutch pages live under /nl/, English pages under /en/. Each parashah page is the
 
 - [Het Frame: methode voor Bijbelstudie (NL)](${site}/nl/het-frame/)
 - [The Frame: Bible study method (EN)](${site}/en/the-frame/)
-- [Volledige handleiding / Full handbook](${site}/nl/handleiding.html)
+- [Handleiding Zelf de parasja lezen / Handbook Read the Parashah Yourself](${site}/nl/handleiding.html) (praktische leeswijzer, geen versie van de methode / practical reading guide, not a version of the method)
 - [Volledig AI-protocol NL (HTML)](${site}/frame/)
 - [Complete AI protocol EN (HTML)](${site}/frame/en/)
+- [Het Frame installeren in je AI (NL)](${site}/frame/installeren/)
+- [Install The Frame in your AI (EN)](${site}/frame/en/install/)
+> Alleen de publicatie van december 2026 (definitie v6.0) is geldig. Alle eerdere versies zijn vervallen. / Only the December 2026 publication (definition v6.0) is valid. All earlier versions are superseded.
+
+- [Officiële publicatie / Official publication (PDF)](${site}/frame/HET-FRAME-v6-0.pdf)
+- [Officiële publicatie / Official publication (DOCX)](${site}/frame/Het_Frame_publicatie.docx)
+- [Originele skill / Original skill](${site}/frame/het-frame.skill)
+- [Publicatieregister / Publication manifest](${site}/frame/PUBLICATIE.json)
 - [Protocol NL (offline TXT)](${site}/frame/FRAME-METHODE.txt)
 - [Protocol EN (offline TXT)](${site}/frame/FRAME-METHOD-EN.txt)
 - [Frame overdrachtsprotocol NL (Markdown)](${site}/frame/FRAME-METHODE.md)

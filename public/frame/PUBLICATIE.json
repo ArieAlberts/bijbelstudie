@@ -1,0 +1,24 @@
+{
+  "title": "Het Frame — Methodologische definitie en universeel protocol",
+  "author": "Arie Alberts",
+  "edition": "december 2026",
+  "published_version": "6.0",
+  "transfer_package": "2.0",
+  "status": "Enige geldige publicatieversie; vervangt alle eerdere versies.",
+  "normative_source": "https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
+  "hierarchy": "Deel I prevaleert boven Deel II; de officiële publicatie prevaleert boven afgeleide protocollen en skills.",
+  "files": {
+    "PDF": {
+      "url": "https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
+      "sha256": "5a482a820c1185006f68a966b6feae1c6fed42c3989df75239ff9fe0c812d7a1"
+    },
+    "DOCX": {
+      "url": "https://www.parasja.nl/frame/Het_Frame_publicatie.docx",
+      "sha256": "c874a9aeefb5ce3a9fcb319b861f69faaf221387af95dcd93db7e245025f7408"
+    },
+    "skill": {
+      "url": "https://www.parasja.nl/frame/het-frame.skill",
+      "sha256": "653b0a9487412f505c58828838eeb008532d98466d5121c01ffaa00470224aaf"
+    }
+  }
+}

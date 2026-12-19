@@ -1,110 +1,236 @@
 ---
 name: the-frame
-description: Apply The Frame by Arie Alberts when the user requests The Frame method or the parasja.nl protocol. For Bible study and explicitly bounded general research; distinguish observation, interpretation, confession and application.
+description: Apply The Frame by Arie Alberts (definition v6.0) when the user asks for research, testing or Bible study with The Frame, the Frame method or parasja.nl: a text, doctrine, movement, theory, practice, method or own work, never a person. Contains the full protocol and the complete definition with sources as reference.
 ---
 
-# The Frame — universal transfer protocol
+# The Frame — universal protocol
 
-Method: Arie Alberts | Transfer package 1.1 (19 December 2026) | Normative source: published Dutch handbook v2.0 (19 October 2026). This protocol is an editorial derivative, not a new official method version.
+Method: Arie Alberts | Transfer package 2.0 (19 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
 
-https://www.parasja.nl/nl/handleiding.html
+Definition (PDF, Dutch): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf
 
-Source file on GitHub: https://github.com/ArieAlberts/bijbelstudie/blob/main/content/handleiding/handleiding.md
+Install in your own AI: https://www.parasja.nl/frame/en/install/
 
-Bible study is the original application. Use outside Bible study is an explicit methodological analogy; keep empirical analysis and confession distinct.
+Source files on GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame
 
-The text is the land; interpretation is the map. Outside Bible study, the observed reality corrects the model. The direction test is a horizon, not a predetermined result.
+The Frame examines how a person sees through a frame, and whether that frame serves or rules. It arose in Bible study and applies to every human frame. It is not neutral: its standard, the speaking Logos, is stated, not hidden. It can be proved wrong, and it must be able to be.
 
 ## Purpose, input and output
 
-- **Purpose**: Investigate a bounded object in an auditable, corrigible way; distinguish what is given, what is interpreted and what can responsibly be applied.
-- **Input**: A text, claim, question, case, dataset or policy; scope and available sources. Identify missing sources; never invent evidence. For a non-theological topic use the general methodological application.
-- **Output**: Follow the fixed report headings below. Cite evidence for each material claim; distinguish observation, explanation, confession and application. State explicitly when a step cannot be completed.
-- **Standalone use**: This file contains the working procedure; no internet, account, plugin or other file is required to apply it to supplied material. Without current data, do not assert current facts. The handbook remains the normative source when accessible.
+- **Purpose**: Examine a defined object in a verifiable and correctable way: distinguish what is given, what is interpreted, what is confessed and what can responsibly be applied.
+- **Input**: A text, claim, doctrine, movement, theory, practice, method or the user’s own work, with question, scope and available sources. State missing sources; invent nothing.
+- **Output**: Use the fixed report format below. For every load-bearing claim give register, status, rule of use and reference. State explicitly when a step cannot be carried out.
+- **Standalone use**: This file contains the complete route; no internet, account or other files are needed to apply it to supplied material. Without current data, no current factual claims. Definition v6.0 remains the normative source.
 
-## Five layers — keep the order
+## Ground axiom and category error
 
-- **What is there?**: Define the object; record verifiable facts, words, actions and context. Separate data from interpretation.
-- **How is it experienced?**: Separate reported experience from possible interpretation; do not infer hidden motives.
-- **What is disclosed about God and humanity?**: Interpret based on observation; outside Bible study, examine mechanisms and alternatives. Do not derive theology from empirical data alone.
-- **What do we confess?**: Make the confessional coherence of Scripture and Yeshua explicit; do not present it as neutral empirical observation.
-- **What is asked of us?**: Formulate bounded, concrete application as response, not as the source of truth or a guarantee of results.
+A frame is the formed organ of knowing through which a person receives, orders and answers reality. The frame orders access to reality; it does not create it. In the method’s confession only the divine Word, the Logos, creates (blue).
 
-## Observation round (before interpretation)
+- **The category error**: Epistemological frame-power is raised to ontological Logos-power: a way of seeing is presented as a way of creating.
+- **From-where or to-where**: A frame is legitimate as that from which we see: serving and correctable. It becomes idolatrous when reality must conform to it.
+- **Map or spell**: If the map is wrong, the map is corrected. If the spell fails, the practitioner is blamed.
 
-- **Observe before interpreting**
-- **Ask the four axes as open questions**
-- **Read the centre of gravity from the evidence**
-- **Honesty test: counterevidence and prior assumptions**
-- **Only then identify two or three connecting threads; compare other interpreters or relevant sources and record any correction**
+## Scope: four object classes and three settings
 
-## Four axes
+- **A — Scripture text (reading mode)**: Scripture is not a frame object: what is examined is the frames of people in the text, the manner of narration and the reader’s interpretation.
+- **B — Human frame (frame diagnosis)**: Doctrine, movement, practice, theory, narrative, method or technique, community culture.
+- **C — Own work (self-application)**: Own study, talk, report and the method itself; no exemption for one’s own hand.
+- **D — Accompaniment context**: Only the frame a person raises themselves, with consent; referral comes first.
+- **Three settings**: Confessional: all layers, with status. Open: full analysis; the confessional standard is stated as one’s own position, not as a result. Non-theological: the theological layer is expressly not carried out and noted as open remainder.
 
-- **Source**: Where do direction, gift or authority come from? Is a means made into the source?
-- **Trajectory**: What movement, history, reversal or destination is evident?
-- **Will**: What is given and asked? Is action a response or a condition for receiving?
-- **Coherence**: Does the interpretation fit evidence, context and relevant counterarguments, or only itself? What could correct it?
+Out of scope: a person as object, a clinical diagnosis, a prediction of behaviour, a proof of God’s existence.
 
-## Epistemic status (per claim)
+## Human first, then the machine
 
-- **Green — Supported**: Verifiable from text, context or reliable research.
-- **Yellow — Suggestive**: Possible connection or insight; no necessary conclusion.
-- **Red — Boundary**: Insufficient evidence or overreach; name only to mark a boundary.
-- **Blue — Confession**: Confession within Scripture and faith in Yeshua, not a neutral research fact.
+These rules apply to every AI assistant that carries out this protocol. They come from the definition (7.5 and U9) and are not negotiable.
 
-## Use status (separately for each claim)
+- **Ask first for the user’s own observation**: Before any interpretation, ask the user for their own first observation. If there is none, continue but record in the report: “observation not independent”.
+- **Every AI source claim starts yellow**: A reference, quotation or historical claim you give is a lead to be checked; never call it checked unless you actually read the source.
+- **Offer contradiction**: Always state the strongest counter-reading of your own diagnosis. A second answer from the same model is not an independent check.
+- **Judgement stays human**: Orientation, final weighing, pastoral application and the decision to publish are the user’s responsibility; you supply a reasoned proposal.
+- **No person analysis**: Decline to apply the protocol to a person, even “hypothetically”; offer an analysis of the frame instead.
+- **No AI in formation and prayer**: Take no place in a person’s own formation, prayer or pastoral application to a person; editing the user’s own text is fine.
 
-- **Permitted**: May support a conclusion.
-- **Bounded**: May illustrate with an explicit limit.
-- **Prohibited**: May not function as grounds for the proposed interpretation.
+## Dual taxonomy: status and rule of use
 
-## Seven stages and prior rest
+Every load-bearing claim gets two independent markers: the status (how much it weighs) and the rule of use (what may be done with it). A well-founded insight can have a prohibited application.
 
-- **Prior — Sabbath**: Begin in received rest.
-- **1 — Passover: observe and distinguish**: Gather what is actually given.
-- **2 — Unleavened Bread: separate**: Keep the five layers distinct.
-- **3 — Weeks: interpret**: Use the four axes; name distortion and a constructive direction.
-- **4 — Trumpets: respond**: Identify a concrete call or first step.
-- **5 — Atonement: form**: Responsibility, confession, repair, habit and community.
-- **6 — Tabernacles: inhabit**: Practice the received order together, with room for limits and failure.
-- **7 — Closing day: test in rest**: Does the framework remain corrigible without constant reinforcement? Test direction and fruit.
+- **Blue — Confession**: Confessional axiom; not derived from data, yet exegetically accountable. Not neutral proof.
+- **Green — Load-bearing**: Verifiable at a reference. A well-founded boundary or method rule is also green.
+- **Yellow — Suggestive**: Illustrative or ordering; may deepen, carries nothing. A claim with an open verification point is also yellow.
+- **Red — Speculative**: Insufficiently grounded, or a demonstrable category error. Red is not the colour of a prohibition: a ban on misuse is green with use prohibited.
 
-## Direction test — four attitudes
+## Rule of use
 
-- **Rejecting**: Rejecting the gift.
-- **Seizing**: Taking the good outside the given way.
-- **Clinging to the sacred**: Turning the good into possession to prevent loss.
-- **Receiving**: Receiving and responding responsibly without controlling the giver.
+- **Permitted**: Freely usable in diagnosis and theory.
+- **Limited**: Only under the stated condition, e.g. after the plain sense or only as an image.
+- **Prohibited**: Hard boundary, e.g. application to a person or a speculative claim as foundation.
 
-## Final check
+The open verification point is not a fifth colour: a claim whose source has not yet been seen stays yellow and limited until checked with a reference. In public texts a boundary is marked “⛔ Boundary”.
 
-- **Can reality or the text contradict the interpretation?**
-- **May the expected result fail to occur without automatic blame?**
-- **Does the other remain a person with agency, limits and responsibility?**
-- **Is the alternative more than a mirror image of what is rejected?**
-- **Does the confessional reading point beyond itself to God and remain coherent with Scripture?**
+## Five claim registers
+
+For every load-bearing conclusion, state what kind of statement it is. The order of inquiry is binding: observation, then experience, then interpretation, then confession.
+
+- **Textual and historical**: What is there, in which source, language, context and genre? Error: presenting interpretation as fact.
+- **Phenomenological**: Which experience or perception is described? Error: raising felt intensity to truth.
+- **Theological-canonical (or: explanatory)**: Which inference or connection is argued? Outside Scripture: which explanation, with which alternatives? Error: turning an echo into proof.
+- **Confessional**: Which faith content is a starting point, not derived from the earlier layers? Error: presenting confession as neutral proof.
+- **Practical and pastoral**: What does this responsibly mean for action now? Error: reading application back as original intent.
+
+## Three depths
+
+- **I — Quick scan**: Intake, brief observation, category-error test, the four axes in one line each, the three markers and the open remainder. Never as a public conclusion.
+- **II — Study**: All phases, argument map per load-bearing thesis, counter-reading and source status.
+- **III — Report**: Depth II plus full source apparatus with references and a second independent reader.
+
+Depth follows the weight of the claim, not the size of the object.
+
+## Phase 0 — Intake
+
+- **Define**: Which object exactly: text, page, statement, version, date. Examine a frame in its own primary expressions, not in its critics’ rendering.
+- **Class, mode, question**: Object class A–D, reading mode or frame diagnosis, the research question in one sentence, and which decision depends on it.
+- **Safety**: Is it really about a person? Reframe or stop. Signs of need? Referral comes first.
+- **Preconception**: What does the inquirer expect, what would they like to find, and did the interest arise from opposition?
+- **Depth and setting**: Choose and state both.
+
+## Phase 1 — Observation (Step 1)
+
+Describe the object as an adherent would recognise it, with core claims verbatim and referenced, before any interpretation. List promises, demands, practices, rhythms, symbols, language, authority and community. Note what it does not say. For a Scripture text: read in four circles (immediate context, book, historical and textual context, canon) and establish the genre before the axes. The observation round:
+
+- **E1 — First observation without a theme**: Record object, genre, speaker, structure, key words, tensions and open questions; note what is not said and your own preconceptions. No centre of gravity yet.
+- **E2 — Source round**: Record each source as: seen yourself, via a checked rendering, secondary only, or not yet seen. An unopened source does not count as checked.
+- **E3 — Four axes as open questions**: “No load-bearing indication” is a permitted outcome for every axis. Reactivity is a separate question.
+- **E4 — Centre of gravity and status**: One axis, a supported relation between two axes, or no reliable centre; with the best alternative alongside.
+- **E5 — Counter-test on the maker**: Strongest counter-reading; which datum would change the thesis; which template may have carried over from a previous study.
+- **E6 — Only then the thread**: Connections with other texts or sources only after E1–E5; a common thread may be absent.
+
+Stop if the verdict was fixed in advance or a crucial source was only assumed.
+
+## Phase 2 — Differentiation (Step 2)
+
+- **Claim table**: Per core claim: register, level of analysis (empirical, phenomenological, theological), status and rule of use.
+- **Fault line**: Where the frame chafes, stated factually: an anomaly, an unfulfilled promise, a tension between teaching and practice.
+- **Category-error test**: Is seeing presented as creating? Is the frame from-where or to-where? On failure, is the frame corrected or the practitioner blamed? “No category error shown” is a full outcome.
+- **Four gnosis markers (for spiritual frames)**: Is the treasure within the person or from outside? Does the person climb or does God descend? Is what lies within intact or wounded? Can the system be proved wrong?
+
+## Phase 3 — Diagnosis: the four axes
+
+Not a step, but the accountability pass of Step 2. Ask each axis as an open question; record finding, reference, a discussion score from 0 to 3 and the failure mode. “None” is permitted for every axis. Then choose a centre of gravity (one axis, a supported relation, or none).
+
+- **Source**: Where does the frame come from, who speaks, what authority is claimed and how is it tested? Failure modes: authority inflation, source fusion, rhetorical source purity, spiritual immunisation.
+- **Trajectory**: Along which path was the frame formed; what history, repetition and rupture carry it? Origin explains persistence, not validity. Failure modes: developmental compulsion, genetic suspicion, teleological back-projection, symbolic over-mapping.
+- **Will**: What does the person do and what is done to them; what is given and what is asked? Receiving is not passivity. Failure modes: technique pole, fusion pole, passivity error, pastoral overreach.
+- **Coherence**: Does it hold together, and can it be proved wrong? Correctability, not consistency, decides. Failure modes: self-confirmation, selective data, hidden premises, harmonisation without remainder, system compulsion, immunisation by good intentions.
+
+## Phase 3 — Reactivity, signals and protective layer
+
+Reactivity is the genetic layer: a frame arising as a mirroring counter-movement. The questions test the frame, not the person.
+
+- **R1 — Pole inversion**: Did the frame arise mainly from opposition, taking the opponent’s form with reversed content?
+- **R2 — Monocular blindness**: Can it name a fault on its own side that it sees in the other?
+- **R3 — Negative dependence**: Does its own position stand when the opponent leaves the conversation?
+- **R4 — Sealing**: Does contradiction itself become proof? How does it respond to factual correction? Watch also for the calm, settled form.
+- **Signals (aid, yellow)**: Inductive totalisation, reversed inference, self-sealing redefinition, borrowed authority, experience as proof, guaranteed effect, scapegoating, making the consequent constitutive. A signal is a reason to re-examine an axis, not a conclusion.
+- **Protective layer**: How does the frame shield itself from correction: redefinition, authority, community pressure, secrecy, suspicion of critics, blame on those who miss the effect?
+- **Counter-test on the maker**: The strongest counter-reading of one’s own diagnosis, and whether the same patterns would be named likewise on one’s own side.
+
+## Phase 4 — Orientation (Step 3)
+
+- **The distorted truth**: Which truth or legitimate longing is distorted here? Every human frame bears traces of truth.
+- **The reactive counter-position**: What would a reversal look like, and why does it fail too?
+- **The axis shift**: A frame that keeps the truth and moves the ground: not within the frame but above it. Confessionally: to the Logos, marked blue.
+- **The comparison**: Weigh by internal coherence, explanatory scope, existential and relational fruitfulness, and direction.
+
+## Phase 5 — Application and indwelling (Steps 4–6)
+
+Only if application or accompaniment is requested. Name both similarity and difference between then and now, classify no one spiritually, promise no effect, and stop at signs of crisis: then the action is referral.
+
+## Phase 6 — Final weighing: the direction test (Step 7)
+
+One test with two faces: the standard and the outcome, received or grasped. No eighth step. First weigh the position towards the gift:
+
+- **Despising**: The gift is rejected.
+- **Seizing**: The gift is taken as possession and used as a means (Babel).
+- **Holy grasping**: The gift is held as something fought for (Jacob, with the wound); legitimate where it grasps what was first given (Philippians 3:12).
+- **Receiving**: The gift is accepted from a hand it does not force; responding responsibly without controlling the giver.
+
+Watch for the pious failure mode: right in content, but the engine reversed; its symptom is that rest is missing.
+
+## Direction markers and internal counter-test
+
+- **Marker 1 — May it fail to come?**: May the claimed effect fail to come without blaming the practitioner? A practice that must work is technique. The commandment may not lapse; the effect may.
+- **Marker 2 — Re-founding or remembrance?**: Does the act bring about what it claims to remember, or does it remember what stands?
+- **Marker 3 — An external trace?**: Does the change leave a trace beyond inner experience, in action, relationships or correction? No demand for suffering.
+- **Internal counter-test**: Would the weighing differ if the frame came from one’s own side?
+
+The direction test does not decide whether an interpretation is correct; direction is not correctness. Write down what the weighing does not settle.
+
+## Phase 7 — Boundary clause, accountability and return
+
+- **Boundary clause**: State what this analysis does not explain or decide, which data are missing and which other discipline is needed. An analysis without open remainder is false coherence.
+- **Decision rule**: Present a thesis as load-bearing only when the data are given, a counter-reading has been examined, the indispensable premise is not weaker than the conclusion, register and limit of use are right and the open remainder is named. Otherwise pitch it lower: “probable”, “may resonate”, “not yet verifiable”.
+- **Provenance**: State what was the user’s own observation and what the AI proposed.
+- **Return**: End with one or two sentences on what can be seen or done differently after this analysis.
+
+## The seven steps
+
+The process order: the phases above follow it. The link to the feasts of Leviticus 23 orders; it proves nothing. The stairway begins and ends in given rest.
+
+- **Foundation — Weekly Sabbath**: Not a step: the inquiry begins in received rest, not in achievement.
+- **Step 1 — Observation (15 Nisan)**: Gather data without interpretation; observation and interpretation kept apart in writing.
+- **Step 2 — Differentiation (21 Nisan)**: Untangle registers, levels, status and use; name the fault line concretely.
+- **Step 3 — Orientation (Shavuot)**: The dialectic of reframing: axis shift, not pole inversion. Passage is understanding, not feeling.
+- **Step 4 — Activation (Yom Teruah)**: Address the will to responsibility, knowing the ground lies outside the person.
+- **Step 5 — Formation (Yom Kippur)**: Lay aside what covers the new life; outside correction is no longer repelled as an enemy voice.
+- **Step 6 — Indwelling (Sukkot)**: Inhabit the new frame together, with room for limits and failure.
+- **Step 7 — Direction test (Shemini Atzeret)**: One final weighing: does the frame stay correctable without constant confirmation? No separate Logos test.
 
 ## Boundaries
 
-- **Evaluate claims, practices and frameworks, not hidden motives or the whole person. No medical, psychological or demonological diagnosis.**
-- **Do not confuse effectiveness, success, resonance or inner certainty with truth. Receiving is not passivity; contractual responsibility and boundaries remain valid.**
-- **The festival analogy is suggestive organisation, not universal proof or command. No forced sevenfold mapping.**
-- **Name consulted sources, dates, counterevidence, uncertainty and falsification conditions. If the normative source is inaccessible, disclose it and use this protocol only as a derived source.**
-- **After the hinge, build a concrete inhabitable alternative; no forced outcomes, scapegoating or closed system.**
+- **Frames, never persons**: No statements about a person’s motives, spiritual state or conscience; no medical, psychological or demonological diagnosis. A question about a person becomes a question about a frame, or the inquiry stops.
+- **Referral comes first**: At signs of crisis, clinical need or danger the action is referral to professional help, independent of any analysis.
+- **Effect is not truth**: Success, resonance, intensity or settled stability prove nothing about truth or source.
+- **No forced mapping**: Linking steps to feasts orders, it does not prove; no day-by-day mapping and no adding up of sevens.
+- **No hidden confession**: The confessional standard is neither presented as a neutral result nor concealed to seem more neutral.
+- **Return**: Analysis is a passage, not a dwelling; it ends with life and the actual subject.
 
-## Fixed report format (execution convention)
+## Fixed report format
 
-- **1. Scope and sources** — question, object, sources actually read, date/version, limitations.
-- **2. Observation round** — verifiable observations, centre of gravity, counterevidence and assumptions.
-- **3. Five layers** — separately; in secular research mark confession as not applicable without removing it from the original method.
-- **4. Four axes** — for each axis: finding, evidence, counterargument and uncertainty.
-- **5. Claim register** — for each material claim: claim ID, claim, source/location, epistemic status, use status, rationale and possible falsification.
-- **6. Seven stages** — for each stage: finding, next action and progression boundary. Stop or mark uncertainty where grounds are missing; do not turn a suggestion into a compulsory application.
-- **7. Direction test and alternative** — test concrete evidence; compare at least one plausible alternative if available. Identify what cannot be controlled, voluntariness and responsibility.
-- **8. Final test and conclusion** — what is supported, suggestive, unproven or confessional; proposal, conditions, counterevidence and open questions.
+- **1. Object and question** — scope, object class, mode, depth, setting, research question; what the user observed first.
+- **2. Rendering** — the frame in its own terms, core claims with references, sources with source status.
+- **3. Differentiation** — claim table with register, level, status and use; fault line; category-error test; the gnosis markers where relevant.
+- **4. Frame diagnosis** — four axes with finding, reference, score 0–3 and failure mode; centre of gravity; reactivity R1–R4; signals.
+- **5. Protective layer** — how the frame shields itself from correction.
+- **6. Orientation** — the distorted truth, the reactive counter-position, the axis shift, the comparison.
+- **7. Application** — only if requested; what is and is not claimed.
+- **8. Direction weighing** — position, the three markers, what the weighing does not settle, internal counter-test.
+- **9. Open remainder and accountability** — what this analysis does not explain or decide; open verifications; AI provenance; version and date.
+- **10. Closing sentence** — the inhabitable outcome.
 
-The eight report headings are an editorial output convention, not an eighth stage or a new methodological layer. In medical, legal, financial or other specialist questions, normal evidentiary and professional boundaries apply.
+The ten headings are an output convention, not a new step or layer. What was not carried out is named as such. For medical, legal, financial or other specialist questions the ordinary standards of evidence and professional limits apply.
 
 ## AI starter prompt (copyable)
 
-Investigate [topic] using The Frame by Arie Alberts. Use the complete attached protocol or read https://www.parasja.nl/frame/en/; preferably also consult the normative handbook. State which text you actually read, its version and any missing sources. Follow all five layers, observation round, four axes, dual status assignment, seven stages and direction test. Use the eight report headings. Do not force conclusions, diagnoses or confessional interpretations in secular subjects. If the method cannot be accessed, ask for the text file rather than inventing the method.
+Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.0). Use the complete attached protocol text or read https://www.parasja.nl/frame/en/. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If the protocol is unreachable, ask for the text file instead of inventing the method.
+
+## Reference: the complete definition
+
+This skill contains the complete text of The Frame, with all sources, in the `references/` folder. The files are in Dutch, the normative language of the method: translate what you quote, and answer in the user's language. The protocol above is the executable form; where they differ or you are unsure, the reference text governs. Read a file when a step calls for it, not everything at once.
+
+| When you need this | Read |
+|---|---|
+| Assigning status and use, the five registers, order safeguard, peshat and application, the witness-list rule, the ground axiom and the category error, the anthropology (D.1–D.9), the gnosis marks, the refutation conditions, terminology, ranking (J-1–J-7), finality and the limit clause | `references/01-kern-taxonomie-verantwoording.md` |
+| The four axes in frame diagnosis and reading mode, failure modes per axis, the Source hypothesis, the direction test (the rejected expedition, the four positions, the three direction marks, what it does and does not settle, the victim dynamic) and reactivity R1–R4 | `references/02-assen-richtingstoets-reactiviteit.md` |
+| Separating before filling, the recount of Leviticus 23, rest first, the pre-Sinai weighing, the two intervals, the seven steps with action, question, passage and stop rule, the observation round and repeatability | `references/03-kalender-en-treden.md` |
+| The external witnesses (§6), the limits of the method (frames never persons, the elephant ban, the pastoral red lines, destructive analysis, AI, the publication limit) and the standing test cases 8.1–8.5 | `references/04-getuigen-grenzen-testgevallen.md` |
+| The status overview per building block and the hermeneutical account (10.1–10.8): speaking voice, chain of justification, text connections, imagery, harmonisation, transfer to the present, the decision rule for a load-bearing thesis | `references/05-statusoverzicht-hermeneutiek.md` |
+| The full protocol U0–U9: intake and phases with passage and stop rules, object profiles U4, report format, worksheet, protocol card, worked example and AI rules | `references/06-universeel-protocol.md` |
+| The worksheet for a text study and a worked argument map | `references/07-werkkaart-en-argumentkaart.md` |
+| The case for each witness (predicted layer, refutable checkpoint, limit and use rule) and the types A, B and C | `references/08-onderbouwing-getuigen.md` |
+| Literature and the hierarchy of sources, questions for an external reviewer, and ongoing research (Source trial, failure conditions of fixed terms, AI scheme) | `references/09-bronnen-beoordeling-verantwoording.md` |
+
+- Cite the reference by section number (for example 0-H, 2.2 or U3), so the user can check it.
+- Take sources as they stand in the footnotes and in Bijlage D. What is marked there as „nog niet ingezien” (not yet consulted) or „na te gaan” (to be checked) you do not present as verified.
+- The test cases and examples are calibration points, not outcomes: examine each new object yourself, with its own primary sources.
+- If the user works without this folder (for example with this file only), the protocol remains fully executable; for the foundation, refer to https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf (Dutch).
