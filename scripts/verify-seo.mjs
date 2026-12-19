@@ -412,3 +412,9 @@ for(const [lang,name,route] of [['nl','FRAME-METHODE','/frame/'],['en','FRAME-ME
   assert.ok(md.includes(transfer.starter_prompt[lang]));
   assert.ok(md.includes(transfer.output_format[lang]));
 }
+
+for(const name of ['het-frame','the-frame']){
+  const zip=fs.readFileSync(path.join(root,'frame',name+'-skill.zip'));
+  assert.equal(zip.subarray(0,2).toString(),'PK','Invalid skill ZIP');
+  assert.ok(llms.includes('/frame/'+name+'-skill.zip'),'Missing skill download link');
+}
