@@ -87,10 +87,6 @@ The text is the land; interpretation is the map. Outside Bible study, the observ
 - **Name consulted sources, dates, counterevidence, uncertainty and falsification conditions. If the normative source is inaccessible, disclose it and use this protocol only as a derived source.**
 - **After the hinge, build a concrete inhabitable alternative; no forced outcomes, scapegoating or closed system.**
 
-## Starting prompt
-
-Investigate [topic] according to The Frame by Arie Alberts (parasja.nl). Read the normative handbook first, or this transfer protocol if inaccessible; report what you actually read. Apply the observation round, five layers, four axes, dual classification and seven stages. Keep the direction test provisional and compare alternatives. Report evidence, status and permitted use for each major claim. Identify both distortion and a constructive alternative, counterevidence, limits and open questions.
-
 ## Fixed report format (execution convention)
 
 - **1. Scope and sources** — question, object, sources actually read, date/version, limitations.
