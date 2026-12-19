@@ -373,6 +373,7 @@ Dutch pages live under /nl/, English pages under /en/. Each parashah page is the
 - [Frame overdrachtsprotocol NL (Markdown)](${site}/frame/FRAME-METHODE.md)
 - [Frame transfer protocol EN (Markdown)](${site}/frame/FRAME-METHOD-EN.md)
 - [Machine-readable protocol (JSON)](${site}/frame/FRAME-METHODE.json)
+- [Independent AI execution test / Uitvoeringstest](${site}/frame/FRAME-TEST.md)
 - [Overdrachtshandleiding (PDF)](${site}/frame/FRAME-HANDLEIDING.pdf)
 - [Werkblad (PDF)](${site}/frame/FRAME-WERKBLAD.pdf)
 - [GitHub fallback](https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame)
