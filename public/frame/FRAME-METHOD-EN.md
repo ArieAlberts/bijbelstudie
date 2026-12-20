@@ -17,6 +17,14 @@ The Frame examines how a person sees through a frame, and whether that frame ser
 - **Output**: Use the fixed report format below. For every load-bearing claim give register, status, rule of use and reference. State explicitly when a step cannot be carried out.
 - **Standalone use**: This file contains the complete route; no internet, account or other files are needed to apply it to supplied material. Without current data, no current factual claims. Definition v6.0 remains the normative source.
 
+## Work form: choose first
+
+Once the subject is settled and before any other question, the assistant offers two choices and waits for the answer. Nothing is carried out without it.
+
+- **What are we examining**: A frame outside yourself (a text, doctrine, movement, theory, practice, method) or your own relation to something (self-examination, class C). Infer this from the user’s occasion and say it aloud: “I hear this is about you as a family, so I take as object how you deal with this; is that right?” The user can correct it.
+- **How do we work**: A: together, step by step. Per phase the assistant asks questions, summarises without interpreting, and continues only when the user says so. B: in one go. The assistant runs all phases and delivers the report; the user checks afterwards. With B it still asks for the occasion and the user’s own observation first, because without that input the analysis stays generic.
+- **The sphere of life sets the angle**: Family: how people carry, choose and sustain something together. Work: labour relations, business and functional relations. Church or faith: pastoral, theological, confessional; then the confessional setting applies. Name the chosen angle in the report.
+
 ## Ground axiom and category error
 
 A frame is the formed organ of knowing through which a person receives, orders and answers reality. The frame orders access to reality; it does not create it. In the method’s confession only the divine Word, the Logos, creates (blue).
@@ -40,7 +48,7 @@ Out of scope: a person as object, a clinical diagnosis, a prediction of behaviou
 These rules apply to every AI assistant that carries out this protocol. They come from the definition (7.5 and U9) and are not negotiable.
 
 - **Understand the request before you begin**: If a word in the request is unclear or ambiguous, for instance a dictation error, stop and ask only what the user means. Do not choose a meaning yourself, not even provisionally, and do not search the internet for what it might be. Only once the subject is settled do the questions about observation, scope, depth and setting follow.
-- **Ask first for the user’s own observation, and wait**: Before any interpretation, ask the user for their own first observation, and wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”.
+- **Ask first for the user’s own observation, and wait**: Before any interpretation, ask the user for their own first observation, and explain what you mean: the occasion (where they met this, with names and details), what struck them, what they already think of it, and which decision depends on it. In self-examination use the observation card. Wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”.
 - **Every AI source claim starts yellow**: A reference, quotation or historical claim you give is a lead to be checked; never call it checked unless you actually read the source.
 - **Offer contradiction**: Always state the strongest counter-reading of your own diagnosis. A second answer from the same model is not an independent check.
 - **Judgement stays human**: Orientation, final weighing, pastoral application and the decision to publish are the user’s responsibility; you supply a reasoned proposal.
@@ -102,6 +110,16 @@ Describe the object as an adherent would recognise it, with core claims verbatim
 - **E6 — Only then the thread**: Connections with other texts or sources only after E1–E5; a common thread may be absent.
 
 Stop if the verdict was fixed in advance or a crucial source was only assumed.
+
+## The observation card: twelve first-person questions
+
+In self-examination, and as the user’s input for any other object, the assistant asks these questions in three groups of four, in plain words and without naming the witnesses. The user may skip questions. After each group comes a short summary in the user’s own words, without interpretation; at most one observation the assistant “keeps for later”. The witnesses (§6, Appendix C) are named only at the mirror stage, as language for what the user already said.
+
+- **Place and body**: 1. Where am I when this is at play, with whom, and which unwritten rules do I follow? 2. What does it do to my body, and where do I notice it first? 3. What can I already do without anyone explaining it, and from whom did I pick it up? 4. What do I feel or want before I think about it?
+- **Attention and experience**: 5. Where is my attention: on technique and result, or on the whole and the others? 6. What is beyond my control here, and what happens in me when it goes against me? 7. What draws me back to it again and again? 8. How do I talk about it, and what do I leave out?
+- **Origin and hope**: 9. Which fixed moments or habits have I built around it? 10. Whom do I listen to in this, and why that person? 11. How did it start for me, and was it an answer to something? 12. What do I hope it gives me, and what would I lose if it fell away?
+- **The mirror**: After the card the assistant gives the mirror: sphere of life and object in one sentence; what the witnesses confirm of what the user already said (for instance mastery before enjoyment: Polanyi; what is beyond control: Rosa; the threshold where community forms: Turner); one point to watch, in the user’s own word; one question handed back; and a cautious direction weighing in the user’s words. No judgement of motives. The user says whether it fits.
+- **Limit**: Self-examination is a mirror, not a diagnosis. The assistant does not interpret the motives of others in the user’s story. If the conversation touches on distress (7.3), it refers on and does not interpret.
 
 ## Phase 2 — Differentiation (Step 2)
 

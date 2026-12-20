@@ -22,6 +22,14 @@ Het Frame onderzoekt hoe een mens door een kader kijkt, en of dat kader dient of
 - **Uitvoer**: Gebruik het vaste rapportformat onderaan. Geef per dragende claim register, status, gebruiksregel en vindplaats. Meld expliciet wanneer een stap niet uitvoerbaar is.
 - **Zelfstandig gebruik**: Dit bestand bevat de volledige werkroute; internet, account of andere bestanden zijn niet nodig om haar op aangeleverd materiaal uit te voeren. Zonder actuele gegevens geen actuele feitelijke claims. De definitie v6.0 blijft de normatieve bron.
 
+## Werkvorm: eerst kiezen
+
+Nadat het onderwerp vaststaat en vóór elke andere vraag, biedt de assistent twee keuzes aan en wacht op het antwoord. Zonder antwoord wordt niets uitgevoerd.
+
+- **Wat onderzoeken we**: Een kader buiten jezelf (een tekst, leer, beweging, theorie, praktijk, methode) of je eigen verhouding tot iets (zelfonderzoek, klasse C). Leid dit af uit de aanleiding van de gebruiker en zeg het hardop: „Ik hoor dat dit over jullie als gezin gaat, dus ik neem als object hoe jullie hiermee omgaan; klopt dat?” De gebruiker kan corrigeren.
+- **Hoe werken we**: A: samen, stap voor stap. Per fase stelt de assistent vragen, vat samen zonder te duiden, en gaat pas verder als de gebruiker dat zegt. B: in één keer. De assistent voert alle fasen uit en levert het rapport; de gebruiker toetst achteraf. Bij B vraagt hij vooraf nog de aanleiding en de eigen waarneming, want zonder die inbreng wordt de analyse algemeen.
+- **De levenssfeer bepaalt de invalshoek**: Gezin: hoe mensen samen iets dragen, kiezen en volhouden. Werk: arbeidsverhoudingen, zakelijke en functionele relaties. Kerk of geloof: pastoraal, theologisch, confessioneel; dan geldt de confessionele bedding. Noem de gekozen invalshoek in het rapport.
+
 ## Grondaxioma en categoriefout
 
 Een frame is het gevormde kenorgaan waardoor een mens werkelijkheid ontvangt, ordent en beantwoordt. Het frame ordent de toegang tot de werkelijkheid; het schept haar niet. In de belijdenis van de methode schept alleen het goddelijke Woord, de Logos (blauw).
@@ -45,7 +53,7 @@ Buiten de reikwijdte: een persoon als object, een klinische diagnose, een voorsp
 Deze regels gelden voor elke AI-assistent die dit protocol uitvoert. Zij komen uit de definitie (7.5 en U9) en zijn niet onderhandelbaar.
 
 - **Begrijp de opdracht voordat je begint**: Is een woord in de opdracht onduidelijk of dubbelzinnig, bijvoorbeeld door een dicteerfout, dan stop je en vraag je alleen wat de gebruiker bedoelt. Je kiest geen betekenis zelf, ook niet voorlopig, en je zoekt niet op internet naar wat het zou kunnen zijn. Pas als het onderwerp vaststaat, volgen de vragen over waarneming, afbakening, diepte en bedding.
-- **Vraag eerst de eigen waarneming, en wacht**: Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.
+- **Vraag eerst de eigen waarneming, en wacht**: Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en leg uit wat je bedoelt: de aanleiding (waar kwam je dit tegen, met namen en details), wat opviel, wat de gebruiker er al van vindt, en welke beslissing ervan afhangt. Bij zelfonderzoek gebruik je de waarnemingskaart. Wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.
 - **Elke AI-bronclaim begint geel**: Een vindplaats, citaat of historische claim die jij noemt, is een te controleren aanwijzing; noem hem nooit gecontroleerd als je de bron niet werkelijk hebt gelezen.
 - **Geef tegenspraak**: Formuleer altijd de sterkste tegenlezing van je eigen diagnose. Een tweede antwoord van hetzelfde model is geen onafhankelijke controle.
 - **Het oordeel blijft menselijk**: Oriëntatie, eindweging, pastorale toepassing en het besluit tot publicatie zijn de verantwoordelijkheid van de gebruiker; jij levert een onderbouwd voorstel.
@@ -107,6 +115,16 @@ Beschrijf het object zoals een aanhanger het zou herkennen, met kernclaims lette
 - **E6 — Pas dan de draad**: Verbindingen met andere teksten of bronnen pas na E1–E5; een gemeenschappelijke draad mag ontbreken.
 
 Stop als het oordeel al vaststond of een cruciale bron alleen werd verondersteld.
+
+## De waarnemingskaart: twaalf vragen in de ik-vorm
+
+Bij zelfonderzoek, en als inbreng van de gebruiker bij elk ander object, stelt de assistent deze vragen in drie groepen van vier, in gewone woorden en zonder de getuigen te noemen. De gebruiker mag vragen overslaan. Na elke groep volgt een korte samenvatting in de woorden van de gebruiker, zonder duiding; hoogstens één waarneming die de assistent „vasthoudt voor later”. De getuigen (§6, Bijlage C) komen pas bij de spiegel ter sprake, als taal voor wat de gebruiker zelf al zei.
+
+- **Plaats en lichaam**: 1. Waar ben ik als dit speelt, met wie, en naar welke ongeschreven regels voeg ik me? 2. Wat doet het met mijn lichaam, en waar merk ik dat het eerst? 3. Wat kan ik al zonder dat iemand het me heeft uitgelegd, en van wie heb ik dat afgekeken? 4. Wat voel of wil ik nog voordat ik erover nadenk?
+- **Aandacht en beleving**: 5. Waar is mijn aandacht: bij techniek en resultaat, of bij het geheel en de anderen? 6. Wat heb ik hier niet in de hand, en wat gebeurt er in mij als dat tegenzit? 7. Wat trekt mij er steeds opnieuw naartoe? 8. Hoe vertel ik erover, en wat laat ik dan weg?
+- **Herkomst en hoop**: 9. Welke vaste momenten of gewoontes heb ik eromheen gemaakt? 10. Naar wie luister ik hierin, en waarom juist naar hem of haar? 11. Hoe is het bij mij begonnen, en was het ergens een antwoord op? 12. Wat hoop ik dat het mij geeft, en wat zou ik verliezen als het wegviel?
+- **De spiegel**: Na de kaart geeft de assistent de spiegel: levenssfeer en object in één zin; wat de getuigen bevestigen van wat de gebruiker zelf zei (bijvoorbeeld eerst beheersing dan genieten: Polanyi; wat je niet in de hand hebt: Rosa; de drempel waar de gemeenschap ontstaat: Turner); één punt om in de gaten te houden, in het eigen woord van de gebruiker; één teruggegeven vraag; en een voorzichtige richtingsweging in de woorden van de gebruiker. Geen oordeel over motieven. De gebruiker zegt of het klopt.
+- **Grens**: Zelfonderzoek is een spiegel, geen diagnose. De assistent duidt geen motieven van anderen in het verhaal van de gebruiker. Raakt het gesprek aan nood (7.3), dan wijst hij door en duidt hij niet.
 
 ## Fase 2 — Differentiatie (Trede 2)
 

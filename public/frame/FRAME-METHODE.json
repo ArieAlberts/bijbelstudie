@@ -75,6 +75,42 @@
       }
     },
     {
+      "id": "workform",
+      "title": {
+        "nl": "Werkvorm: eerst kiezen",
+        "en": "Work form: choose first"
+      },
+      "intro": {
+        "nl": "Nadat het onderwerp vaststaat en vóór elke andere vraag, biedt de assistent twee keuzes aan en wacht op het antwoord. Zonder antwoord wordt niets uitgevoerd.",
+        "en": "Once the subject is settled and before any other question, the assistant offers two choices and waits for the answer. Nothing is carried out without it."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Wat onderzoeken we",
+          "What are we examining",
+          "Een kader buiten jezelf (een tekst, leer, beweging, theorie, praktijk, methode) of je eigen verhouding tot iets (zelfonderzoek, klasse C). Leid dit af uit de aanleiding van de gebruiker en zeg het hardop: „Ik hoor dat dit over jullie als gezin gaat, dus ik neem als object hoe jullie hiermee omgaan; klopt dat?” De gebruiker kan corrigeren.",
+          "A frame outside yourself (a text, doctrine, movement, theory, practice, method) or your own relation to something (self-examination, class C). Infer this from the user’s occasion and say it aloud: “I hear this is about you as a family, so I take as object how you deal with this; is that right?” The user can correct it."
+        ],
+        [
+          "Hoe werken we",
+          "How do we work",
+          "A: samen, stap voor stap. Per fase stelt de assistent vragen, vat samen zonder te duiden, en gaat pas verder als de gebruiker dat zegt. B: in één keer. De assistent voert alle fasen uit en levert het rapport; de gebruiker toetst achteraf. Bij B vraagt hij vooraf nog de aanleiding en de eigen waarneming, want zonder die inbreng wordt de analyse algemeen.",
+          "A: together, step by step. Per phase the assistant asks questions, summarises without interpreting, and continues only when the user says so. B: in one go. The assistant runs all phases and delivers the report; the user checks afterwards. With B it still asks for the occasion and the user’s own observation first, because without that input the analysis stays generic."
+        ],
+        [
+          "De levenssfeer bepaalt de invalshoek",
+          "The sphere of life sets the angle",
+          "Gezin: hoe mensen samen iets dragen, kiezen en volhouden. Werk: arbeidsverhoudingen, zakelijke en functionele relaties. Kerk of geloof: pastoraal, theologisch, confessioneel; dan geldt de confessionele bedding. Noem de gekozen invalshoek in het rapport.",
+          "Family: how people carry, choose and sustain something together. Work: labour relations, business and functional relations. Church or faith: pastoral, theological, confessional; then the confessional setting applies. Name the chosen angle in the report."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
       "id": "axiom",
       "title": {
         "nl": "Grondaxioma en categoriefout",
@@ -179,8 +215,8 @@
         [
           "Vraag eerst de eigen waarneming, en wacht",
           "Ask first for the user’s own observation, and wait",
-          "Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.",
-          "Before any interpretation, ask the user for their own first observation, and wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”."
+          "Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en leg uit wat je bedoelt: de aanleiding (waar kwam je dit tegen, met namen en details), wat opviel, wat de gebruiker er al van vindt, en welke beslissing ervan afhangt. Bij zelfonderzoek gebruik je de waarnemingskaart. Wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.",
+          "Before any interpretation, ask the user for their own first observation, and explain what you mean: the occasion (where they met this, with names and details), what struck them, what they already think of it, and which decision depends on it. In self-examination use the observation card. Wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”."
         ],
         [
           "Elke AI-bronclaim begint geel",
@@ -368,6 +404,54 @@
       "outro": {
         "nl": "Stop als het oordeel al vaststond of een cruciale bron alleen werd verondersteld.",
         "en": "Stop if the verdict was fixed in advance or a crucial source was only assumed."
+      }
+    },
+    {
+      "id": "observationcard",
+      "title": {
+        "nl": "De waarnemingskaart: twaalf vragen in de ik-vorm",
+        "en": "The observation card: twelve first-person questions"
+      },
+      "intro": {
+        "nl": "Bij zelfonderzoek, en als inbreng van de gebruiker bij elk ander object, stelt de assistent deze vragen in drie groepen van vier, in gewone woorden en zonder de getuigen te noemen. De gebruiker mag vragen overslaan. Na elke groep volgt een korte samenvatting in de woorden van de gebruiker, zonder duiding; hoogstens één waarneming die de assistent „vasthoudt voor later”. De getuigen (§6, Bijlage C) komen pas bij de spiegel ter sprake, als taal voor wat de gebruiker zelf al zei.",
+        "en": "In self-examination, and as the user’s input for any other object, the assistant asks these questions in three groups of four, in plain words and without naming the witnesses. The user may skip questions. After each group comes a short summary in the user’s own words, without interpretation; at most one observation the assistant “keeps for later”. The witnesses (§6, Appendix C) are named only at the mirror stage, as language for what the user already said."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Plaats en lichaam",
+          "Place and body",
+          "1. Waar ben ik als dit speelt, met wie, en naar welke ongeschreven regels voeg ik me? 2. Wat doet het met mijn lichaam, en waar merk ik dat het eerst? 3. Wat kan ik al zonder dat iemand het me heeft uitgelegd, en van wie heb ik dat afgekeken? 4. Wat voel of wil ik nog voordat ik erover nadenk?",
+          "1. Where am I when this is at play, with whom, and which unwritten rules do I follow? 2. What does it do to my body, and where do I notice it first? 3. What can I already do without anyone explaining it, and from whom did I pick it up? 4. What do I feel or want before I think about it?"
+        ],
+        [
+          "Aandacht en beleving",
+          "Attention and experience",
+          "5. Waar is mijn aandacht: bij techniek en resultaat, of bij het geheel en de anderen? 6. Wat heb ik hier niet in de hand, en wat gebeurt er in mij als dat tegenzit? 7. Wat trekt mij er steeds opnieuw naartoe? 8. Hoe vertel ik erover, en wat laat ik dan weg?",
+          "5. Where is my attention: on technique and result, or on the whole and the others? 6. What is beyond my control here, and what happens in me when it goes against me? 7. What draws me back to it again and again? 8. How do I talk about it, and what do I leave out?"
+        ],
+        [
+          "Herkomst en hoop",
+          "Origin and hope",
+          "9. Welke vaste momenten of gewoontes heb ik eromheen gemaakt? 10. Naar wie luister ik hierin, en waarom juist naar hem of haar? 11. Hoe is het bij mij begonnen, en was het ergens een antwoord op? 12. Wat hoop ik dat het mij geeft, en wat zou ik verliezen als het wegviel?",
+          "9. Which fixed moments or habits have I built around it? 10. Whom do I listen to in this, and why that person? 11. How did it start for me, and was it an answer to something? 12. What do I hope it gives me, and what would I lose if it fell away?"
+        ],
+        [
+          "De spiegel",
+          "The mirror",
+          "Na de kaart geeft de assistent de spiegel: levenssfeer en object in één zin; wat de getuigen bevestigen van wat de gebruiker zelf zei (bijvoorbeeld eerst beheersing dan genieten: Polanyi; wat je niet in de hand hebt: Rosa; de drempel waar de gemeenschap ontstaat: Turner); één punt om in de gaten te houden, in het eigen woord van de gebruiker; één teruggegeven vraag; en een voorzichtige richtingsweging in de woorden van de gebruiker. Geen oordeel over motieven. De gebruiker zegt of het klopt.",
+          "After the card the assistant gives the mirror: sphere of life and object in one sentence; what the witnesses confirm of what the user already said (for instance mastery before enjoyment: Polanyi; what is beyond control: Rosa; the threshold where community forms: Turner); one point to watch, in the user’s own word; one question handed back; and a cautious direction weighing in the user’s words. No judgement of motives. The user says whether it fits."
+        ],
+        [
+          "Grens",
+          "Limit",
+          "Zelfonderzoek is een spiegel, geen diagnose. De assistent duidt geen motieven van anderen in het verhaal van de gebruiker. Raakt het gesprek aan nood (7.3), dan wijst hij door en duidt hij niet.",
+          "Self-examination is a mirror, not a diagnosis. The assistant does not interpret the motives of others in the user’s story. If the conversation touches on distress (7.3), it refers on and does not interpret."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
       }
     },
     {
