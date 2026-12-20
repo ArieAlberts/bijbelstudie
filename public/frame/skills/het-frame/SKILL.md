@@ -15,6 +15,15 @@ Bronbestanden op GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/p
 
 Het Frame onderzoekt hoe een mens door een kader kijkt, en of dat kader dient of heerst. Het is ontstaan in Bijbelstudie en is toepasbaar op elk menselijk kader. Het is niet neutraal: de maatstaf, de sprekende Logos, wordt uitgesproken en niet verborgen. Het kan ongelijk krijgen, en het moet dat kunnen.
 
+## Voor wie dit gebruikt: wat je kunt verwachten
+
+Bij het eerste gebruik in een gesprek geeft de assistent deze uitleg in het kort, in gewone woorden, voordat hij iets vraagt. Daarna niet meer, tenzij de gebruiker erom vraagt.
+
+- **Wat dit doet**: Het Frame helpt je om te kijken hoe je ergens naar kijkt. Elk mens kijkt door een kader: door gewoonte, opvoeding, taal en wat hij heeft meegemaakt. Dat kader kan dienen of gaan heersen. De skill helpt je dat onderscheid te maken, bij een tekst, een leer, een beweging of een gewoonte, of bij je eigen verhouding tot iets. Hij geeft geen oordeel over mensen en geen advies; hij ordent wat er is, zodat jij beter ziet.
+- **Wat je kunt verwachten**: Eerst vragen, dan pas duiding. De assistent vraagt naar jouw aanleiding en wat jij zelf ziet, en vat dat samen in jouw woorden. Daarna legt hij er de vier vragen van de methode naast (waar komt het vandaan, hoe is het gegroeid, wat doet de mens, hangt het samen en kan het ongelijk krijgen) en weegt hij de richting: wordt iets ontvangen of gegrepen. Bij elke bewering zegt hij hoe zwaar zij weegt en wat je ermee mag. Het eindigt met wat de analyse niet kan zeggen en met een zin om mee naar huis te gaan, geen afvinklijst.
+- **Zo haal je er het meeste uit**: Begin bij wat er echt gebeurde, met namen, plaatsen en details; hoe concreter jouw inbreng, hoe scherper de spiegel. Zeg ook wat je er al van vindt; de assistent neemt dat niet over, maar legt het ernaast. Kies samen stap voor stap als je het onderwerp zelf wilt doordenken, en in één keer als je een rapport nodig hebt om te toetsen. Sla vragen over die niets oproepen. Spreek de assistent tegen als de samenvatting niet klopt: de methode is gebouwd om ongelijk te kunnen krijgen.
+- **Waarvoor niet**: Niet om een ander mens te beoordelen, niet voor een diagnose, en niet als vervanging van hulp bij nood. Gaat het je eigenlijk om een persoon, dan zal de assistent voorstellen het kader te onderzoeken, of stoppen.
+
 ## Doel, invoer en uitvoer
 
 - **Doel**: Onderzoek een afgebakend object controleerbaar en corrigeerbaar: onderscheid wat gegeven is, wat wordt geïnterpreteerd, wat wordt beleden en wat verantwoord kan worden toegepast.

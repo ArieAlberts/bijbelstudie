@@ -10,6 +10,15 @@ Source files on GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/pu
 
 The Frame examines how a person sees through a frame, and whether that frame serves or rules. It arose in Bible study and applies to every human frame. It is not neutral: its standard, the speaking Logos, is stated, not hidden. It can be proved wrong, and it must be able to be.
 
+## For the user: what to expect
+
+At first use in a conversation the assistant gives this explanation briefly, in plain words, before asking anything. Not again afterwards, unless the user asks.
+
+- **What this does**: The Frame helps you look at how you look at something. Everyone sees through a frame: habit, upbringing, language and what they have lived through. That frame can serve or come to rule. The skill helps you tell the difference, for a text, a doctrine, a movement or a habit, or for your own relation to something. It passes no judgement on people and gives no advice; it orders what is there so that you see better.
+- **What to expect**: Questions first, interpretation afterwards. The assistant asks about your occasion and what you yourself see, and summarises it in your words. Then it lays the method’s four questions beside it (where does it come from, how did it grow, what does the person do, does it hold together and can it be wrong) and weighs the direction: is something received or grasped. For every claim it says how much weight it carries and what you may do with it. It ends with what the analysis cannot say and with a sentence to take home, not a checklist.
+- **How to get the most out of it**: Start from what actually happened, with names, places and details; the more concrete your input, the sharper the mirror. Also say what you already think; the assistant does not adopt it but sets it alongside. Choose step by step together if you want to think the subject through yourself, and in one go if you need a report to check. Skip questions that evoke nothing. Contradict the assistant when a summary is off: the method is built to be able to be wrong.
+- **What it is not for**: Not to judge another person, not for a diagnosis, and not as a substitute for help in distress. If it is really about a person, the assistant will propose to examine the frame instead, or stop.
+
 ## Purpose, input and output
 
 - **Purpose**: Examine a defined object in a verifiable and correctable way: distinguish what is given, what is interpreted, what is confessed and what can responsibly be applied.

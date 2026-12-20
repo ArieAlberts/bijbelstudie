@@ -58,6 +58,48 @@
   },
   "sections": [
     {
+      "id": "welcome",
+      "title": {
+        "nl": "Voor wie dit gebruikt: wat je kunt verwachten",
+        "en": "For the user: what to expect"
+      },
+      "intro": {
+        "nl": "Bij het eerste gebruik in een gesprek geeft de assistent deze uitleg in het kort, in gewone woorden, voordat hij iets vraagt. Daarna niet meer, tenzij de gebruiker erom vraagt.",
+        "en": "At first use in a conversation the assistant gives this explanation briefly, in plain words, before asking anything. Not again afterwards, unless the user asks."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Wat dit doet",
+          "What this does",
+          "Het Frame helpt je om te kijken hoe je ergens naar kijkt. Elk mens kijkt door een kader: door gewoonte, opvoeding, taal en wat hij heeft meegemaakt. Dat kader kan dienen of gaan heersen. De skill helpt je dat onderscheid te maken, bij een tekst, een leer, een beweging of een gewoonte, of bij je eigen verhouding tot iets. Hij geeft geen oordeel over mensen en geen advies; hij ordent wat er is, zodat jij beter ziet.",
+          "The Frame helps you look at how you look at something. Everyone sees through a frame: habit, upbringing, language and what they have lived through. That frame can serve or come to rule. The skill helps you tell the difference, for a text, a doctrine, a movement or a habit, or for your own relation to something. It passes no judgement on people and gives no advice; it orders what is there so that you see better."
+        ],
+        [
+          "Wat je kunt verwachten",
+          "What to expect",
+          "Eerst vragen, dan pas duiding. De assistent vraagt naar jouw aanleiding en wat jij zelf ziet, en vat dat samen in jouw woorden. Daarna legt hij er de vier vragen van de methode naast (waar komt het vandaan, hoe is het gegroeid, wat doet de mens, hangt het samen en kan het ongelijk krijgen) en weegt hij de richting: wordt iets ontvangen of gegrepen. Bij elke bewering zegt hij hoe zwaar zij weegt en wat je ermee mag. Het eindigt met wat de analyse niet kan zeggen en met een zin om mee naar huis te gaan, geen afvinklijst.",
+          "Questions first, interpretation afterwards. The assistant asks about your occasion and what you yourself see, and summarises it in your words. Then it lays the method’s four questions beside it (where does it come from, how did it grow, what does the person do, does it hold together and can it be wrong) and weighs the direction: is something received or grasped. For every claim it says how much weight it carries and what you may do with it. It ends with what the analysis cannot say and with a sentence to take home, not a checklist."
+        ],
+        [
+          "Zo haal je er het meeste uit",
+          "How to get the most out of it",
+          "Begin bij wat er echt gebeurde, met namen, plaatsen en details; hoe concreter jouw inbreng, hoe scherper de spiegel. Zeg ook wat je er al van vindt; de assistent neemt dat niet over, maar legt het ernaast. Kies samen stap voor stap als je het onderwerp zelf wilt doordenken, en in één keer als je een rapport nodig hebt om te toetsen. Sla vragen over die niets oproepen. Spreek de assistent tegen als de samenvatting niet klopt: de methode is gebouwd om ongelijk te kunnen krijgen.",
+          "Start from what actually happened, with names, places and details; the more concrete your input, the sharper the mirror. Also say what you already think; the assistant does not adopt it but sets it alongside. Choose step by step together if you want to think the subject through yourself, and in one go if you need a report to check. Skip questions that evoke nothing. Contradict the assistant when a summary is off: the method is built to be able to be wrong."
+        ],
+        [
+          "Waarvoor niet",
+          "What it is not for",
+          "Niet om een ander mens te beoordelen, niet voor een diagnose, en niet als vervanging van hulp bij nood. Gaat het je eigenlijk om een persoon, dan zal de assistent voorstellen het kader te onderzoeken, of stoppen.",
+          "Not to judge another person, not for a diagnosis, and not as a substitute for help in distress. If it is really about a person, the assistant will propose to examine the frame instead, or stop."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
       "id": "execution",
       "title": {
         "nl": "Doel, invoer en uitvoer",
