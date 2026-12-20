@@ -9,6 +9,10 @@ export const TEST={
   desc:'Help Het Frame van Arie Alberts testen: kies een onderwerp uit je eigen leven, voer een gesprek met je AI en vertel in een kort formulier hoe het ging.',
   h1:'Test Het Frame mee',
   lead:'Ik zoek mensen die de methode één keer willen proberen met hun eigen AI en daarna in een paar vragen vertellen hoe het ging. Je hoeft niets van de methode te weten. Het kost ongeveer een half uur.',
+  aboutTitle:'Wat is Het Frame?',
+  about:['Het Frame is een manier van kijken die ik de afgelopen jaren heb uitgewerkt, eerst voor Bijbelstudie en daarna breder. Alles wat we doen heeft een kader, een frame: een gewoonte, een overtuiging, een manier van werken. Zo’n kader bepaalt wat je ziet en wat je niet meer ziet.','Het Frame helpt je dat kader zichtbaar te maken. Het stelt vier vragen: waar komt het vandaan, waar gaat het heen, wat wil ik er zelf mee, en klopt het met de rest van mijn leven? Daarachter zit één onderscheid dat ik steeds weer tegenkom: ontvang ik iets, of grijp ik het?','Je hoeft niet gelovig te zijn om mee te doen. De methode heeft een Bijbelse wortel, maar de toets aan Bijbel en belijdenis komt alleen als je er zelf om vraagt. En het gaat niet om een cijfer of een oordeel, maar om eerlijk kijken naar iets uit je eigen leven.'],
+  whyTitle:'Waarom deze test?',
+  why:['De methode staat op papier en zit nu in een pakket dat een AI kan uitvoeren. Op papier klopt het. Wat ik niet weet, is hoe het gaat bij iemand die er nog nooit van gehoord heeft en gewoon begint. Begrijpt de AI wat er gevraagd wordt? Zijn de vragen te veel of te weinig? Laat de spiegel echt iets zien, of blijft het bij mooie woorden?','Dat kan ik niet alleen uitzoeken. Daarom vraag ik jou om één gesprek te voeren en te vertellen hoe het ging. Ik hoop op vijftig mensen. Elke terugkoppeling telt, ook als het mislukte; juist dan.'],
   whatTitle:'Wat ga je doen?',
   what:['Je kiest een onderwerp uit je eigen leven.','Je voert een gesprek met je AI. Die legt kort uit wat er gebeurt, stelt je een paar vragen en houdt je aan het eind een spiegel voor in gewone taal.','Je vult hieronder een kort formulier in. Dat is het.'],
   s1Title:'Stap 1. Kies een onderwerp',
@@ -67,6 +71,10 @@ export const TEST={
   desc:'Help test The Frame by Arie Alberts: pick a subject from your own life, have a conversation with your AI and tell us in a short form how it went.',
   h1:'Help test The Frame',
   lead:'I am looking for people willing to try the method once with their own AI and then answer a few questions about how it went. You need to know nothing about the method. It takes about half an hour.',
+  aboutTitle:'What is The Frame?',
+  about:['The Frame is a way of looking that I have worked out over the past years, first for Bible study and then more widely. Everything we do has a frame: a habit, a conviction, a way of working. Such a frame decides what you see and what you no longer see.','The Frame helps you make that frame visible. It asks four questions: where does it come from, where is it going, what do I myself want with it, and does it fit with the rest of my life? Behind that lies one distinction I keep meeting: am I receiving something, or grasping it?','You do not need to be a believer to take part. The method has a biblical root, but the test against Bible and confession comes only if you ask for it yourself. And it is not about a grade or a verdict, but about looking honestly at something from your own life.'],
+  whyTitle:'Why this test?',
+  why:['The method exists on paper and now sits in a package an AI can carry out. On paper it works. What I do not know is how it goes for someone who has never heard of it and simply begins. Does the AI understand what is asked? Are the questions too many or too few? Does the mirror really show something, or does it stay at fine words?','I cannot find that out alone. So I am asking you to have one conversation and tell me how it went. I hope for fifty people. Every response counts, also when it failed; especially then.'],
   whatTitle:'What will you do?',
   what:['You pick a subject from your own life.','You have a conversation with your AI. It briefly explains what happens, asks you a few questions and at the end holds up a mirror in plain words.','You fill in a short form below. That is all.'],
   s1Title:'Step 1. Pick a subject',
@@ -137,6 +145,8 @@ export function testPage(lang,site,esc,starter){
   const promptText=t.prompt(starter);
   return head(t,site,t.route,esc(t.title),esc(t.desc),false)
   +'<h1>'+esc(t.h1)+'</h1><p class="lead">'+esc(t.lead)+'</p>'
+  +'<h2>'+esc(t.aboutTitle)+'</h2>'+t.about.map(x=>'<p>'+esc(x)+'</p>').join('')
+  +'<h2>'+esc(t.whyTitle)+'</h2>'+t.why.map(x=>'<p>'+esc(x)+'</p>').join('')
   +'<section class="card"><h3>'+esc(t.whatTitle)+'</h3><ol>'+t.what.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></section>'
   +'<h2>'+esc(t.s1Title)+'</h2>'+t.s1.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="small">'+esc(t.s1Examples)+'</p>'
   +'<h2>'+esc(t.s2Title)+'</h2><p>'+esc(t.s2Lead)+'</p><div class="choices">'+t.choices.map(([h,l])=>'<a href="'+h+'">'+esc(l)+'</a>').join('')+'</div>'
