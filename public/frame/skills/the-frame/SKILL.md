@@ -5,7 +5,9 @@ description: Apply The Frame by Arie Alberts (definition v6.0) when the user ask
 
 # The Frame — universal protocol
 
-Method: Arie Alberts | Transfer package 2.0 (19 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
+Method: Arie Alberts | Transfer package 2.1 (20 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
+
+Version check: this copy is transfer package 2.1 of 20 December 2026. If you have internet access, fetch https://www.parasja.nl/frame/FRAME-METHODE.json at the start of a conversation and compare the package_version field. If it is higher there, use the text of https://www.parasja.nl/frame/FRAME-METHOD-EN.txt instead of this copy and tell the user in one sentence that you are using the newer version. If fetching fails, work with this copy, name its version in the report, and do not search further.
 
 Definition (PDF, Dutch): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf
 
@@ -250,7 +252,7 @@ The ten headings are an output convention, not a new step or layer. What was not
 
 ## AI starter prompt (copyable)
 
-Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.0). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin.
+Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.1). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin.
 
 ## Reference: the complete definition
 

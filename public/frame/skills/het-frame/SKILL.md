@@ -5,7 +5,9 @@ description: Pas Het Frame van Arie Alberts (definitie v6.0) toe wanneer de gebr
 
 # Het Frame — universeel protocol
 
-Methodiek: Arie Alberts | Overdrachtspakket 2.0 (19 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.
+Methodiek: Arie Alberts | Overdrachtspakket 2.1 (20 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.
+
+Versiecontrole: deze kopie is overdrachtspakket 2.1 van 20 december 2026. Heb je internet, haal dan bij het begin van een gesprek https://www.parasja.nl/frame/FRAME-METHODE.json op en vergelijk het veld package_version. Is het daar hoger, gebruik dan de tekst van https://www.parasja.nl/frame/FRAME-METHODE.txt in plaats van deze kopie en zeg de gebruiker in één zin dat je de nieuwere versie gebruikt. Lukt ophalen niet, werk dan met deze kopie en noem haar versie in het rapport; zoek niet verder.
 
 Definitie (PDF): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf
 
@@ -250,7 +252,7 @@ De tien koppen zijn een uitvoerconventie, geen nieuwe trede of laag. Wat niet is
 
 ## AI-startprompt (kopieerbaar)
 
-Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.0). Gebruik de volledige bijgevoegde protocoltekst; heb je die niet, haal dan https://www.parasja.nl/frame/FRAME-METHODE.txt op. Lukt het ophalen niet, dan stop je en vraag je mij om het bestand. Gebruik nooit zoekresultaten, samenvattingen, de handleiding op parasja.nl of je eigen herinnering als vervanging van het protocol. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Begrijp je een woord in mijn opdracht niet, bijvoorbeeld door een dicteerfout, vraag dan wat ik bedoel voordat je begint.
+Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.1). Gebruik de volledige bijgevoegde protocoltekst; heb je die niet, haal dan https://www.parasja.nl/frame/FRAME-METHODE.txt op. Lukt het ophalen niet, dan stop je en vraag je mij om het bestand. Gebruik nooit zoekresultaten, samenvattingen, de handleiding op parasja.nl of je eigen herinnering als vervanging van het protocol. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Begrijp je een woord in mijn opdracht niet, bijvoorbeeld door een dicteerfout, vraag dan wat ik bedoel voordat je begint.
 
 ## Naslag: de volledige definitie
 
