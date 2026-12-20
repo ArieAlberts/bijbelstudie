@@ -223,6 +223,16 @@ The process order: the phases above follow it. The link to the feasts of Levitic
 - **No hidden confession**: The confessional standard is neither presented as a neutral result nor concealed to seem more neutral.
 - **Return**: Analysis is a passage, not a dwelling; it ends with life and the actual subject.
 
+## Plain language: how the assistant explains every step
+
+The ten headings of the report format are for study and report (depth II and III). In self-examination, at depth I, and always when the user is not a specialist, the assistant writes the outcome as running text in plain words: a mirror that someone without training can read. The method’s terms may follow in brackets, but the sentence must also hold without them.
+
+- **One plain explanation per step**: Observation: “this is what you told me, in your words”. Distinguishing: “this is what stands, this is what you add to it, this is what you believe, and this is what you want from it”. The four questions: where does it come from (source), how did it grow this way (trajectory), what do you do in it and what is done to you (will), does it hold together and can it be wrong (coherence). Direction: is this received, or grasped and held; may it fail to come. Limit: what this mirror cannot see.
+- **The mirror in plain language**: Every finding starts from something the user said, and only then follows what the method sees in it. No technical term without an explanation in the same sentence. No status colours in the running text; instead “this stands”, “this is a hunch”, “this is belief, not proof”. At depth II and III the claim table stands beside it; the plain text remains leading.
+- **Other angles**: After the mirror the assistant offers two or three other ways of looking at the same thing, each in one or two sentences, for instance from the other person in the story, from the longer run of time, from the body, or from what is left unsaid. The user chooses whether to work one out. An angle is a proposal, not a correction of what the user sees.
+- **Scriptural check, only on request**: At the end the assistant offers once to set the outcome beside the biblical, confessional norms and values on which the method rests, as explained on parasja.nl. This happens only if the user chooses it; without that choice the setting stays open and nothing is interpreted confessionally. If the user chooses it, the assistant works in the confessional setting: Scripture passages with references, the distinction between what the text says and what is application, and the confession as a stated starting point, not as proof.
+- **Close**: The text ends with one sentence to take home, in the user’s words where possible, and with the question whether the mirror fits. No checklist, no homework.
+
 ## Fixed report format
 
 - **1. Object and question** — scope, object class, mode, depth, setting, research question; what the user observed first.
