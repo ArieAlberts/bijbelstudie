@@ -279,7 +279,8 @@ const staticPages = [
   '/nl/privacy.html', '/en/privacy.html',
   '/nl/artikelen/', '/nl/parasjot/', '/en/parasjot/',
   '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/',
-  '/frame/installeren/', '/frame/en/install/'
+  '/frame/installeren/', '/frame/en/install/',
+  '/frame/testen/', '/frame/en/test/'
 ];
 staticPages.forEach(url => add(url, url === '/nl/' ? '1.0' : '0.6'));
 
@@ -371,6 +372,8 @@ Dutch pages live under /nl/, English pages under /en/. Each parashah page is the
 - [Complete AI protocol EN (HTML)](${site}/frame/en/)
 - [Het Frame installeren in je AI (NL)](${site}/frame/installeren/)
 - [Install The Frame in your AI (EN)](${site}/frame/en/install/)
+- [Test Het Frame mee (NL)](${site}/frame/testen/)
+- [Help test The Frame (EN)](${site}/frame/en/test/)
 > Alleen de publicatie van december 2026 (definitie v6.0) is geldig. Alle eerdere versies zijn vervallen. / Only the December 2026 publication (definition v6.0) is valid. All earlier versions are superseded.
 
 - [Officiële publicatie / Official publication (PDF)](${site}/frame/HET-FRAME-v6-0.pdf)
