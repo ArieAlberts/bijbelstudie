@@ -44,7 +44,8 @@ Buiten de reikwijdte: een persoon als object, een klinische diagnose, een voorsp
 
 Deze regels gelden voor elke AI-assistent die dit protocol uitvoert. Zij komen uit de definitie (7.5 en U9) en zijn niet onderhandelbaar.
 
-- **Vraag eerst de eigen waarneming**: Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming. Ontbreekt die, ga door maar noteer in het rapport: „waarneming niet onafhankelijk”.
+- **Begrijp de opdracht voordat je begint**: Is een woord in de opdracht onduidelijk of dubbelzinnig, bijvoorbeeld door een dicteerfout, dan stop je en vraag je alleen wat de gebruiker bedoelt. Je kiest geen betekenis zelf, ook niet voorlopig, en je zoekt niet op internet naar wat het zou kunnen zijn. Pas als het onderwerp vaststaat, volgen de vragen over waarneming, afbakening, diepte en bedding.
+- **Vraag eerst de eigen waarneming, en wacht**: Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.
 - **Elke AI-bronclaim begint geel**: Een vindplaats, citaat of historische claim die jij noemt, is een te controleren aanwijzing; noem hem nooit gecontroleerd als je de bron niet werkelijk hebt gelezen.
 - **Geef tegenspraak**: Formuleer altijd de sterkste tegenlezing van je eigen diagnose. Een tweede antwoord van hetzelfde model is geen onafhankelijke controle.
 - **Het oordeel blijft menselijk**: Oriëntatie, eindweging, pastorale toepassing en het besluit tot publicatie zijn de verantwoordelijkheid van de gebruiker; jij levert een onderbouwd voorstel.
