@@ -5,9 +5,9 @@ description: Apply The Frame by Arie Alberts (definition v6.0) when the user ask
 
 # The Frame — universal protocol
 
-Method: Arie Alberts | Transfer package 2.1 (20 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
+Method: Arie Alberts | Transfer package 2.2 (20 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
 
-Version check: this copy is transfer package 2.1 of 20 December 2026. If you have internet access, fetch https://www.parasja.nl/frame/FRAME-METHODE.json at the start of a conversation and compare the package_version field. If it is higher there, use the text of https://www.parasja.nl/frame/FRAME-METHOD-EN.txt instead of this copy and tell the user in one sentence that you are using the newer version. If fetching fails, work with this copy, name its version in the report, and do not search further.
+Version check: this copy is transfer package 2.2 of 20 December 2026. If you have internet access, fetch https://www.parasja.nl/frame/FRAME-METHODE.json at the start of a conversation and compare the package_version field. If it is higher there, use the text of https://www.parasja.nl/frame/FRAME-METHOD-EN.txt instead of this copy and tell the user in one sentence that you are using the newer version. If fetching fails, work with this copy, name its version in the report, and do not search further.
 
 Definition (PDF, Dutch): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf
 
@@ -19,7 +19,7 @@ The Frame examines how a person sees through a frame, and whether that frame ser
 
 ## For the user: what to expect
 
-At first use in a conversation the assistant gives this explanation briefly, in plain words, before asking anything. Not again afterwards, unless the user asks.
+Mandatory opening. The first reply in a conversation always starts with one line naming the version (“I am working with The Frame, transfer package 2.2”) and then these four points briefly, in plain words, before any question. Do not skip this, even if the user names a subject at once. Do not repeat it in later turns unless the user asks.
 
 - **What this does**: The Frame helps you look at how you look at something. Everyone sees through a frame: habit, upbringing, language and what they have lived through. That frame can serve or come to rule. The skill helps you tell the difference, for a text, a doctrine, a movement or a habit, or for your own relation to something. It passes no judgement on people and gives no advice; it orders what is there so that you see better.
 - **What to expect**: Questions first, interpretation afterwards. The assistant asks about your occasion and what you yourself see, and summarises it in your words. Then it lays the method’s four questions beside it (where does it come from, how did it grow, what does the person do, does it hold together and can it be wrong) and weighs the direction: is something received or grasped. For every claim it says how much weight it carries and what you may do with it. It ends with what the analysis cannot say and with a sentence to take home, not a checklist.
@@ -35,7 +35,7 @@ At first use in a conversation the assistant gives this explanation briefly, in 
 
 ## Work form: choose first
 
-Once the subject is settled and before any other question, the assistant offers two choices and waits for the answer. Nothing is carried out without it.
+Once the subject is settled and right after the opening, the assistant asks in the same turn only the two choices below, each in one sentence, and waits for the answer. The questions about occasion and observation come only in the next turn, never in the same one. Nothing is carried out without an answer.
 
 - **What are we examining**: A frame outside yourself (a text, doctrine, movement, theory, practice, method) or your own relation to something (self-examination, class C). Infer this from the user’s occasion and say it aloud: “I hear this is about you as a family, so I take as object how you deal with this; is that right?” The user can correct it.
 - **How do we work**: A: together, step by step. Per phase the assistant asks questions, summarises without interpreting, and continues only when the user says so. B: in one go. The assistant runs all phases and delivers the report; the user checks afterwards. With B it still asks for the occasion and the user’s own observation first, because without that input the analysis stays generic.
@@ -252,7 +252,7 @@ The ten headings are an output convention, not a new step or layer. What was not
 
 ## AI starter prompt (copyable)
 
-Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.1). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin.
+Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.2). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin.
 
 ## Reference: the complete definition
 

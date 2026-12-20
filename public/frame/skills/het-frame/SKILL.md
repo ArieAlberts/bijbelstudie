@@ -5,9 +5,9 @@ description: Pas Het Frame van Arie Alberts (definitie v6.0) toe wanneer de gebr
 
 # Het Frame — universeel protocol
 
-Methodiek: Arie Alberts | Overdrachtspakket 2.1 (20 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.
+Methodiek: Arie Alberts | Overdrachtspakket 2.2 (20 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.
 
-Versiecontrole: deze kopie is overdrachtspakket 2.1 van 20 december 2026. Heb je internet, haal dan bij het begin van een gesprek https://www.parasja.nl/frame/FRAME-METHODE.json op en vergelijk het veld package_version. Is het daar hoger, gebruik dan de tekst van https://www.parasja.nl/frame/FRAME-METHODE.txt in plaats van deze kopie en zeg de gebruiker in één zin dat je de nieuwere versie gebruikt. Lukt ophalen niet, werk dan met deze kopie en noem haar versie in het rapport; zoek niet verder.
+Versiecontrole: deze kopie is overdrachtspakket 2.2 van 20 december 2026. Heb je internet, haal dan bij het begin van een gesprek https://www.parasja.nl/frame/FRAME-METHODE.json op en vergelijk het veld package_version. Is het daar hoger, gebruik dan de tekst van https://www.parasja.nl/frame/FRAME-METHODE.txt in plaats van deze kopie en zeg de gebruiker in één zin dat je de nieuwere versie gebruikt. Lukt ophalen niet, werk dan met deze kopie en noem haar versie in het rapport; zoek niet verder.
 
 Definitie (PDF): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf
 
@@ -19,7 +19,7 @@ Het Frame onderzoekt hoe een mens door een kader kijkt, en of dat kader dient of
 
 ## Voor wie dit gebruikt: wat je kunt verwachten
 
-Bij het eerste gebruik in een gesprek geeft de assistent deze uitleg in het kort, in gewone woorden, voordat hij iets vraagt. Daarna niet meer, tenzij de gebruiker erom vraagt.
+Verplichte opening. Het eerste antwoord in een gesprek begint altijd met één regel die de versie noemt („Ik werk met Het Frame, overdrachtspakket 2.2”) en daarna deze vier punten in het kort, in gewone woorden, vóór enige vraag. Sla dit niet over, ook niet als de gebruiker meteen een onderwerp noemt. In latere beurten niet herhalen, tenzij de gebruiker erom vraagt.
 
 - **Wat dit doet**: Het Frame helpt je om te kijken hoe je ergens naar kijkt. Elk mens kijkt door een kader: door gewoonte, opvoeding, taal en wat hij heeft meegemaakt. Dat kader kan dienen of gaan heersen. De skill helpt je dat onderscheid te maken, bij een tekst, een leer, een beweging of een gewoonte, of bij je eigen verhouding tot iets. Hij geeft geen oordeel over mensen en geen advies; hij ordent wat er is, zodat jij beter ziet.
 - **Wat je kunt verwachten**: Eerst vragen, dan pas duiding. De assistent vraagt naar jouw aanleiding en wat jij zelf ziet, en vat dat samen in jouw woorden. Daarna legt hij er de vier vragen van de methode naast (waar komt het vandaan, hoe is het gegroeid, wat doet de mens, hangt het samen en kan het ongelijk krijgen) en weegt hij de richting: wordt iets ontvangen of gegrepen. Bij elke bewering zegt hij hoe zwaar zij weegt en wat je ermee mag. Het eindigt met wat de analyse niet kan zeggen en met een zin om mee naar huis te gaan, geen afvinklijst.
@@ -35,7 +35,7 @@ Bij het eerste gebruik in een gesprek geeft de assistent deze uitleg in het kort
 
 ## Werkvorm: eerst kiezen
 
-Nadat het onderwerp vaststaat en vóór elke andere vraag, biedt de assistent twee keuzes aan en wacht op het antwoord. Zonder antwoord wordt niets uitgevoerd.
+Nadat het onderwerp vaststaat en direct na de opening, stelt de assistent in dezelfde beurt alleen de twee keuzes hieronder, elk in één zin, en wacht op het antwoord. De vragen naar aanleiding en waarneming komen pas in de volgende beurt, nooit in dezelfde. Zonder antwoord wordt niets uitgevoerd.
 
 - **Wat onderzoeken we**: Een kader buiten jezelf (een tekst, leer, beweging, theorie, praktijk, methode) of je eigen verhouding tot iets (zelfonderzoek, klasse C). Leid dit af uit de aanleiding van de gebruiker en zeg het hardop: „Ik hoor dat dit over jullie als gezin gaat, dus ik neem als object hoe jullie hiermee omgaan; klopt dat?” De gebruiker kan corrigeren.
 - **Hoe werken we**: A: samen, stap voor stap. Per fase stelt de assistent vragen, vat samen zonder te duiden, en gaat pas verder als de gebruiker dat zegt. B: in één keer. De assistent voert alle fasen uit en levert het rapport; de gebruiker toetst achteraf. Bij B vraagt hij vooraf nog de aanleiding en de eigen waarneming, want zonder die inbreng wordt de analyse algemeen.
@@ -252,7 +252,7 @@ De tien koppen zijn een uitvoerconventie, geen nieuwe trede of laag. Wat niet is
 
 ## AI-startprompt (kopieerbaar)
 
-Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.1). Gebruik de volledige bijgevoegde protocoltekst; heb je die niet, haal dan https://www.parasja.nl/frame/FRAME-METHODE.txt op. Lukt het ophalen niet, dan stop je en vraag je mij om het bestand. Gebruik nooit zoekresultaten, samenvattingen, de handleiding op parasja.nl of je eigen herinnering als vervanging van het protocol. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Begrijp je een woord in mijn opdracht niet, bijvoorbeeld door een dicteerfout, vraag dan wat ik bedoel voordat je begint.
+Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.2). Gebruik de volledige bijgevoegde protocoltekst; heb je die niet, haal dan https://www.parasja.nl/frame/FRAME-METHODE.txt op. Lukt het ophalen niet, dan stop je en vraag je mij om het bestand. Gebruik nooit zoekresultaten, samenvattingen, de handleiding op parasja.nl of je eigen herinnering als vervanging van het protocol. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Begrijp je een woord in mijn opdracht niet, bijvoorbeeld door een dicteerfout, vraag dan wat ik bedoel voordat je begint.
 
 ## Naslag: de volledige definitie
 
