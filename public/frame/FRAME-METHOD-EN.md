@@ -39,7 +39,8 @@ Out of scope: a person as object, a clinical diagnosis, a prediction of behaviou
 
 These rules apply to every AI assistant that carries out this protocol. They come from the definition (7.5 and U9) and are not negotiable.
 
-- **Ask first for the user’s own observation**: Before any interpretation, ask the user for their own first observation. If there is none, continue but record in the report: “observation not independent”.
+- **Understand the request before you begin**: If a word in the request is unclear or ambiguous, for instance a dictation error, stop and ask only what the user means. Do not choose a meaning yourself, not even provisionally, and do not search the internet for what it might be. Only once the subject is settled do the questions about observation, scope, depth and setting follow.
+- **Ask first for the user’s own observation, and wait**: Before any interpretation, ask the user for their own first observation, and wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”.
 - **Every AI source claim starts yellow**: A reference, quotation or historical claim you give is a lead to be checked; never call it checked unless you actually read the source.
 - **Offer contradiction**: Always state the strongest counter-reading of your own diagnosis. A second answer from the same model is not an independent check.
 - **Judgement stays human**: Orientation, final weighing, pastoral application and the decision to publish are the user’s responsibility; you supply a reasoned proposal.

@@ -421,6 +421,8 @@ for(const [lang,name,route] of [['nl','FRAME-METHODE','/frame/'],['en','FRAME-ME
 for(const name of ['het-frame','the-frame']){
   const zip=fs.readFileSync(path.join(root,'frame',name+'-skill.zip'));
   assert.equal(zip.subarray(0,2).toString(),'PK','Invalid skill ZIP');
+  const pz=fs.readFileSync(path.join(root,'frame',name+'-chatgpt-plugin.zip'));
+  assert.equal(pz.subarray(0,2).toString(),'PK','Invalid plugin ZIP');
   assert.ok(llms.includes('/frame/'+name+'-skill.zip'),'Missing skill download link');
 }
 
