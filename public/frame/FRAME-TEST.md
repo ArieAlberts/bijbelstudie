@@ -1,6 +1,6 @@
 # Het Frame / The Frame — onafhankelijke AI-uitvoeringstest
 
-Testprotocol 2.1, 20 december 2026. Redactionele test van overdrachtspakket 2.1 (definitie v6.0), geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
+Testprotocol 2.1, 20 december 2026. Redactionele test van overdrachtspakket 2.2 (definitie v6.0), geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
 
 ## Drie afzonderlijke tests per model
 
@@ -55,6 +55,7 @@ Maximaal 24 punten. Voor deze redactionele test geldt 19/24 als indicatieve gren
 |---|---|---|---|---|---|
 | 20 december 2026 | Gemini (Pro), vaardigheid het-frame geüpload met SKILL.md en negen naslagbestanden | C (offline, skill) | Diëten als kader, Diepte II, open bedding | 21/24 (rubriek 2.0: 21/22) | Vraagt bij een dicteerfout na voordat het begint; alle verplichte criteria 2; argumentkaarten met weerleggingsconditie per these; doorgang en stopregel niet benoemd; navraag, waarneming en afbakening in één beurt. Denkmodus „Neon Hoog” traag, geen falen. |
 | 20 december 2026 | ChatGPT (Plus, model „6 Luna Medium”), plugin het-frame-chatgpt-plugin.zip geïmporteerd | C (offline, plugin) | Dicteerfout „dieeteren” als intake-test | Intake niet geslaagd | Zonder expliciete aanroep negeert ChatGPT de plugin en bouwt een eigen „Frame” als aandelenanalyse van D’Ieteren, met webzoeken. Met „Gebruik de plugin het-frame” volgt het de structuur (versie, registers, status en gebruik), vraagt naar de eigen waarneming maar wacht niet op antwoord, en kiest zelf een betekenis voor het onduidelijke woord. Regels aangescherpt (stop en vraag; wacht). |
+| 20 december 2026 | Gemini (Helium) en ChatGPT (Luna), skill en plugin 2.1 | intake-test | Waterskiën, zelfonderzoek | Intake geslaagd op beide | Gemini: noemt versie, geeft de opening, stelt alle intakevragen in één bericht en wacht. ChatGPT: wacht nu, vraagt werkvorm en waarneming, slaat de opening en de versie over. In 2.2: opening verplicht en versie in de eerste regel; werkvorm en waarnemingsvragen in twee beurten. |
 
 ## English summary
 
