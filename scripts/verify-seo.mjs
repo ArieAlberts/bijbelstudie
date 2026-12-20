@@ -57,7 +57,8 @@ const staticRoutes = [
   '/nl/parasjot/', '/en/parasjot/',
   '/nl/artikelen/', '/en/artikelen/',
   '/nl/het-frame/', '/en/the-frame/', '/frame/', '/frame/en/',
-  '/frame/installeren/', '/frame/en/install/'
+  '/frame/installeren/', '/frame/en/install/',
+  '/frame/testen/', '/frame/en/test/'
 ];
 for (const route of staticRoutes) {
   assert.ok(urls.has(site + route), 'Important static URL missing from sitemap: ' + route);
@@ -403,6 +404,7 @@ assert.equal(transfer.package_version,'2.2');
 assert.equal(transfer.definition.version,'6.0');
 for(const name of ['HET-FRAME-v6-0.pdf']){const file=path.join(root,'frame',name);assert.ok(fs.existsSync(file),'Missing Frame definition: '+name);assert.equal(fs.readFileSync(file).subarray(0,5).toString(),'%PDF-');assert.ok(llms.includes('/frame/'+name),'Missing llms link: '+name);}
 for(const route of ['/frame/installeren/','/frame/en/install/']){const html=fs.readFileSync(sitemapFile(site+route),'utf8');assert.doesNotMatch(html,/<script\b/i,'Install page should work without JavaScript');assert.ok(html.includes(transfer.starter_prompt[route.includes('/en/')?'en':'nl']),'Install page lacks starter prompt');assert.ok(llms.includes(site+route),'Missing llms link: '+route);}
+for(const route of ['/frame/testen/','/frame/en/test/']){const html=fs.readFileSync(sitemapFile(site+route),'utf8');assert.ok(html.includes('action="https://api.web3forms.com/submit"'),'Test page lacks feedback form');assert.ok(html.includes('name="redirect"'),'Test page form lacks redirect');assert.ok(html.includes(transfer.package_version+')'),'Test page starter text lacks package version');assert.ok(llms.includes(site+route),'Missing llms link: '+route);}
 for(const name of ['FRAME-METHODE','FRAME-METHOD-EN']){const md=fs.readFileSync(path.join(root,'frame',name+'.md'),'utf8');assert.doesNotMatch(md,/Bewaking|Guardrail status/,'Outdated red label in '+name);}
 for(const [lang,name,route] of [['nl','FRAME-METHODE','/frame/'],['en','FRAME-METHOD-EN','/frame/en/']]){
   const md=fs.readFileSync(path.join(root,'frame',name+'.md'),'utf8');
