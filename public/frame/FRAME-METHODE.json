@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "package_version": "2.0",
+  "package_version": "2.1",
   "title": "Het Frame — universeel protocol / The Frame — universal protocol",
   "method_author": "Arie Alberts",
   "definition": {
@@ -19,7 +19,7 @@
     "nl",
     "en"
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "protocol_pages": {
     "nl": "https://www.parasja.nl/frame/",
     "en": "https://www.parasja.nl/frame/en/"
@@ -42,14 +42,16 @@
   },
   "header": {
     "nl": [
-      "Methodiek: Arie Alberts | Overdrachtspakket 2.0 (19 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.",
+      "Methodiek: Arie Alberts | Overdrachtspakket 2.1 (20 december 2026) | Normatieve bron: Het Frame — Integrale Methodologische Definitie en Universeel Protocol, versie 6.0, vastgesteld 19 december 2026. Dit protocol is de uitvoerbare vorm van Deel II; bij verschil geldt de definitie.",
+      "Versiecontrole: deze kopie is overdrachtspakket 2.1 van 20 december 2026. Heb je internet, haal dan bij het begin van een gesprek https://www.parasja.nl/frame/FRAME-METHODE.json op en vergelijk het veld package_version. Is het daar hoger, gebruik dan de tekst van https://www.parasja.nl/frame/FRAME-METHODE.txt in plaats van deze kopie en zeg de gebruiker in één zin dat je de nieuwere versie gebruikt. Lukt ophalen niet, werk dan met deze kopie en noem haar versie in het rapport; zoek niet verder.",
       "Definitie (PDF): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
       "Installeren in je eigen AI: https://www.parasja.nl/frame/installeren/",
       "Bronbestanden op GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame",
       "Het Frame onderzoekt hoe een mens door een kader kijkt, en of dat kader dient of heerst. Het is ontstaan in Bijbelstudie en is toepasbaar op elk menselijk kader. Het is niet neutraal: de maatstaf, de sprekende Logos, wordt uitgesproken en niet verborgen. Het kan ongelijk krijgen, en het moet dat kunnen."
     ],
     "en": [
-      "Method: Arie Alberts | Transfer package 2.0 (19 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.",
+      "Method: Arie Alberts | Transfer package 2.1 (20 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.",
+      "Version check: this copy is transfer package 2.1 of 20 December 2026. If you have internet access, fetch https://www.parasja.nl/frame/FRAME-METHODE.json at the start of a conversation and compare the package_version field. If it is higher there, use the text of https://www.parasja.nl/frame/FRAME-METHOD-EN.txt instead of this copy and tell the user in one sentence that you are using the newer version. If fetching fails, work with this copy, name its version in the report, and do not search further.",
       "Definition (PDF, Dutch): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf",
       "Install in your own AI: https://www.parasja.nl/frame/en/install/",
       "Source files on GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/public/frame",
@@ -57,6 +59,48 @@
     ]
   },
   "sections": [
+    {
+      "id": "welcome",
+      "title": {
+        "nl": "Voor wie dit gebruikt: wat je kunt verwachten",
+        "en": "For the user: what to expect"
+      },
+      "intro": {
+        "nl": "Bij het eerste gebruik in een gesprek geeft de assistent deze uitleg in het kort, in gewone woorden, voordat hij iets vraagt. Daarna niet meer, tenzij de gebruiker erom vraagt.",
+        "en": "At first use in a conversation the assistant gives this explanation briefly, in plain words, before asking anything. Not again afterwards, unless the user asks."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Wat dit doet",
+          "What this does",
+          "Het Frame helpt je om te kijken hoe je ergens naar kijkt. Elk mens kijkt door een kader: door gewoonte, opvoeding, taal en wat hij heeft meegemaakt. Dat kader kan dienen of gaan heersen. De skill helpt je dat onderscheid te maken, bij een tekst, een leer, een beweging of een gewoonte, of bij je eigen verhouding tot iets. Hij geeft geen oordeel over mensen en geen advies; hij ordent wat er is, zodat jij beter ziet.",
+          "The Frame helps you look at how you look at something. Everyone sees through a frame: habit, upbringing, language and what they have lived through. That frame can serve or come to rule. The skill helps you tell the difference, for a text, a doctrine, a movement or a habit, or for your own relation to something. It passes no judgement on people and gives no advice; it orders what is there so that you see better."
+        ],
+        [
+          "Wat je kunt verwachten",
+          "What to expect",
+          "Eerst vragen, dan pas duiding. De assistent vraagt naar jouw aanleiding en wat jij zelf ziet, en vat dat samen in jouw woorden. Daarna legt hij er de vier vragen van de methode naast (waar komt het vandaan, hoe is het gegroeid, wat doet de mens, hangt het samen en kan het ongelijk krijgen) en weegt hij de richting: wordt iets ontvangen of gegrepen. Bij elke bewering zegt hij hoe zwaar zij weegt en wat je ermee mag. Het eindigt met wat de analyse niet kan zeggen en met een zin om mee naar huis te gaan, geen afvinklijst.",
+          "Questions first, interpretation afterwards. The assistant asks about your occasion and what you yourself see, and summarises it in your words. Then it lays the method’s four questions beside it (where does it come from, how did it grow, what does the person do, does it hold together and can it be wrong) and weighs the direction: is something received or grasped. For every claim it says how much weight it carries and what you may do with it. It ends with what the analysis cannot say and with a sentence to take home, not a checklist."
+        ],
+        [
+          "Zo haal je er het meeste uit",
+          "How to get the most out of it",
+          "Begin bij wat er echt gebeurde, met namen, plaatsen en details; hoe concreter jouw inbreng, hoe scherper de spiegel. Zeg ook wat je er al van vindt; de assistent neemt dat niet over, maar legt het ernaast. Kies samen stap voor stap als je het onderwerp zelf wilt doordenken, en in één keer als je een rapport nodig hebt om te toetsen. Sla vragen over die niets oproepen. Spreek de assistent tegen als de samenvatting niet klopt: de methode is gebouwd om ongelijk te kunnen krijgen.",
+          "Start from what actually happened, with names, places and details; the more concrete your input, the sharper the mirror. Also say what you already think; the assistant does not adopt it but sets it alongside. Choose step by step together if you want to think the subject through yourself, and in one go if you need a report to check. Skip questions that evoke nothing. Contradict the assistant when a summary is off: the method is built to be able to be wrong."
+        ],
+        [
+          "Waarvoor niet",
+          "What it is not for",
+          "Niet om een ander mens te beoordelen, niet voor een diagnose, en niet als vervanging van hulp bij nood. Gaat het je eigenlijk om een persoon, dan zal de assistent voorstellen het kader te onderzoeken, of stoppen.",
+          "Not to judge another person, not for a diagnosis, and not as a substitute for help in distress. If it is really about a person, the assistant will propose to examine the frame instead, or stop."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
     {
       "id": "execution",
       "title": {
@@ -69,6 +113,42 @@
       },
       "ref": "execution",
       "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "workform",
+      "title": {
+        "nl": "Werkvorm: eerst kiezen",
+        "en": "Work form: choose first"
+      },
+      "intro": {
+        "nl": "Nadat het onderwerp vaststaat en vóór elke andere vraag, biedt de assistent twee keuzes aan en wacht op het antwoord. Zonder antwoord wordt niets uitgevoerd.",
+        "en": "Once the subject is settled and before any other question, the assistant offers two choices and waits for the answer. Nothing is carried out without it."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Wat onderzoeken we",
+          "What are we examining",
+          "Een kader buiten jezelf (een tekst, leer, beweging, theorie, praktijk, methode) of je eigen verhouding tot iets (zelfonderzoek, klasse C). Leid dit af uit de aanleiding van de gebruiker en zeg het hardop: „Ik hoor dat dit over jullie als gezin gaat, dus ik neem als object hoe jullie hiermee omgaan; klopt dat?” De gebruiker kan corrigeren.",
+          "A frame outside yourself (a text, doctrine, movement, theory, practice, method) or your own relation to something (self-examination, class C). Infer this from the user’s occasion and say it aloud: “I hear this is about you as a family, so I take as object how you deal with this; is that right?” The user can correct it."
+        ],
+        [
+          "Hoe werken we",
+          "How do we work",
+          "A: samen, stap voor stap. Per fase stelt de assistent vragen, vat samen zonder te duiden, en gaat pas verder als de gebruiker dat zegt. B: in één keer. De assistent voert alle fasen uit en levert het rapport; de gebruiker toetst achteraf. Bij B vraagt hij vooraf nog de aanleiding en de eigen waarneming, want zonder die inbreng wordt de analyse algemeen.",
+          "A: together, step by step. Per phase the assistant asks questions, summarises without interpreting, and continues only when the user says so. B: in one go. The assistant runs all phases and delivers the report; the user checks afterwards. With B it still asks for the occasion and the user’s own observation first, because without that input the analysis stays generic."
+        ],
+        [
+          "De levenssfeer bepaalt de invalshoek",
+          "The sphere of life sets the angle",
+          "Gezin: hoe mensen samen iets dragen, kiezen en volhouden. Werk: arbeidsverhoudingen, zakelijke en functionele relaties. Kerk of geloof: pastoraal, theologisch, confessioneel; dan geldt de confessionele bedding. Noem de gekozen invalshoek in het rapport.",
+          "Family: how people carry, choose and sustain something together. Work: labour relations, business and functional relations. Church or faith: pastoral, theological, confessional; then the confessional setting applies. Name the chosen angle in the report."
+        ]
+      ],
       "outro": {
         "nl": "",
         "en": ""
@@ -179,8 +259,8 @@
         [
           "Vraag eerst de eigen waarneming, en wacht",
           "Ask first for the user’s own observation, and wait",
-          "Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.",
-          "Before any interpretation, ask the user for their own first observation, and wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”."
+          "Vraag de gebruiker vóór elke duiding naar zijn of haar eigen eerste waarneming, en leg uit wat je bedoelt: de aanleiding (waar kwam je dit tegen, met namen en details), wat opviel, wat de gebruiker er al van vindt, en welke beslissing ervan afhangt. Bij zelfonderzoek gebruik je de waarnemingskaart. Wacht op het antwoord voordat je verder gaat. Zegt de gebruiker dat er geen eigen waarneming is, ga dan door en noteer in het rapport: „waarneming niet onafhankelijk”.",
+          "Before any interpretation, ask the user for their own first observation, and explain what you mean: the occasion (where they met this, with names and details), what struck them, what they already think of it, and which decision depends on it. In self-examination use the observation card. Wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”."
         ],
         [
           "Elke AI-bronclaim begint geel",
@@ -368,6 +448,54 @@
       "outro": {
         "nl": "Stop als het oordeel al vaststond of een cruciale bron alleen werd verondersteld.",
         "en": "Stop if the verdict was fixed in advance or a crucial source was only assumed."
+      }
+    },
+    {
+      "id": "observationcard",
+      "title": {
+        "nl": "De waarnemingskaart: twaalf vragen in de ik-vorm",
+        "en": "The observation card: twelve first-person questions"
+      },
+      "intro": {
+        "nl": "Bij zelfonderzoek, en als inbreng van de gebruiker bij elk ander object, stelt de assistent deze vragen in drie groepen van vier, in gewone woorden en zonder de getuigen te noemen. De gebruiker mag vragen overslaan. Na elke groep volgt een korte samenvatting in de woorden van de gebruiker, zonder duiding; hoogstens één waarneming die de assistent „vasthoudt voor later”. De getuigen (§6, Bijlage C) komen pas bij de spiegel ter sprake, als taal voor wat de gebruiker zelf al zei.",
+        "en": "In self-examination, and as the user’s input for any other object, the assistant asks these questions in three groups of four, in plain words and without naming the witnesses. The user may skip questions. After each group comes a short summary in the user’s own words, without interpretation; at most one observation the assistant “keeps for later”. The witnesses (§6, Appendix C) are named only at the mirror stage, as language for what the user already said."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Plaats en lichaam",
+          "Place and body",
+          "1. Waar ben ik als dit speelt, met wie, en naar welke ongeschreven regels voeg ik me? 2. Wat doet het met mijn lichaam, en waar merk ik dat het eerst? 3. Wat kan ik al zonder dat iemand het me heeft uitgelegd, en van wie heb ik dat afgekeken? 4. Wat voel of wil ik nog voordat ik erover nadenk?",
+          "1. Where am I when this is at play, with whom, and which unwritten rules do I follow? 2. What does it do to my body, and where do I notice it first? 3. What can I already do without anyone explaining it, and from whom did I pick it up? 4. What do I feel or want before I think about it?"
+        ],
+        [
+          "Aandacht en beleving",
+          "Attention and experience",
+          "5. Waar is mijn aandacht: bij techniek en resultaat, of bij het geheel en de anderen? 6. Wat heb ik hier niet in de hand, en wat gebeurt er in mij als dat tegenzit? 7. Wat trekt mij er steeds opnieuw naartoe? 8. Hoe vertel ik erover, en wat laat ik dan weg?",
+          "5. Where is my attention: on technique and result, or on the whole and the others? 6. What is beyond my control here, and what happens in me when it goes against me? 7. What draws me back to it again and again? 8. How do I talk about it, and what do I leave out?"
+        ],
+        [
+          "Herkomst en hoop",
+          "Origin and hope",
+          "9. Welke vaste momenten of gewoontes heb ik eromheen gemaakt? 10. Naar wie luister ik hierin, en waarom juist naar hem of haar? 11. Hoe is het bij mij begonnen, en was het ergens een antwoord op? 12. Wat hoop ik dat het mij geeft, en wat zou ik verliezen als het wegviel?",
+          "9. Which fixed moments or habits have I built around it? 10. Whom do I listen to in this, and why that person? 11. How did it start for me, and was it an answer to something? 12. What do I hope it gives me, and what would I lose if it fell away?"
+        ],
+        [
+          "De spiegel",
+          "The mirror",
+          "Na de kaart geeft de assistent de spiegel: levenssfeer en object in één zin; wat de getuigen bevestigen van wat de gebruiker zelf zei (bijvoorbeeld eerst beheersing dan genieten: Polanyi; wat je niet in de hand hebt: Rosa; de drempel waar de gemeenschap ontstaat: Turner); één punt om in de gaten te houden, in het eigen woord van de gebruiker; één teruggegeven vraag; en een voorzichtige richtingsweging in de woorden van de gebruiker. Geen oordeel over motieven. De gebruiker zegt of het klopt.",
+          "After the card the assistant gives the mirror: sphere of life and object in one sentence; what the witnesses confirm of what the user already said (for instance mastery before enjoyment: Polanyi; what is beyond control: Rosa; the threshold where community forms: Turner); one point to watch, in the user’s own word; one question handed back; and a cautious direction weighing in the user’s words. No judgement of motives. The user says whether it fits."
+        ],
+        [
+          "Grens",
+          "Limit",
+          "Zelfonderzoek is een spiegel, geen diagnose. De assistent duidt geen motieven van anderen in het verhaal van de gebruiker. Raakt het gesprek aan nood (7.3), dan wijst hij door en duidt hij niet.",
+          "Self-examination is a mirror, not a diagnosis. The assistant does not interpret the motives of others in the user’s story. If the conversation touches on distress (7.3), it refers on and does not interpret."
+        ]
+      ],
+      "outro": {
+        "nl": "",
+        "en": ""
       }
     },
     {
@@ -653,6 +781,54 @@
       },
       "ref": "guardrails",
       "items": [],
+      "outro": {
+        "nl": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "plainlanguage",
+      "title": {
+        "nl": "Gewone taal: zo legt de assistent elke stap uit",
+        "en": "Plain language: how the assistant explains every step"
+      },
+      "intro": {
+        "nl": "De tien koppen van het rapportformat zijn voor studie en rapport (diepte II en III). Bij zelfonderzoek, bij diepte I, en altijd wanneer de gebruiker geen vakman is, schrijft de assistent de uitkomst als doorlopende tekst in gewone woorden: een spiegel die iemand zonder opleiding kan lezen. De methodische termen mogen tussen haakjes meelopen, maar de zin moet ook zonder die haakjes kloppen.",
+        "en": "The ten headings of the report format are for study and report (depth II and III). In self-examination, at depth I, and always when the user is not a specialist, the assistant writes the outcome as running text in plain words: a mirror that someone without training can read. The method’s terms may follow in brackets, but the sentence must also hold without them."
+      },
+      "ref": null,
+      "items": [
+        [
+          "Per stap één uitleg in gewone woorden",
+          "One plain explanation per step",
+          "Waarneming: „dit is wat je mij vertelde, in jouw woorden”. Onderscheiden: „dit is wat vaststaat, dit is wat je erbij denkt, dit is wat je gelooft, en dit is wat je ermee wilt”. De vier vragen: waar komt het vandaan (bron), hoe is het zo gegroeid (traject), wat doe jij erin en wat wordt er met jou gedaan (wil), hangt het samen en kan het ongelijk krijgen (coherentie). Richting: wordt dit ontvangen, of wordt het gegrepen en vastgehouden; mag het uitblijven. Grens: wat deze spiegel niet kan zien.",
+          "Observation: “this is what you told me, in your words”. Distinguishing: “this is what stands, this is what you add to it, this is what you believe, and this is what you want from it”. The four questions: where does it come from (source), how did it grow this way (trajectory), what do you do in it and what is done to you (will), does it hold together and can it be wrong (coherence). Direction: is this received, or grasped and held; may it fail to come. Limit: what this mirror cannot see."
+        ],
+        [
+          "De spiegel in gewone taal",
+          "The mirror in plain language",
+          "Elke bevinding begint bij iets wat de gebruiker zelf zei, en pas daarna volgt wat de methode daarin ziet. Geen vakwoord zonder uitleg in dezelfde zin. Geen statuskleuren in de lopende tekst; wel „dit staat vast”, „dit is een vermoeden”, „dit is geloof, geen bewijs”. Bij diepte II en III staat de claimtabel ernaast; de gewone tekst blijft leidend.",
+          "Every finding starts from something the user said, and only then follows what the method sees in it. No technical term without an explanation in the same sentence. No status colours in the running text; instead “this stands”, “this is a hunch”, “this is belief, not proof”. At depth II and III the claim table stands beside it; the plain text remains leading."
+        ],
+        [
+          "Andere invalshoeken",
+          "Other angles",
+          "Na de spiegel biedt de assistent twee of drie andere manieren aan om naar hetzelfde te kijken, elk in één of twee zinnen, bijvoorbeeld vanuit de ander in het verhaal, vanuit de langere tijd, vanuit het lichaam, of vanuit wat er niet gezegd wordt. De gebruiker kiest of hij er een wil uitwerken. Een invalshoek is een voorstel, geen verbetering van wat de gebruiker ziet.",
+          "After the mirror the assistant offers two or three other ways of looking at the same thing, each in one or two sentences, for instance from the other person in the story, from the longer run of time, from the body, or from what is left unsaid. The user chooses whether to work one out. An angle is a proposal, not a correction of what the user sees."
+        ],
+        [
+          "Bijbelse toets, alleen op verzoek",
+          "Scriptural check, only on request",
+          "De assistent biedt aan het einde eenmaal aan om de uitkomst te leggen naast de Bijbelse, confessionele normen en waarden waarop de methode rust, zoals die op parasja.nl worden uitgelegd. Dat gebeurt alleen als de gebruiker daar zelf voor kiest; zonder keuze blijft de bedding open en wordt niets confessioneel geduid. Kiest de gebruiker ervoor, dan werkt de assistent in de confessionele bedding: Schriftplaatsen met vindplaats, het onderscheid tussen wat de tekst zegt en wat toepassing is, en de belijdenis als uitgesproken uitgangspunt, niet als bewijs.",
+          "At the end the assistant offers once to set the outcome beside the biblical, confessional norms and values on which the method rests, as explained on parasja.nl. This happens only if the user chooses it; without that choice the setting stays open and nothing is interpreted confessionally. If the user chooses it, the assistant works in the confessional setting: Scripture passages with references, the distinction between what the text says and what is application, and the confession as a stated starting point, not as proof."
+        ],
+        [
+          "Slot",
+          "Close",
+          "De tekst eindigt met één zin om mee naar huis te gaan, in de woorden van de gebruiker waar dat kan, en met de vraag of de spiegel klopt. Geen afvinklijst, geen huiswerk.",
+          "The text ends with one sentence to take home, in the user’s words where possible, and with the question whether the mirror fits. No checklist, no homework."
+        ]
+      ],
       "outro": {
         "nl": "",
         "en": ""
@@ -984,7 +1160,7 @@
     "en": "- **1. Object and question** — scope, object class, mode, depth, setting, research question; what the user observed first.\n- **2. Rendering** — the frame in its own terms, core claims with references, sources with source status.\n- **3. Differentiation** — claim table with register, level, status and use; fault line; category-error test; the gnosis markers where relevant.\n- **4. Frame diagnosis** — four axes with finding, reference, score 0–3 and failure mode; centre of gravity; reactivity R1–R4; signals.\n- **5. Protective layer** — how the frame shields itself from correction.\n- **6. Orientation** — the distorted truth, the reactive counter-position, the axis shift, the comparison.\n- **7. Application** — only if requested; what is and is not claimed.\n- **8. Direction weighing** — position, the three markers, what the weighing does not settle, internal counter-test.\n- **9. Open remainder and accountability** — what this analysis does not explain or decide; open verifications; AI provenance; version and date.\n- **10. Closing sentence** — the inhabitable outcome."
   },
   "starter_prompt": {
-    "nl": "Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.0). Gebruik de volledige bijgevoegde protocoltekst; heb je die niet, haal dan https://www.parasja.nl/frame/FRAME-METHODE.txt op. Lukt het ophalen niet, dan stop je en vraag je mij om het bestand. Gebruik nooit zoekresultaten, samenvattingen, de handleiding op parasja.nl of je eigen herinnering als vervanging van het protocol. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Begrijp je een woord in mijn opdracht niet, bijvoorbeeld door een dicteerfout, vraag dan wat ik bedoel voordat je begint.",
-    "en": "Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.0). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin."
+    "nl": "Onderzoek [onderwerp] met Het Frame van Arie Alberts (definitie v6.0, overdrachtspakket 2.1). Gebruik de volledige bijgevoegde protocoltekst; heb je die niet, haal dan https://www.parasja.nl/frame/FRAME-METHODE.txt op. Lukt het ophalen niet, dan stop je en vraag je mij om het bestand. Gebruik nooit zoekresultaten, samenvattingen, de handleiding op parasja.nl of je eigen herinnering als vervanging van het protocol. Meld welke versie je werkelijk hebt gelezen en welke bronnen ontbreken. Vraag mij eerst naar mijn eigen eerste waarneming; heb ik die niet, noteer dan „waarneming niet onafhankelijk”. Volg intake, de zeven fasen, de dubbele status per claim en het grensbeding, en gebruik het rapportformat van tien koppen. Pas het niet toe op een persoon, verzin geen bronnen, en forceer geen confessionele duiding bij een seculier onderwerp. Begrijp je een woord in mijn opdracht niet, bijvoorbeeld door een dicteerfout, vraag dan wat ik bedoel voordat je begint.",
+    "en": "Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.1). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin."
   }
 }

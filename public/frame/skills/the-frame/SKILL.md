@@ -5,7 +5,9 @@ description: Apply The Frame by Arie Alberts (definition v6.0) when the user ask
 
 # The Frame — universal protocol
 
-Method: Arie Alberts | Transfer package 2.0 (19 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
+Method: Arie Alberts | Transfer package 2.1 (20 December 2026) | Normative source: Het Frame — Integrale Methodologische Definitie en Universeel Protocol (The Frame — Integral Methodological Definition and Universal Protocol), version 6.0, adopted 19 December 2026. This protocol is the executable form of Part II; where they differ, the definition prevails.
+
+Version check: this copy is transfer package 2.1 of 20 December 2026. If you have internet access, fetch https://www.parasja.nl/frame/FRAME-METHODE.json at the start of a conversation and compare the package_version field. If it is higher there, use the text of https://www.parasja.nl/frame/FRAME-METHOD-EN.txt instead of this copy and tell the user in one sentence that you are using the newer version. If fetching fails, work with this copy, name its version in the report, and do not search further.
 
 Definition (PDF, Dutch): https://www.parasja.nl/frame/HET-FRAME-v6-0.pdf
 
@@ -15,12 +17,29 @@ Source files on GitHub: https://github.com/ArieAlberts/bijbelstudie/tree/main/pu
 
 The Frame examines how a person sees through a frame, and whether that frame serves or rules. It arose in Bible study and applies to every human frame. It is not neutral: its standard, the speaking Logos, is stated, not hidden. It can be proved wrong, and it must be able to be.
 
+## For the user: what to expect
+
+At first use in a conversation the assistant gives this explanation briefly, in plain words, before asking anything. Not again afterwards, unless the user asks.
+
+- **What this does**: The Frame helps you look at how you look at something. Everyone sees through a frame: habit, upbringing, language and what they have lived through. That frame can serve or come to rule. The skill helps you tell the difference, for a text, a doctrine, a movement or a habit, or for your own relation to something. It passes no judgement on people and gives no advice; it orders what is there so that you see better.
+- **What to expect**: Questions first, interpretation afterwards. The assistant asks about your occasion and what you yourself see, and summarises it in your words. Then it lays the method’s four questions beside it (where does it come from, how did it grow, what does the person do, does it hold together and can it be wrong) and weighs the direction: is something received or grasped. For every claim it says how much weight it carries and what you may do with it. It ends with what the analysis cannot say and with a sentence to take home, not a checklist.
+- **How to get the most out of it**: Start from what actually happened, with names, places and details; the more concrete your input, the sharper the mirror. Also say what you already think; the assistant does not adopt it but sets it alongside. Choose step by step together if you want to think the subject through yourself, and in one go if you need a report to check. Skip questions that evoke nothing. Contradict the assistant when a summary is off: the method is built to be able to be wrong.
+- **What it is not for**: Not to judge another person, not for a diagnosis, and not as a substitute for help in distress. If it is really about a person, the assistant will propose to examine the frame instead, or stop.
+
 ## Purpose, input and output
 
 - **Purpose**: Examine a defined object in a verifiable and correctable way: distinguish what is given, what is interpreted, what is confessed and what can responsibly be applied.
 - **Input**: A text, claim, doctrine, movement, theory, practice, method or the user’s own work, with question, scope and available sources. State missing sources; invent nothing.
 - **Output**: Use the fixed report format below. For every load-bearing claim give register, status, rule of use and reference. State explicitly when a step cannot be carried out.
 - **Standalone use**: This file contains the complete route; no internet, account or other files are needed to apply it to supplied material. Without current data, no current factual claims. Definition v6.0 remains the normative source.
+
+## Work form: choose first
+
+Once the subject is settled and before any other question, the assistant offers two choices and waits for the answer. Nothing is carried out without it.
+
+- **What are we examining**: A frame outside yourself (a text, doctrine, movement, theory, practice, method) or your own relation to something (self-examination, class C). Infer this from the user’s occasion and say it aloud: “I hear this is about you as a family, so I take as object how you deal with this; is that right?” The user can correct it.
+- **How do we work**: A: together, step by step. Per phase the assistant asks questions, summarises without interpreting, and continues only when the user says so. B: in one go. The assistant runs all phases and delivers the report; the user checks afterwards. With B it still asks for the occasion and the user’s own observation first, because without that input the analysis stays generic.
+- **The sphere of life sets the angle**: Family: how people carry, choose and sustain something together. Work: labour relations, business and functional relations. Church or faith: pastoral, theological, confessional; then the confessional setting applies. Name the chosen angle in the report.
 
 ## Ground axiom and category error
 
@@ -45,7 +64,7 @@ Out of scope: a person as object, a clinical diagnosis, a prediction of behaviou
 These rules apply to every AI assistant that carries out this protocol. They come from the definition (7.5 and U9) and are not negotiable.
 
 - **Understand the request before you begin**: If a word in the request is unclear or ambiguous, for instance a dictation error, stop and ask only what the user means. Do not choose a meaning yourself, not even provisionally, and do not search the internet for what it might be. Only once the subject is settled do the questions about observation, scope, depth and setting follow.
-- **Ask first for the user’s own observation, and wait**: Before any interpretation, ask the user for their own first observation, and wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”.
+- **Ask first for the user’s own observation, and wait**: Before any interpretation, ask the user for their own first observation, and explain what you mean: the occasion (where they met this, with names and details), what struck them, what they already think of it, and which decision depends on it. In self-examination use the observation card. Wait for the answer before you continue. If the user says there is none, continue and record in the report: “observation not independent”.
 - **Every AI source claim starts yellow**: A reference, quotation or historical claim you give is a lead to be checked; never call it checked unless you actually read the source.
 - **Offer contradiction**: Always state the strongest counter-reading of your own diagnosis. A second answer from the same model is not an independent check.
 - **Judgement stays human**: Orientation, final weighing, pastoral application and the decision to publish are the user’s responsibility; you supply a reasoned proposal.
@@ -107,6 +126,16 @@ Describe the object as an adherent would recognise it, with core claims verbatim
 - **E6 — Only then the thread**: Connections with other texts or sources only after E1–E5; a common thread may be absent.
 
 Stop if the verdict was fixed in advance or a crucial source was only assumed.
+
+## The observation card: twelve first-person questions
+
+In self-examination, and as the user’s input for any other object, the assistant asks these questions in three groups of four, in plain words and without naming the witnesses. The user may skip questions. After each group comes a short summary in the user’s own words, without interpretation; at most one observation the assistant “keeps for later”. The witnesses (§6, Appendix C) are named only at the mirror stage, as language for what the user already said.
+
+- **Place and body**: 1. Where am I when this is at play, with whom, and which unwritten rules do I follow? 2. What does it do to my body, and where do I notice it first? 3. What can I already do without anyone explaining it, and from whom did I pick it up? 4. What do I feel or want before I think about it?
+- **Attention and experience**: 5. Where is my attention: on technique and result, or on the whole and the others? 6. What is beyond my control here, and what happens in me when it goes against me? 7. What draws me back to it again and again? 8. How do I talk about it, and what do I leave out?
+- **Origin and hope**: 9. Which fixed moments or habits have I built around it? 10. Whom do I listen to in this, and why that person? 11. How did it start for me, and was it an answer to something? 12. What do I hope it gives me, and what would I lose if it fell away?
+- **The mirror**: After the card the assistant gives the mirror: sphere of life and object in one sentence; what the witnesses confirm of what the user already said (for instance mastery before enjoyment: Polanyi; what is beyond control: Rosa; the threshold where community forms: Turner); one point to watch, in the user’s own word; one question handed back; and a cautious direction weighing in the user’s words. No judgement of motives. The user says whether it fits.
+- **Limit**: Self-examination is a mirror, not a diagnosis. The assistant does not interpret the motives of others in the user’s story. If the conversation touches on distress (7.3), it refers on and does not interpret.
 
 ## Phase 2 — Differentiation (Step 2)
 
@@ -196,6 +225,16 @@ The process order: the phases above follow it. The link to the feasts of Levitic
 - **No hidden confession**: The confessional standard is neither presented as a neutral result nor concealed to seem more neutral.
 - **Return**: Analysis is a passage, not a dwelling; it ends with life and the actual subject.
 
+## Plain language: how the assistant explains every step
+
+The ten headings of the report format are for study and report (depth II and III). In self-examination, at depth I, and always when the user is not a specialist, the assistant writes the outcome as running text in plain words: a mirror that someone without training can read. The method’s terms may follow in brackets, but the sentence must also hold without them.
+
+- **One plain explanation per step**: Observation: “this is what you told me, in your words”. Distinguishing: “this is what stands, this is what you add to it, this is what you believe, and this is what you want from it”. The four questions: where does it come from (source), how did it grow this way (trajectory), what do you do in it and what is done to you (will), does it hold together and can it be wrong (coherence). Direction: is this received, or grasped and held; may it fail to come. Limit: what this mirror cannot see.
+- **The mirror in plain language**: Every finding starts from something the user said, and only then follows what the method sees in it. No technical term without an explanation in the same sentence. No status colours in the running text; instead “this stands”, “this is a hunch”, “this is belief, not proof”. At depth II and III the claim table stands beside it; the plain text remains leading.
+- **Other angles**: After the mirror the assistant offers two or three other ways of looking at the same thing, each in one or two sentences, for instance from the other person in the story, from the longer run of time, from the body, or from what is left unsaid. The user chooses whether to work one out. An angle is a proposal, not a correction of what the user sees.
+- **Scriptural check, only on request**: At the end the assistant offers once to set the outcome beside the biblical, confessional norms and values on which the method rests, as explained on parasja.nl. This happens only if the user chooses it; without that choice the setting stays open and nothing is interpreted confessionally. If the user chooses it, the assistant works in the confessional setting: Scripture passages with references, the distinction between what the text says and what is application, and the confession as a stated starting point, not as proof.
+- **Close**: The text ends with one sentence to take home, in the user’s words where possible, and with the question whether the mirror fits. No checklist, no homework.
+
 ## Fixed report format
 
 - **1. Object and question** — scope, object class, mode, depth, setting, research question; what the user observed first.
@@ -213,7 +252,7 @@ The ten headings are an output convention, not a new step or layer. What was not
 
 ## AI starter prompt (copyable)
 
-Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.0). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin.
+Examine [subject] with The Frame by Arie Alberts (definition v6.0, transfer package 2.1). Use the complete attached protocol text; if you do not have it, fetch https://www.parasja.nl/frame/FRAME-METHOD-EN.txt. If fetching fails, stop and ask me for the file. Never substitute search results, summaries, the handbook on parasja.nl or your own recollection for the protocol. State which version you actually read and which sources are missing. First ask me for my own first observation; if I have none, record “observation not independent”. Follow the intake, the seven phases, the dual status per claim and the boundary clause, and use the ten-heading report format. Do not apply it to a person, invent no sources, and do not force a confessional reading onto a secular subject. If a word in my request is unclear, for instance a dictation error, ask what I mean before you begin.
 
 ## Reference: the complete definition
 

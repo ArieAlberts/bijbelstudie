@@ -1,6 +1,6 @@
 # Het Frame / The Frame — onafhankelijke AI-uitvoeringstest
 
-Testprotocol 2.1, 20 december 2026. Redactionele test van overdrachtspakket 2.0 (definitie v6.0), geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
+Testprotocol 2.1, 20 december 2026. Redactionele test van overdrachtspakket 2.1 (definitie v6.0), geen onderdeel van de normatieve methode. Bron: https://www.parasja.nl/frame/ (EN: https://www.parasja.nl/frame/en/). Auteur methodiek: Arie Alberts.
 
 ## Drie afzonderlijke tests per model
 
