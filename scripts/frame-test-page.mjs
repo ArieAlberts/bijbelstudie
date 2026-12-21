@@ -20,8 +20,20 @@ export const TEST={
   s1Examples:'Voorbeelden: waterskiën met de kinderen, elke avond het journaal kijken, een nieuwe baan overwegen, een cursus die je wilt volgen, het gesprek na de kerkdienst.',
   s2Title:'Stap 2. Welke AI gebruik je?',
   s2Lead:'Kies hieronder. Je komt dan bij de uitleg die bij jou past. Bij alle drie werkt het ook met een gratis account.',
-  choices:[['#chatgpt','ChatGPT'],['#gemini','Gemini'],['#claude','Claude'],['#geen','Ik heb geen AI of weet het niet']],
+  choices:[['#chatgpt','ChatGPT'],['#gemini','Gemini'],['#claude','Claude'],['#geen','Ik heb geen AI of weet het niet'],['#zonder-ai','Ik wil geen AI gebruiken']],
   fileHref:'/frame/FRAME-METHODE.txt',
+  noai:{title:'Zonder AI: de vragen op papier',
+    lead:['Wil je bewust geen AI gebruiken? Dat kan. De methode vraagt alleen dat de waarneming van jou zelf komt; wie de vragen stelt, maakt niet uit. Hieronder staan dezelfde twaalf vragen. Vul ze hier in, of kopieer ze en stuur je antwoorden via WhatsApp of e-mail.','Antwoord in je eigen woorden, kort mag, en een vraag overslaan mag ook. Ik lees je antwoorden zelf en stuur je, als je dat wilt, terug wat ik erin zie. Jij zegt dan of het klopt. Er is geen goed of fout.'],
+    subjectLabel:'Je onderwerp, en waarom juist nu?',
+    groups:[['Plaats en lichaam',['Waar ben je als dit speelt, met wie, en naar welke ongeschreven regels voeg je je?','Wat doet het met je lichaam, en waar merk je dat het eerst?','Wat kun je al zonder dat iemand het je heeft uitgelegd, en van wie heb je dat afgekeken?','Wat voel of wil je nog voordat je erover nadenkt?']],
+      ['Aandacht en beleving',['Waar is je aandacht: bij techniek en resultaat, of bij het geheel en de anderen?','Wat heb je hier niet in de hand, en wat gebeurt er in je als dat tegenzit?','Wat trekt je er steeds opnieuw naartoe?','Hoe vertel je erover, en wat laat je dan weg?']],
+      ['Herkomst en hoop',['Welke vaste momenten of gewoontes heb je eromheen gemaakt?','Naar wie luister je hierin, en waarom juist naar hem of haar?','Hoe is het bij jou begonnen, en was het ergens een antwoord op?','Wat hoop je dat het je geeft, en wat zou je verliezen als het wegviel?']]],
+    copyTitle:'Liever via WhatsApp of e-mail?',copyLead:'Kopieer de vragen hieronder, stuur ze naar jezelf of naar degene die meedoet, en stuur de antwoorden terug naar degene van wie je de link kreeg, of via het <a href="/nl/contact.html">contactformulier</a>.',
+    copyIntro:'Twaalf vragen van Het Frame (Arie Alberts, parasja.nl/frame/testen). Kies iets uit je eigen leven waar je over nadenkt, geen ander mens. Antwoord in je eigen woorden; overslaan mag.\n\nJe onderwerp, en waarom juist nu?\n',
+    subject:'Test Het Frame: vragenlijst zonder AI'},
+  consent:{how:'Hoe wil je dit insturen?',howOpts:['Anoniem','Met mijn naam'],
+    mirror:'Ik wil terugkrijgen wat Arie erin ziet (de spiegel).',results:'Ik wil op de hoogte blijven van de uitkomsten van het onderzoek.',
+    emailNote:'Vul je e-mail in als je een van de twee vakjes aankruist. Je adres wordt alleen daarvoor gebruikt.'},
   platforms:[
    ['chatgpt','ChatGPT','Werkt met een gratis account.',[
      'Download het bestand <a href="/frame/FRAME-METHODE.txt" download>FRAME-METHODE.txt</a> en onthoud waar het staat (meestal in de map Downloads).',
@@ -51,7 +63,7 @@ export const TEST={
   expectTitle:'Wat kun je verwachten?',
   expect:['De AI begint met een korte uitleg en vraagt of je samen stap voor stap wilt werken of alles in één keer wilt. Kies voor deze test: samen, stap voor stap.','Daarna vraagt de AI naar jouw eigen waarneming: wat de aanleiding was, wat je opviel, wat je er zelf van vindt. Antwoord in je eigen woorden. Een vraag overslaan mag.','Aan het eind krijg je een spiegel in gewone taal en een paar andere invalshoeken. Vraag gerust door.','Het hoeft niet perfect te gaan. Als het vastloopt of raar wordt, is juist dat nuttig om te horen.'],
   s4Title:'Stap 4. Vertel hoe het ging',
-  s4Lead:'Vijf korte vragen en twee vakken om te schrijven. Je naam en e-mail mag je leeg laten.',
+  s4Lead:'Vijf korte vragen en twee vakken om te schrijven. Anoniem insturen mag.',
   subject:'Test Het Frame: terugkoppeling via parasja.nl',
   q:{ai:'Welke AI heb je gebruikt?',aiOpts:['ChatGPT','Gemini','Claude','Anders'],
      plan:'Had je een betaald abonnement?',planOpts:['Ja','Nee','Weet ik niet'],
@@ -61,7 +73,7 @@ export const TEST={
      stuck:'Waar liep het vast, of waar werd het onduidelijk?',change:'Wat zou je veranderen?',
      time:'Hoe lang duurde het?',timeOpts:['Korter dan een kwartier','Een kwartier tot een half uur','Een half uur tot een uur','Langer dan een uur'],
      transcript:'Wil je het hele gesprek meesturen? Kopieer het en plak het hier (mag leeg).',
-     name:'Je naam (mag leeg)',email:'Je e-mail (mag leeg; alleen als ik je bij vragen mag benaderen)',
+     name:'Je naam (mag leeg)',email:'Je e-mail',
      send:'Versturen',privacy:'Je antwoorden gaan alleen naar Arie Alberts en worden gebruikt om de methode te verbeteren.'},
   thanksTitle:'Dank je wel',
   thanksText:['Je antwoorden zijn verstuurd.','Ken je nog iemand die mee wil testen? Stuur dan deze link door: <a href="https://www.parasja.nl/frame/testen/">www.parasja.nl/frame/testen/</a>.','Wil je meer weten over de methode? Lees <a href="/nl/het-frame/">Het Frame</a> of de <a href="/frame/HET-FRAME-v6-0.pdf">volledige definitie (PDF)</a>.'],
@@ -82,8 +94,20 @@ export const TEST={
   s1Examples:'Examples: water-skiing with the children, watching the news every evening, considering a new job, a course you want to take, the conversation after the church service.',
   s2Title:'Step 2. Which AI do you use?',
   s2Lead:'Choose below and you will land on the instructions that fit you. All three also work with a free account.',
-  choices:[['#chatgpt','ChatGPT'],['#gemini','Gemini'],['#claude','Claude'],['#none','I have no AI or do not know']],
+  choices:[['#chatgpt','ChatGPT'],['#gemini','Gemini'],['#claude','Claude'],['#none','I have no AI or do not know'],['#without-ai','I prefer not to use AI']],
   fileHref:'/frame/FRAME-METHOD-EN.txt',
+  noai:{title:'Without AI: the questions on paper',
+    lead:['Do you deliberately avoid AI? That is fine. The method only asks that the observation comes from you yourself; who asks the questions does not matter. Below are the same twelve questions. Fill them in here, or copy them and send your answers by WhatsApp or e-mail.','Answer in your own words, briefly if you like, and skipping a question is fine. I read your answers myself and, if you want, send back what I see in them. You then say whether it fits. There is no right or wrong.'],
+    subjectLabel:'Your subject, and why now?',
+    groups:[['Place and body',['Where are you when this is at play, with whom, and which unwritten rules do you follow?','What does it do to your body, and where do you notice it first?','What can you already do without anyone explaining it, and from whom did you pick it up?','What do you feel or want before you think about it?']],
+      ['Attention and experience',['Where is your attention: on technique and result, or on the whole and the others?','What is beyond your control here, and what happens in you when it goes against you?','What draws you back to it again and again?','How do you talk about it, and what do you leave out?']],
+      ['Origin and hope',['Which fixed moments or habits have you built around it?','Whom do you listen to in this, and why that person?','How did it start for you, and was it an answer to something?','What do you hope it gives you, and what would you lose if it fell away?']]],
+    copyTitle:'Prefer WhatsApp or e-mail?',copyLead:'Copy the questions below, send them to yourself or to the person taking part, and send the answers back to whoever gave you the link, or through the <a href="/en/contact.html">contact form</a>.',
+    copyIntro:'Twelve questions from The Frame (Arie Alberts, parasja.nl/frame/en/test). Pick something from your own life you think about, not another person. Answer in your own words; skipping is fine.\n\nYour subject, and why now?\n',
+    subject:'Test The Frame: questionnaire without AI'},
+  consent:{how:'How do you want to send this?',howOpts:['Anonymously','With my name'],
+    mirror:'I would like to receive what Arie sees in it (the mirror).',results:'I would like to be kept informed of the outcomes of the study.',
+    emailNote:'Fill in your e-mail if you tick either box. Your address is used only for that.'},
   platforms:[
    ['chatgpt','ChatGPT','Works with a free account.',[
      'Download the file <a href="/frame/FRAME-METHOD-EN.txt" download>FRAME-METHOD-EN.txt</a> and remember where it is (usually the Downloads folder).',
@@ -113,7 +137,7 @@ export const TEST={
   expectTitle:'What to expect',
   expect:['The AI starts with a short explanation and asks whether you want to work together step by step or get everything at once. For this test choose: together, step by step.','Then the AI asks for your own observation: what the occasion was, what struck you, what you think of it yourself. Answer in your own words. Skipping a question is fine.','At the end you get a mirror in plain words and a few other angles. Feel free to ask further.','It does not have to go perfectly. If it gets stuck or strange, that is exactly what is useful to hear.'],
   s4Title:'Step 4. Tell us how it went',
-  s4Lead:'Five short questions and two boxes to write in. Name and e-mail may stay empty.',
+  s4Lead:'Five short questions and two boxes to write in. You may send it anonymously.',
   subject:'Test The Frame: feedback via parasja.nl',
   q:{ai:'Which AI did you use?',aiOpts:['ChatGPT','Gemini','Claude','Other'],
      plan:'Did you have a paid plan?',planOpts:['Yes','No','Not sure'],
@@ -123,7 +147,7 @@ export const TEST={
      stuck:'Where did it get stuck, or where did it become unclear?',change:'What would you change?',
      time:'How long did it take?',timeOpts:['Less than fifteen minutes','Fifteen to thirty minutes','Half an hour to an hour','More than an hour'],
      transcript:'Would you like to send the whole conversation? Copy it and paste it here (may stay empty).',
-     name:'Your name (may stay empty)',email:'Your e-mail (may stay empty; only if I may contact you with questions)',
+     name:'Your name (may stay empty)',email:'Your e-mail',
      send:'Send',privacy:'Your answers go only to Arie Alberts and are used to improve the method.'},
   thanksTitle:'Thank you',
   thanksText:['Your answers have been sent.','Do you know someone else who would like to test? Pass on this link: <a href="https://www.parasja.nl/frame/en/test/">www.parasja.nl/frame/en/test/</a>.','Want to know more about the method? Read <a href="/en/the-frame/">The Frame</a> or the <a href="/frame/HET-FRAME-v6-0.pdf">full definition (PDF, Dutch)</a>.'],
@@ -143,6 +167,21 @@ export function testPage(lang,site,esc,starter){
   const radios=(name,label,opts,other)=>'<fieldset><legend>'+esc(label)+'</legend>'+opts.map((o,i)=>'<label class="opt"><input type="radio" name="'+name+'" value="'+esc(o)+'"'+(i===0?' required':'')+'>'+esc(o)+'</label>').join('')+(other?'<input type="text" name="'+name+'_other" aria-label="'+esc(other)+'" placeholder="'+esc(other)+'">':'')+'</fieldset>';
   const area=(name,label)=>'<label class="block" for="'+name+'">'+esc(label)+'</label><textarea class="field" id="'+name+'" name="'+name+'"></textarea><div style="height:18px"></div>';
   const promptText=t.prompt(starter);
+  const c=t.consent,n=t.noai;
+  const consent=(pfx)=>'<fieldset><legend>'+esc(c.how)+'</legend>'+c.howOpts.map((o,i)=>'<label class="opt"><input type="radio" name="how" value="'+esc(o)+'"'+(i===0?' checked':'')+'>'+esc(o)+'</label>').join('')+'</fieldset>'
+    +'<label class="block" for="'+pfx+'name">'+esc(q.name)+'</label><input type="text" id="'+pfx+'name" name="name"><div style="height:18px"></div>'
+    +'<fieldset><label class="opt"><input type="checkbox" name="wants_mirror" value="ja" class="needs-email">'+esc(c.mirror)+'</label><label class="opt"><input type="checkbox" name="wants_results" value="ja" class="needs-email">'+esc(c.results)+'</label></fieldset>'
+    +'<label class="block" for="'+pfx+'email">'+esc(q.email)+'</label><input type="email" id="'+pfx+'email" name="email" class="email-field"><p class="small">'+esc(c.emailNote)+'</p>';
+  let qn=0;
+  const noaiCopy=n.copyIntro+n.groups.map(([g,qs])=>'\n'+g+'\n'+qs.map(x=>(++qn)+'. '+x).join('\n')).join('\n')+'\n';
+  qn=0;
+  const noaiSection='<section class="card" id="'+(lang==='nl'?'zonder-ai':'without-ai')+'"><h3>'+esc(n.title)+'</h3>'+n.lead.map(x=>'<p>'+esc(x)+'</p>').join('')
+    +'<form action="https://api.web3forms.com/submit" method="POST">'
+    +'<input type="hidden" name="access_key" value="'+WEB3FORMS_KEY+'"><input type="hidden" name="subject" value="'+esc(n.subject)+'"><input type="hidden" name="from_name" value="Parasja.nl Frame-test"><input type="hidden" name="redirect" value="'+site+t.thanks+'"><input type="hidden" name="page" value="'+site+t.route+'"><input type="hidden" name="route" value="zonder-ai"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">'
+    +'<label class="block" for="n_subject">'+esc(n.subjectLabel)+'</label><textarea class="field" id="n_subject" name="onderwerp" required></textarea><div style="height:18px"></div>'
+    +n.groups.map(([g,qs])=>'<h3>'+esc(g)+'</h3>'+qs.map(x=>{qn++;return '<label class="block" for="q'+qn+'">'+qn+'. '+esc(x)+'</label><textarea class="field" id="q'+qn+'" name="q'+qn+'"></textarea><div style="height:18px"></div>'}).join('')).join('')
+    +consent('n_')+'<button type="submit">'+esc(q.send)+'</button><p class="small">'+esc(q.privacy)+'</p></form>'
+    +'<h3 style="margin-top:28px">'+esc(n.copyTitle)+'</h3><p>'+n.copyLead+'</p><textarea class="prompt" id="questions" readonly style="min-height:200px">'+esc(noaiCopy)+'</textarea><button type="button" class="copybtn" data-for="questions" hidden>'+esc(t.copy)+'</button></section>';
   return head(t,site,t.route,esc(t.title),esc(t.desc),false)
   +'<h1>'+esc(t.h1)+'</h1><p class="lead">'+esc(t.lead)+'</p>'
   +'<h2>'+esc(t.aboutTitle)+'</h2>'+t.about.map(x=>'<p>'+esc(x)+'</p>').join('')
@@ -151,7 +190,8 @@ export function testPage(lang,site,esc,starter){
   +'<h2>'+esc(t.s1Title)+'</h2>'+t.s1.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="small">'+esc(t.s1Examples)+'</p>'
   +'<h2>'+esc(t.s2Title)+'</h2><p>'+esc(t.s2Lead)+'</p><div class="choices">'+t.choices.map(([h,l])=>'<a href="'+h+'">'+esc(l)+'</a>').join('')+'</div>'
   +t.platforms.map(([id,name,state,steps])=>'<section class="card" id="'+id+'"><h3>'+esc(name)+'</h3><p class="state">'+esc(state)+'</p><ol>'+steps.map(x=>'<li>'+x+'</li>').join('')+'</ol></section>').join('')
-  +'<h2>'+esc(t.s3Title)+'</h2><p>'+esc(t.s3Lead)+'</p><textarea class="prompt" id="starter" readonly>'+esc(promptText)+'</textarea><button type="button" id="copy" hidden>'+esc(t.copy)+'</button>'
+  +noaiSection
+  +'<h2>'+esc(t.s3Title)+'</h2><p>'+esc(t.s3Lead)+'</p><textarea class="prompt" id="starter" readonly>'+esc(promptText)+'</textarea><button type="button" class="copybtn" data-for="starter" hidden>'+esc(t.copy)+'</button>'
   +'<section class="card"><h3>'+esc(t.expectTitle)+'</h3><ul>'+t.expect.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></section>'
   +'<h2 id="formulier">'+esc(t.s4Title)+'</h2><p>'+esc(t.s4Lead)+'</p>'
   +'<form class="card" action="https://api.web3forms.com/submit" method="POST">'
@@ -160,10 +200,8 @@ export function testPage(lang,site,esc,starter){
   +area('stuck',q.stuck)+area('change',q.change)
   +'<label class="block" for="time">'+esc(q.time)+'</label><select id="time" name="time">'+q.timeOpts.map(o=>'<option>'+esc(o)+'</option>').join('')+'</select><div style="height:18px"></div>'
   +area('transcript',q.transcript)
-  +'<label class="block" for="name">'+esc(q.name)+'</label><input type="text" id="name" name="name"><div style="height:18px"></div>'
-  +'<label class="block" for="email">'+esc(q.email)+'</label><input type="email" id="email" name="email"><div style="height:18px"></div>'
-  +'<button type="submit">'+esc(q.send)+'</button><p class="small">'+esc(q.privacy)+'</p></form>'
-  +'<script>(function(){var b=document.getElementById("copy"),t=document.getElementById("starter");if(!b||!navigator.clipboard)return;b.hidden=false;b.onclick=function(){navigator.clipboard.writeText(t.value).then(function(){b.textContent='+JSON.stringify(t.copied)+';setTimeout(function(){b.textContent='+JSON.stringify(t.copy)+'},2500)})}})()</script>'
+  +consent('')+'<button type="submit">'+esc(q.send)+'</button><p class="small">'+esc(q.privacy)+'</p></form>'
+  +'<script>(function(){if(navigator.clipboard)document.querySelectorAll(".copybtn").forEach(function(b){b.hidden=false;b.onclick=function(){navigator.clipboard.writeText(document.getElementById(b.dataset.for).value).then(function(){b.textContent='+JSON.stringify(t.copied)+';setTimeout(function(){b.textContent='+JSON.stringify(t.copy)+'},2500)})}});document.querySelectorAll("form").forEach(function(f){var e=f.querySelector(".email-field");if(!e)return;var u=function(){e.required=[].some.call(f.querySelectorAll(".needs-email"),function(x){return x.checked})};f.addEventListener("change",u);u()})})()</script>'
   +foot(t);
 }
 
