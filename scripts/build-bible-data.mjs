@@ -86,7 +86,9 @@ const CHAPTER_MAX_VERSES = {
   "Acts.2": 47,
   "John.1": 51, "John.10": 42, "John.2": 25, "John.4": 54, "John.6": 71, "John.8": 59, "John.10": 42, "John.12": 50, "John.14": 31,
   // Vayechi to Beshalach (Dec 2026 to Jan 2027)
-  "Gen.48": 22, "Gen.49": 33, "1Kgs.2": 46, "John.13": 38, "Exod.1": 22, "Exod.2": 25, "Exod.3": 22, "Exod.4": 31, "Exod.5": 23, "Exod.6": 30, "Isa.27": 13, "Isa.28": 29, "Isa.29": 24, "Exod.7": 25, "Exod.8": 32, "Exod.9": 35, "Isa.66": 24, "Mark.9": 50, "Exod.10": 29, "Exod.11": 10, "Exod.12": 51, "Exod.13": 22, "Jer.46": 28, "John.19": 42, "Exod.14": 31, "Exod.15": 27, "Exod.16": 36, "Exod.17": 16, "Judg.4": 24, "Judg.5": 31, "Matt.14": 36
+  "Gen.48": 22, "Gen.49": 33, "1Kgs.2": 46, "John.13": 38, "Exod.1": 22, "Exod.2": 25, "Exod.3": 22, "Exod.4": 31, "Exod.5": 23, "Exod.6": 30, "Isa.27": 13, "Isa.28": 29, "Isa.29": 24, "Exod.7": 25, "Exod.8": 32, "Exod.9": 35, "Isa.66": 24, "Mark.9": 50, "Exod.10": 29, "Exod.11": 10, "Exod.12": 51, "Exod.13": 22, "Jer.46": 28, "John.19": 42, "Exod.14": 31, "Exod.15": 27, "Exod.16": 36, "Exod.17": 16, "Judg.4": 24, "Judg.5": 31, "Matt.14": 36,
+  // Yitro (30 Jan 2027)
+  "Exod.18": 27, "Exod.19": 25, "Exod.20": 26, "Isa.6": 13, "Isa.7": 25, "Isa.9": 21, "Matt.19": 30
 };
 
 function parseOsisRange(osisStr) {
