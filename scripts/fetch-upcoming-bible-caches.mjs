@@ -21,6 +21,8 @@ const PARASHOT = {
     r('Jer', 46, 13, 28), r('John', 19, 31, 37)],
   beshalach: [r('Exod', 13, 17), r('Exod', 14, 1), r('Exod', 15, 1), r('Exod', 16, 1), r('Exod', 17, 1),
     r('Judg', 4, 4), r('Judg', 5, 1), r('Matt', 14, 22, 33)],
+  yitro: [r('Exod', 18, 1), r('Exod', 19, 1), r('Exod', 20, 1),
+    r('Isa', 6, 1), r('Isa', 7, 1, 6), { ...r('Isa', 9, 5, 6), isa9: true }, r('Matt', 19, 16, 26)],
 };
 
 function decodeEntities(text) {
@@ -131,7 +133,9 @@ async function cached(translation, book, ch) {
 }
 
 const summary = {};
+const ONLY = process.argv[2];
 for (const [id, chapters] of Object.entries(PARASHOT)) {
+  if (ONLY && id !== ONLY) continue;
   const output = {};
   for (const c of chapters) {
     const svVerses = await cached('DSV', c.book, c.ch);
@@ -143,11 +147,20 @@ for (const [id, chapters] of Object.entries(PARASHOT)) {
       throw new Error(`${c.osis} ${c.ch}: DSV has ${svMax} verses, KJV ${kjvMax}; set an explicit range`);
     }
     const prefix = NT.includes(c.osis) ? 'G' : 'H';
-    for (let verse = c.first; verse <= last; verse++) {
+    let shift = 0, first = c.first;
+    if (c.isa9) {
+      // SV follows the Hebrew numbering in Isaiah 9 ("Want een Kind is ons geboren" = 9:5), KJV is one verse later.
+      if (/Kind/.test(svVerses.get(5) || '') && /child is born/i.test(kjvVerses.get(6) || '')) shift = 1;
+      else if (/Kind/.test(svVerses.get(6) || '')) { first = 6; }
+      else throw new Error('Isaiah 9 numbering not recognised');
+      console.log('Isaiah 9: shift=' + shift + ', first=' + first);
+    }
+    const lastV = c.isa9 ? first + 1 : last;
+    for (let verse = first; verse <= lastV; verse++) {
       const vid = c.osis + '.' + c.ch + '.' + verse;
-      if (!svVerses.has(verse) || !kjvVerses.has(verse)) throw new Error(vid + ' missing in DSV or KJV response');
+      if (!svVerses.has(verse) || !kjvVerses.has(verse + shift)) throw new Error(vid + ' missing in DSV or KJV response');
       const sv = parseTaggedVerse(svVerses.get(verse), prefix);
-      const en = removeEnglishMarginalNotes(parseTaggedVerse(kjvVerses.get(verse), prefix));
+      const en = removeEnglishMarginalNotes(parseTaggedVerse(kjvVerses.get(verse + shift), prefix));
       output[vid] = { sv: sv.text, alignments: { sv: sv.alignments }, kjv: englishTokens(en, prefix) };
     }
     console.log(`${id}: ${c.osis} ${c.ch}:${c.first}-${last} (chapter has ${svMax} verses)`);
@@ -157,4 +170,6 @@ for (const [id, chapters] of Object.entries(PARASHOT)) {
   fs.writeFileSync(target, JSON.stringify(output, null, 2) + '\n');
   console.log(`Wrote ${Object.keys(output).length} verses to ${target}`);
 }
-fs.writeFileSync(path.join(ROOT, 'scripts', 'upcoming-chapter-max.json'), JSON.stringify(summary, null, 2) + '\n');
+const sumPath = path.join(ROOT, 'scripts', 'upcoming-chapter-max.json');
+const prev = fs.existsSync(sumPath) ? JSON.parse(fs.readFileSync(sumPath, 'utf8')) : {};
+fs.writeFileSync(sumPath, JSON.stringify({ ...prev, ...summary }, null, 2) + '\n');

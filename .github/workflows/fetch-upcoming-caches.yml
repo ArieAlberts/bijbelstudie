@@ -1,5 +1,5 @@
 name: Fetch upcoming parashot Bible caches
-# One-time snapshot for Vayechi, Shemot, Va'era, Bo and Beshalach on this branch only.
+# One-time snapshots for Vayechi to Yitro on this branch only (argument limits the run to one parasha).
 
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: "20"
       - name: Fetch authentic DSV and KJV data
-        run: node scripts/fetch-upcoming-bible-caches.mjs
+        run: node scripts/fetch-upcoming-bible-caches.mjs yitro
       - name: Commit caches
         run: |
           git config user.name "github-actions[bot]"
@@ -30,6 +30,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No cache changes"
           else
-            git commit -m "Bible data: caches for Vayechi, Shemot, Va'era, Bo, Beshalach"
+            git commit -m "Bible data: cache for Yitro"
             git push
           fi
