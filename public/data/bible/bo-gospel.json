@@ -1,0 +1,3372 @@
+{
+  "study": "bo",
+  "role": "gospel",
+  "osis": "John.19.31-John.19.37",
+  "ref": {
+    "nl": "Johannes 19:31–37",
+    "en": "John 19:31–37"
+  },
+  "testament": "NT",
+  "verses": [
+    {
+      "osis": "John.19.31",
+      "ref": "19:31",
+      "sv": "De Joden dan, opdat de lichamen niet aan het kruis zouden blijven op den sabbat, dewijl het de voorbereiding was (want die dag des sabbats was groot), baden Pilatus, dat hun benen zouden gebroken, en zij weggenomen worden.",
+      "kjv": [
+        {
+          "t": "The",
+          "s": null
+        },
+        {
+          "t": "Jews",
+          "s": "G2453"
+        },
+        {
+          "t": "therefore,",
+          "s": "G3767"
+        },
+        {
+          "t": "because",
+          "s": "G1893"
+        },
+        {
+          "t": "it",
+          "s": null
+        },
+        {
+          "t": "was",
+          "s": "G2258"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "preparation,",
+          "s": "G3904"
+        },
+        {
+          "t": "that",
+          "s": "G3363"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "bodies",
+          "s": "G4983"
+        },
+        {
+          "t": "should",
+          "s": "G3306"
+        },
+        {
+          "t": "not",
+          "s": "G3363"
+        },
+        {
+          "t": "remain",
+          "s": "G3306"
+        },
+        {
+          "t": "upon",
+          "s": "G1909"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "cross",
+          "s": "G4716"
+        },
+        {
+          "t": "on",
+          "s": "G1722"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "sabbath",
+          "s": null
+        },
+        {
+          "t": "day,",
+          "s": "G4521"
+        },
+        {
+          "t": "(for",
+          "s": "G1063"
+        },
+        {
+          "t": "that",
+          "s": "G1565"
+        },
+        {
+          "t": "sabbath",
+          "s": null
+        },
+        {
+          "t": "day",
+          "s": "G4521"
+        },
+        {
+          "t": "was",
+          "s": "G2258"
+        },
+        {
+          "t": "an",
+          "s": null
+        },
+        {
+          "t": "high",
+          "s": "G3173"
+        },
+        {
+          "t": "day,)",
+          "s": "G2250"
+        },
+        {
+          "t": "besought",
+          "s": "G2065"
+        },
+        {
+          "t": "Pilate",
+          "s": "G4091"
+        },
+        {
+          "t": "that",
+          "s": "G2443"
+        },
+        {
+          "t": "their",
+          "s": "G846"
+        },
+        {
+          "t": "legs",
+          "s": "G4628"
+        },
+        {
+          "t": "might",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "broken,",
+          "s": "G2608"
+        },
+        {
+          "t": "and",
+          "s": "G2532"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "might",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "taken",
+          "s": null
+        },
+        {
+          "t": "away.",
+          "s": "G142"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Joden",
+            "charStart": 3,
+            "charEnd": 8,
+            "strong": "G2453",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dan",
+            "charStart": 9,
+            "charEnd": 12,
+            "strong": "G3767",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "opdat",
+            "charStart": 14,
+            "charEnd": 19,
+            "strong": "G2443",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "lichamen",
+            "charStart": 23,
+            "charEnd": 31,
+            "strong": "G4983",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "niet",
+            "charStart": 32,
+            "charEnd": 36,
+            "strong": "G3361",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "aan",
+            "charStart": 37,
+            "charEnd": 40,
+            "strong": "G1909",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kruis",
+            "charStart": 45,
+            "charEnd": 50,
+            "strong": "G4716",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "blijven",
+            "charStart": 58,
+            "charEnd": 65,
+            "strong": "G3306",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "op",
+            "charStart": 66,
+            "charEnd": 68,
+            "strong": "G1722",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "sabbat",
+            "charStart": 73,
+            "charEnd": 79,
+            "strong": "G4521",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dewijl",
+            "charStart": 81,
+            "charEnd": 87,
+            "strong": "G1893",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "voorbereiding",
+            "charStart": 95,
+            "charEnd": 108,
+            "strong": "G3904",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "was",
+            "charStart": 109,
+            "charEnd": 112,
+            "strong": "G2258",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "want",
+            "charStart": 114,
+            "charEnd": 118,
+            "strong": "G1063",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 119,
+            "charEnd": 122,
+            "strong": "G1565",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dag",
+            "charStart": 123,
+            "charEnd": 126,
+            "strong": "G2250",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "sabbats",
+            "charStart": 131,
+            "charEnd": 138,
+            "strong": "G4521",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "was",
+            "charStart": 139,
+            "charEnd": 142,
+            "strong": "G2258",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "groot",
+            "charStart": 143,
+            "charEnd": 148,
+            "strong": "G3173",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "baden",
+            "charStart": 151,
+            "charEnd": 156,
+            "strong": "G2065",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Pilatus",
+            "charStart": 157,
+            "charEnd": 164,
+            "strong": "G4091",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dat",
+            "charStart": 166,
+            "charEnd": 169,
+            "strong": "G2443",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hun",
+            "charStart": 170,
+            "charEnd": 173,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "benen",
+            "charStart": 174,
+            "charEnd": 179,
+            "strong": "G4628",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gebroken",
+            "charStart": 187,
+            "charEnd": 195,
+            "strong": "G2608",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "en",
+            "charStart": 197,
+            "charEnd": 199,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "worden",
+            "charStart": 215,
+            "charEnd": 221,
+            "strong": "G142",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "John.19.32",
+      "ref": "19:32",
+      "sv": "De krijgsknechten dan kwamen, en braken wel de benen des eersten, en des anderen, die met Hem gekruist was;",
+      "kjv": [
+        {
+          "t": "Then",
+          "s": "G3767"
+        },
+        {
+          "t": "came",
+          "s": "G2064"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "soldiers,",
+          "s": "G4757"
+        },
+        {
+          "t": "and",
+          "s": "G2532"
+        },
+        {
+          "t": "brake",
+          "s": "G2608"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "legs",
+          "s": "G4628"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": "G3303"
+        },
+        {
+          "t": "first,",
+          "s": "G4413"
+        },
+        {
+          "t": "and",
+          "s": "G2532"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "other",
+          "s": "G243"
+        },
+        {
+          "t": "which",
+          "s": "G3588"
+        },
+        {
+          "t": "was",
+          "s": null
+        },
+        {
+          "t": "crucified",
+          "s": null
+        },
+        {
+          "t": "with",
+          "s": "G4957"
+        },
+        {
+          "t": "him.",
+          "s": "G846"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "krijgsknechten",
+            "charStart": 3,
+            "charEnd": 17,
+            "strong": "G4757",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dan",
+            "charStart": 18,
+            "charEnd": 21,
+            "strong": "G3767",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "kwamen",
+            "charStart": 22,
+            "charEnd": 28,
+            "strong": "G2064",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "en",
+            "charStart": 30,
+            "charEnd": 32,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "braken",
+            "charStart": 33,
+            "charEnd": 39,
+            "strong": "G2608",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wel",
+            "charStart": 40,
+            "charEnd": 43,
+            "strong": "G3303",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "benen",
+            "charStart": 47,
+            "charEnd": 52,
+            "strong": "G4628",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "eersten",
+            "charStart": 57,
+            "charEnd": 64,
+            "strong": "G4413",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "en",
+            "charStart": 66,
+            "charEnd": 68,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "anderen",
+            "charStart": 73,
+            "charEnd": 80,
+            "strong": "G243",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "die",
+            "charStart": 82,
+            "charEnd": 85,
+            "strong": "G3588",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Hem",
+            "charStart": 90,
+            "charEnd": 93,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "was",
+            "charStart": 103,
+            "charEnd": 106,
+            "strong": "G4957",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "John.19.33",
+      "ref": "19:33",
+      "sv": "Maar komende tot Jezus, als zij zagen, dat Hij nu gestorven was, zo braken zij Zijn benen niet.",
+      "kjv": [
+        {
+          "t": "But",
+          "s": "G1161"
+        },
+        {
+          "t": "when",
+          "s": "G5613"
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "came",
+          "s": "G2064"
+        },
+        {
+          "t": "to",
+          "s": "G1909"
+        },
+        {
+          "t": "Jesus,",
+          "s": "G2424"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "saw",
+          "s": "G1492"
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "he",
+          "s": "G846"
+        },
+        {
+          "t": "was",
+          "s": null
+        },
+        {
+          "t": "dead",
+          "s": "G2348"
+        },
+        {
+          "t": "already,",
+          "s": "G2235"
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "brake",
+          "s": "G2608"
+        },
+        {
+          "t": "not",
+          "s": "G3756"
+        },
+        {
+          "t": "his",
+          "s": "G846"
+        },
+        {
+          "t": "legs:",
+          "s": "G4628"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Maar",
+            "charStart": 0,
+            "charEnd": 4,
+            "strong": "G1161",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "komende",
+            "charStart": 5,
+            "charEnd": 12,
+            "strong": "G2064",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "tot",
+            "charStart": 13,
+            "charEnd": 16,
+            "strong": "G1909",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Jezus",
+            "charStart": 17,
+            "charEnd": 22,
+            "strong": "G2424",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "als",
+            "charStart": 24,
+            "charEnd": 27,
+            "strong": "G5613",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zagen",
+            "charStart": 32,
+            "charEnd": 37,
+            "strong": "G1492",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Hij",
+            "charStart": 43,
+            "charEnd": 46,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "nu",
+            "charStart": 47,
+            "charEnd": 49,
+            "strong": "G2235",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "was",
+            "charStart": 60,
+            "charEnd": 63,
+            "strong": "G2348",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zij",
+            "charStart": 75,
+            "charEnd": 78,
+            "strong": "G2608",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Zijn",
+            "charStart": 79,
+            "charEnd": 83,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "benen",
+            "charStart": 84,
+            "charEnd": 89,
+            "strong": "G4628",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "niet",
+            "charStart": 90,
+            "charEnd": 94,
+            "strong": "G3756",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "John.19.34",
+      "ref": "19:34",
+      "sv": "Maar een der krijgsknechten doorstak Zijn zijde met een speer, en terstond kwam er bloed en water uit.",
+      "kjv": [
+        {
+          "t": "But",
+          "s": "G235"
+        },
+        {
+          "t": "one",
+          "s": "G1520"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "soldiers",
+          "s": "G4757"
+        },
+        {
+          "t": "with",
+          "s": null
+        },
+        {
+          "t": "a",
+          "s": null
+        },
+        {
+          "t": "spear",
+          "s": "G3057"
+        },
+        {
+          "t": "pierced",
+          "s": "G3572"
+        },
+        {
+          "t": "his",
+          "s": "G846"
+        },
+        {
+          "t": "side,",
+          "s": "G4125"
+        },
+        {
+          "t": "and",
+          "s": "G2532"
+        },
+        {
+          "t": "forthwith",
+          "s": "G2117"
+        },
+        {
+          "t": "came",
+          "s": null
+        },
+        {
+          "t": "there",
+          "s": null
+        },
+        {
+          "t": "out",
+          "s": "G1831"
+        },
+        {
+          "t": "blood",
+          "s": "G129"
+        },
+        {
+          "t": "and",
+          "s": "G2532"
+        },
+        {
+          "t": "water.",
+          "s": "G5204"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Maar",
+            "charStart": 0,
+            "charEnd": 4,
+            "strong": "G235",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "een",
+            "charStart": 5,
+            "charEnd": 8,
+            "strong": "G1520",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "krijgsknechten",
+            "charStart": 13,
+            "charEnd": 27,
+            "strong": "G4757",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "doorstak",
+            "charStart": 28,
+            "charEnd": 36,
+            "strong": "G3572",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Zijn",
+            "charStart": 37,
+            "charEnd": 41,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zijde",
+            "charStart": 42,
+            "charEnd": 47,
+            "strong": "G4125",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "speer",
+            "charStart": 56,
+            "charEnd": 61,
+            "strong": "G3057",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "en",
+            "charStart": 63,
+            "charEnd": 65,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "terstond",
+            "charStart": 66,
+            "charEnd": 74,
+            "strong": "G2117",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "bloed",
+            "charStart": 83,
+            "charEnd": 88,
+            "strong": "G129",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "en",
+            "charStart": 89,
+            "charEnd": 91,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "water",
+            "charStart": 92,
+            "charEnd": 97,
+            "strong": "G5204",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "uit",
+            "charStart": 98,
+            "charEnd": 101,
+            "strong": "G1831",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "John.19.35",
+      "ref": "19:35",
+      "sv": "En die het gezien heeft, die heeft het getuigd, en zijn getuigenis is waarachtig; en hij weet, dat hij zegt, hetgeen waar is, opdat ook gij geloven moogt.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": "G2532"
+        },
+        {
+          "t": "he",
+          "s": null
+        },
+        {
+          "t": "that",
+          "s": null
+        },
+        {
+          "t": "saw",
+          "s": "G3708"
+        },
+        {
+          "t": "it",
+          "s": null
+        },
+        {
+          "t": "bare",
+          "s": null
+        },
+        {
+          "t": "record,",
+          "s": "G3140"
+        },
+        {
+          "t": "and",
+          "s": "G2532"
+        },
+        {
+          "t": "his",
+          "s": "G846"
+        },
+        {
+          "t": "record",
+          "s": "G3141"
+        },
+        {
+          "t": "is",
+          "s": "G2076"
+        },
+        {
+          "t": "true:",
+          "s": "G228"
+        },
+        {
+          "t": "and",
+          "s": null
+        },
+        {
+          "t": "he",
+          "s": "G2548"
+        },
+        {
+          "t": "knoweth",
+          "s": "G1492"
+        },
+        {
+          "t": "that",
+          "s": "G3754"
+        },
+        {
+          "t": "he",
+          "s": null
+        },
+        {
+          "t": "saith",
+          "s": "G3004"
+        },
+        {
+          "t": "true,",
+          "s": "G227"
+        },
+        {
+          "t": "that",
+          "s": "G2443"
+        },
+        {
+          "t": "ye",
+          "s": "G5210"
+        },
+        {
+          "t": "might",
+          "s": null
+        },
+        {
+          "t": "believe.",
+          "s": "G4100"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "En",
+            "charStart": 0,
+            "charEnd": 2,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "heeft",
+            "charStart": 18,
+            "charEnd": 23,
+            "strong": "G3708",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "getuigd",
+            "charStart": 39,
+            "charEnd": 46,
+            "strong": "G3140",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "en",
+            "charStart": 48,
+            "charEnd": 50,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zijn",
+            "charStart": 51,
+            "charEnd": 55,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "getuigenis",
+            "charStart": 56,
+            "charEnd": 66,
+            "strong": "G3141",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "is",
+            "charStart": 67,
+            "charEnd": 69,
+            "strong": "G2076",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "waarachtig",
+            "charStart": 70,
+            "charEnd": 80,
+            "strong": "G228",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hij",
+            "charStart": 85,
+            "charEnd": 88,
+            "strong": "G2548",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "weet",
+            "charStart": 89,
+            "charEnd": 93,
+            "strong": "G1492",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dat",
+            "charStart": 95,
+            "charEnd": 98,
+            "strong": "G3754",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zegt",
+            "charStart": 103,
+            "charEnd": 107,
+            "strong": "G3004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "waar",
+            "charStart": 117,
+            "charEnd": 121,
+            "strong": "G227",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "opdat",
+            "charStart": 126,
+            "charEnd": 131,
+            "strong": "G2443",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "gij",
+            "charStart": 136,
+            "charEnd": 139,
+            "strong": "G5210",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "moogt",
+            "charStart": 148,
+            "charEnd": 153,
+            "strong": "G4100",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "John.19.36",
+      "ref": "19:36",
+      "sv": "Want deze dingen zijn geschied, opdat de Schrift vervuld worde: Geen been van Hem zal verbroken worden.",
+      "kjv": [
+        {
+          "t": "For",
+          "s": "G1063"
+        },
+        {
+          "t": "these",
+          "s": null
+        },
+        {
+          "t": "things",
+          "s": "G5023"
+        },
+        {
+          "t": "were",
+          "s": null
+        },
+        {
+          "t": "done,",
+          "s": "G1096"
+        },
+        {
+          "t": "that",
+          "s": "G2443"
+        },
+        {
+          "t": "the",
+          "s": null
+        },
+        {
+          "t": "scripture",
+          "s": "G1124"
+        },
+        {
+          "t": "should",
+          "s": null
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "fulfilled,",
+          "s": "G4137"
+        },
+        {
+          "t": "A",
+          "s": null
+        },
+        {
+          "t": "bone",
+          "s": "G3747"
+        },
+        {
+          "t": "of",
+          "s": null
+        },
+        {
+          "t": "him",
+          "s": "G846"
+        },
+        {
+          "t": "shall",
+          "s": "G4937"
+        },
+        {
+          "t": "not",
+          "s": "G3756"
+        },
+        {
+          "t": "be",
+          "s": null
+        },
+        {
+          "t": "broken.",
+          "s": "G4937"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "Want",
+            "charStart": 0,
+            "charEnd": 4,
+            "strong": "G1063",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "dingen",
+            "charStart": 10,
+            "charEnd": 16,
+            "strong": "G5023",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "geschied",
+            "charStart": 22,
+            "charEnd": 30,
+            "strong": "G1096",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "opdat",
+            "charStart": 32,
+            "charEnd": 37,
+            "strong": "G2443",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Schrift",
+            "charStart": 41,
+            "charEnd": 48,
+            "strong": "G1124",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "worde",
+            "charStart": 57,
+            "charEnd": 62,
+            "strong": "G4137",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Geen",
+            "charStart": 64,
+            "charEnd": 68,
+            "strong": "G3756",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "been",
+            "charStart": 69,
+            "charEnd": 73,
+            "strong": "G3747",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Hem",
+            "charStart": 78,
+            "charEnd": 81,
+            "strong": "G846",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "worden",
+            "charStart": 96,
+            "charEnd": 102,
+            "strong": "G4937",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    },
+    {
+      "osis": "John.19.37",
+      "ref": "19:37",
+      "sv": "En wederom zegt een andere Schrift: Zij zullen zien, in Welken zij gestoken hebben.",
+      "kjv": [
+        {
+          "t": "And",
+          "s": "G2532"
+        },
+        {
+          "t": "again",
+          "s": "G3825"
+        },
+        {
+          "t": "another",
+          "s": "G2087"
+        },
+        {
+          "t": "scripture",
+          "s": "G1124"
+        },
+        {
+          "t": "saith,",
+          "s": "G3004"
+        },
+        {
+          "t": "They",
+          "s": null
+        },
+        {
+          "t": "shall",
+          "s": null
+        },
+        {
+          "t": "look",
+          "s": "G3700"
+        },
+        {
+          "t": "on",
+          "s": "G1519"
+        },
+        {
+          "t": "him",
+          "s": null
+        },
+        {
+          "t": "whom",
+          "s": "G3739"
+        },
+        {
+          "t": "they",
+          "s": null
+        },
+        {
+          "t": "pierced.",
+          "s": "G1574"
+        }
+      ],
+      "alignments": {
+        "sv": [
+          {
+            "surface": "En",
+            "charStart": 0,
+            "charEnd": 2,
+            "strong": "G2532",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "wederom",
+            "charStart": 3,
+            "charEnd": 10,
+            "strong": "G3825",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zegt",
+            "charStart": 11,
+            "charEnd": 15,
+            "strong": "G3004",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "andere",
+            "charStart": 20,
+            "charEnd": 26,
+            "strong": "G2087",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Schrift",
+            "charStart": 27,
+            "charEnd": 34,
+            "strong": "G1124",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "zien",
+            "charStart": 47,
+            "charEnd": 51,
+            "strong": "G3700",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "in",
+            "charStart": 53,
+            "charEnd": 55,
+            "strong": "G1519",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "Welken",
+            "charStart": 56,
+            "charEnd": 62,
+            "strong": "G3739",
+            "status": "source-tagged"
+          },
+          {
+            "surface": "hebben",
+            "charStart": 76,
+            "charEnd": 82,
+            "strong": "G1574",
+            "status": "source-tagged"
+          }
+        ]
+      }
+    }
+  ],
+  "lexicon": {
+    "G2453": {
+      "strong": "G2453",
+      "language": "greek",
+      "lemma": "Ἰουδαῖος",
+      "translit": "Ioudaîos",
+      "gloss_nl": null,
+      "gloss_en": "Judæan, i.e. belonging to Jehudah",
+      "usage_nl": [
+        "joden"
+      ],
+      "usage_en": [
+        "jews",
+        "jews'",
+        "jew-ess",
+        "of judæa"
+      ]
+    },
+    "G3767": {
+      "strong": "G3767",
+      "language": "greek",
+      "lemma": "οὖν",
+      "translit": "oûn",
+      "gloss_nl": null,
+      "gloss_en": "(adverbially) certainly, or (conjunctionally) accordingly",
+      "usage_nl": [
+        "dan",
+        "daarom",
+        "en"
+      ],
+      "usage_en": [
+        "therefore",
+        "and",
+        "wherefore",
+        "then",
+        "so",
+        "and so",
+        "truly",
+        "but",
+        "now then",
+        "so likewise then",
+        "verily"
+      ]
+    },
+    "G2443": {
+      "strong": "G2443",
+      "language": "greek",
+      "lemma": "ἵνα",
+      "translit": "hína",
+      "gloss_nl": null,
+      "gloss_en": "compare G3588 (ὁ)); in order that (denoting the purpose or the result)",
+      "usage_nl": [
+        "dat",
+        "opdat"
+      ],
+      "usage_en": [
+        "that",
+        "to",
+        "albeit",
+        "because",
+        "to the intent that",
+        "lest",
+        "so as",
+        "so that",
+        "for to"
+      ]
+    },
+    "G4983": {
+      "strong": "G4983",
+      "language": "greek",
+      "lemma": "σῶμα",
+      "translit": "sōma",
+      "gloss_nl": null,
+      "gloss_en": "the body (as a sound whole), used in a very wide application, literally or figuratively",
+      "usage_nl": [
+        "lichaams"
+      ],
+      "usage_en": [
+        "body",
+        "bodily",
+        "slave"
+      ]
+    },
+    "G3361": {
+      "strong": "G3361",
+      "language": "greek",
+      "lemma": "μή",
+      "translit": "mḗ",
+      "gloss_nl": null,
+      "gloss_en": "(adverb) not, (conjunction) lest; also (as an interrogative implying a negative answer (whereas G3756 (οὐ) expects an affirmative one)) whether",
+      "usage_nl": [
+        "niet",
+        "niemand",
+        "geen"
+      ],
+      "usage_en": [
+        "not",
+        "no",
+        "neither",
+        "none",
+        "nothing",
+        "any but that",
+        "x forbear",
+        "+ god forbid",
+        "+ lack",
+        "lest",
+        "never",
+        "no x wise in",
+        "nor",
+        "can-not",
+        "that not",
+        "un-taken",
+        "without"
+      ]
+    },
+    "G1909": {
+      "strong": "G1909",
+      "language": "greek",
+      "lemma": "ἐπί",
+      "translit": "epí",
+      "gloss_nl": null,
+      "gloss_en": "properly, meaning superimposition (of time, place, order, etc.), as a relation of distribution (with the genitive case), i.e. over, upon, etc.; of rest (with the dative case) at, on, etc.; of direction (with the accusative case) towards, upon, etc.",
+      "usage_nl": [
+        "bij",
+        "op",
+        "in",
+        "aan",
+        "over",
+        "onder",
+        "tegen",
+        "voor",
+        "boven",
+        "daarbij",
+        "tot",
+        "waarop",
+        "naar",
+        "daarop",
+        "van"
+      ],
+      "usage_en": [
+        "by",
+        "on",
+        "in",
+        "upon",
+        "about",
+        "into",
+        "of",
+        "with",
+        "against",
+        "at",
+        "over",
+        "beside",
+        "inasmuch",
+        "whereon",
+        "to",
+        "for",
+        "being",
+        "unto",
+        "above",
+        "thereon",
+        "about the times",
+        "after",
+        "among",
+        "as long as touching",
+        "x have charge of",
+        "be-",
+        "where-fore",
+        "in a place",
+        "as much as",
+        "the time of",
+        "-to",
+        "because of",
+        "up-on behalf of",
+        "for the space of",
+        "through-out",
+        "un-to-ward"
+      ]
+    },
+    "G4716": {
+      "strong": "G4716",
+      "language": "greek",
+      "lemma": "σταυρός",
+      "translit": "staurós",
+      "gloss_nl": null,
+      "gloss_en": "a stake or post (as set upright), i.e. (specially), a pole or cross (as an instrument of capital punishment); figuratively, exposure to death, i.e. self-denial; by implication, the atonement of Christ",
+      "usage_nl": [
+        "kruis"
+      ],
+      "usage_en": [
+        "cross"
+      ]
+    },
+    "G3306": {
+      "strong": "G3306",
+      "language": "greek",
+      "lemma": "μένω",
+      "translit": "ménō",
+      "gloss_nl": null,
+      "gloss_en": "to stay (in a given place, state, relation or expectancy)",
+      "usage_nl": [
+        "blijven",
+        "bleven",
+        "blijft",
+        "blijve",
+        "blijvende"
+      ],
+      "usage_en": [
+        "abide",
+        "continued",
+        "endureth",
+        "dwelleth",
+        "abideth",
+        "should",
+        "present",
+        "continue",
+        "dwell",
+        "endure",
+        "be present",
+        "remain",
+        "stand",
+        "tarry for",
+        "x thine own"
+      ]
+    },
+    "G1722": {
+      "strong": "G1722",
+      "language": "greek",
+      "lemma": "ἐν",
+      "translit": "en",
+      "gloss_nl": null,
+      "gloss_en": "\"in,\" at, (up-)on, by, etc.",
+      "usage_nl": [
+        "in",
+        "onder",
+        "bij",
+        "te",
+        "op",
+        "ter",
+        "ten",
+        "daarmede",
+        "door",
+        "als",
+        "tot",
+        "toen",
+        "met",
+        "werd",
+        "daarin",
+        "aan"
+      ],
+      "usage_en": [
+        "in",
+        "among",
+        "at",
+        "with",
+        "on",
+        "wherein",
+        "thereon",
+        "by",
+        "while",
+        "toward",
+        "as",
+        "about",
+        "within",
+        "baptized",
+        "when",
+        "therein",
+        "after",
+        "against",
+        "+ almost",
+        "x altogether",
+        "x as",
+        "before",
+        "between",
+        "here-by + all means",
+        "for … sake of",
+        "+ give self wholly to",
+        "here-in-to",
+        "-wardly",
+        "x mightily",
+        "because of",
+        "up-on",
+        "open-ly",
+        "x outwardly",
+        "one",
+        "x quickly",
+        "x shortly",
+        "speedi-ly",
+        "x that",
+        "x there-in",
+        "-on",
+        "through-out",
+        "un-to-ward",
+        "under",
+        "where-with",
+        "with-in"
+      ]
+    },
+    "G4521": {
+      "strong": "G4521",
+      "language": "greek",
+      "lemma": "σάββατον",
+      "translit": "sábbaton",
+      "gloss_nl": null,
+      "gloss_en": "the Sabbath (i.e. Shabbath), or day of weekly repose from secular avocations (also the observance or institution itself); by extension, a se'nnight, i.e. the interval between two Sabbaths; likewise the plural in all the above applications",
+      "usage_nl": [
+        "sabbat"
+      ],
+      "usage_en": [
+        "day",
+        "sabbath day",
+        "week"
+      ]
+    },
+    "G1893": {
+      "strong": "G1893",
+      "language": "greek",
+      "lemma": "ἐπεί",
+      "translit": "epeí",
+      "gloss_nl": null,
+      "gloss_en": "thereupon, i.e. since (of time or cause)",
+      "usage_nl": [
+        "dewijl"
+      ],
+      "usage_en": [
+        "because",
+        "else",
+        "for that then",
+        "-asmuch as",
+        "otherwise",
+        "seeing that",
+        "since",
+        "when"
+      ]
+    },
+    "G3904": {
+      "strong": "G3904",
+      "language": "greek",
+      "lemma": "παρασκευή",
+      "translit": "paraskeuḗ",
+      "gloss_nl": null,
+      "gloss_en": "readiness",
+      "usage_nl": [],
+      "usage_en": [
+        "preparation"
+      ]
+    },
+    "G2258": {
+      "strong": "G2258",
+      "language": "greek",
+      "lemma": "ἦν",
+      "translit": "ēn",
+      "gloss_nl": null,
+      "gloss_en": "I (thou, etc.) was (wast or were)",
+      "usage_nl": [
+        "waren",
+        "geweest",
+        "was",
+        "zich",
+        "wezen",
+        "leerde"
+      ],
+      "usage_en": [
+        "were",
+        "been",
+        "was",
+        "marvelled",
+        "be",
+        "taught",
+        "+ agree",
+        "x have + charge of",
+        "hold",
+        "use",
+        "was-t"
+      ]
+    },
+    "G1063": {
+      "strong": "G1063",
+      "language": "greek",
+      "lemma": "γάρ",
+      "translit": "gár",
+      "gloss_nl": null,
+      "gloss_en": "properly, assigning a reason (used in argument, explanation or intensification; often with other particles)",
+      "usage_nl": [
+        "want"
+      ],
+      "usage_en": [
+        "for",
+        "and",
+        "as",
+        "because that",
+        "but",
+        "even",
+        "indeed",
+        "no doubt",
+        "seeing",
+        "then",
+        "therefore",
+        "verily",
+        "what",
+        "why",
+        "yet"
+      ]
+    },
+    "G1565": {
+      "strong": "G1565",
+      "language": "greek",
+      "lemma": "ἐκεῖνος",
+      "translit": "ekeînos",
+      "gloss_nl": null,
+      "gloss_en": "that one (or (neuter) thing); often intensified by the article prefixed",
+      "usage_nl": [
+        "dierzelfder",
+        "dien",
+        "dezen",
+        "dezelve",
+        "die",
+        "dier",
+        "dit",
+        "diezelfde",
+        "deze",
+        "hij",
+        "dat"
+      ],
+      "usage_en": [
+        "same",
+        "by",
+        "that",
+        "those",
+        "this",
+        "he",
+        "whom",
+        "it",
+        "the other same",
+        "selfsame",
+        "that same",
+        "very",
+        "x their",
+        "x them",
+        "they"
+      ]
+    },
+    "G2250": {
+      "strong": "G2250",
+      "language": "greek",
+      "lemma": "ἡμέρα",
+      "translit": "hēméra",
+      "gloss_nl": null,
+      "gloss_en": "day, i.e. (literally) the time space between dawn and dark, or the whole 24 hours (but several days were usually reckoned by the Jews as inclusive of the parts of both extremes); figuratively, a period (always defined more or less clearly by the context)",
+      "usage_nl": [
+        "dagen",
+        "dage",
+        "dag",
+        "ouderdom",
+        "dagreize"
+      ],
+      "usage_en": [
+        "days",
+        "day",
+        "age",
+        "day's",
+        "+ alway",
+        "mid-day by day",
+        "-ly",
+        "+ for ever",
+        "judgment",
+        "day time",
+        "while",
+        "years"
+      ]
+    },
+    "G3173": {
+      "strong": "G3173",
+      "language": "greek",
+      "lemma": "μέγας",
+      "translit": "mégas",
+      "gloss_nl": null,
+      "gloss_en": "big (literally or figuratively, in a very wide application)",
+      "usage_nl": [
+        "groot",
+        "grote"
+      ],
+      "usage_en": [
+        "great",
+        "sore",
+        "loud",
+        "+ fear exceedingly",
+        "great-est",
+        "high",
+        "large",
+        "mighty",
+        "+ be sore afraid",
+        "strong",
+        "x to years"
+      ]
+    },
+    "G2065": {
+      "strong": "G2065",
+      "language": "greek",
+      "lemma": "ἐρωτάω",
+      "translit": "erōtáō",
+      "gloss_nl": null,
+      "gloss_en": "to interrogate; by implication, to request",
+      "usage_nl": [
+        "hij",
+        "vraagt",
+        "baden",
+        "bidden"
+      ],
+      "usage_en": [
+        "asked",
+        "ask",
+        "desired",
+        "pray",
+        "beseech",
+        "desire",
+        "intreat"
+      ]
+    },
+    "G4091": {
+      "strong": "G4091",
+      "language": "greek",
+      "lemma": "Πιλᾶτος",
+      "translit": "Pilâtos",
+      "gloss_nl": null,
+      "gloss_en": "close-pressed, i.e. firm; Pilatus, a Roman",
+      "usage_nl": [
+        "pilatus"
+      ],
+      "usage_en": [
+        "pilate"
+      ]
+    },
+    "G846": {
+      "strong": "G846",
+      "language": "greek",
+      "lemma": "αὐτός",
+      "translit": "autós",
+      "gloss_nl": null,
+      "gloss_en": "the reflexive pronoun self, used (alone or in the comparative G1438 (ἑαυτοῦ)) of the third person , and (with the proper personal pronoun) of the other persons",
+      "usage_nl": [
+        "hem",
+        "zijn",
+        "hun",
+        "denzelven",
+        "hen",
+        "dezelve",
+        "hij",
+        "hetzelve",
+        "zijner",
+        "zijns",
+        "dat",
+        "ze",
+        "het",
+        "[hem",
+        "hunnen",
+        "haar",
+        "derzelve",
+        "hunlieder",
+        "dengene",
+        "dezen",
+        "zij",
+        "dergenen",
+        "henlieden",
+        "diezelfde",
+        "harer",
+        "dierzelfder",
+        "deze",
+        "dien",
+        "zelf",
+        "dit",
+        "zijnentwil",
+        "zelve"
+      ],
+      "usage_en": [
+        "him",
+        "his",
+        "them",
+        "their",
+        "it",
+        "he",
+        "own",
+        "that",
+        "her",
+        "they",
+        "same",
+        "she",
+        "himself",
+        "thereof",
+        "miracles",
+        "this",
+        "very",
+        "sake",
+        "it-self",
+        "one",
+        "the other",
+        "mine own",
+        "said",
+        "self-",
+        "the same",
+        "him-",
+        "my-",
+        "thy- self",
+        "your-selves",
+        "their-s",
+        "them-selves",
+        "there-at",
+        "- by",
+        "-in",
+        "-into",
+        "-of",
+        "-on",
+        "-with",
+        "these things",
+        "this man",
+        "those",
+        "together",
+        "which"
+      ]
+    },
+    "G4628": {
+      "strong": "G4628",
+      "language": "greek",
+      "lemma": "σκέλος",
+      "translit": "skélos",
+      "gloss_nl": null,
+      "gloss_en": "through the idea of leanness); the leg (as lank)",
+      "usage_nl": [],
+      "usage_en": [
+        "leg"
+      ]
+    },
+    "G2608": {
+      "strong": "G2608",
+      "language": "greek",
+      "lemma": "κατάγνυμι",
+      "translit": "katágnymi",
+      "gloss_nl": null,
+      "gloss_en": "to rend in pieces, i.e. crack apart",
+      "usage_nl": [],
+      "usage_en": [
+        "break"
+      ]
+    },
+    "G2532": {
+      "strong": "G2532",
+      "language": "greek",
+      "lemma": "καί",
+      "translit": "kaí",
+      "gloss_nl": null,
+      "gloss_en": "and, also, even, so then, too, etc.; often used in connection (or composition) with other particles or small words",
+      "usage_nl": [
+        "en",
+        "ook",
+        "dat",
+        "zo",
+        "[ook",
+        "dan",
+        "met",
+        "[alzo"
+      ],
+      "usage_en": [
+        "and",
+        "also",
+        "then",
+        "even",
+        "very",
+        "likewise",
+        "so",
+        "now",
+        "both",
+        "but",
+        "yet",
+        "that",
+        "which",
+        "with",
+        "for",
+        "nor",
+        "if",
+        "or",
+        "therefore",
+        "when"
+      ]
+    },
+    "G142": {
+      "strong": "G142",
+      "language": "greek",
+      "lemma": "αἴρω",
+      "translit": "aírō",
+      "gloss_nl": null,
+      "gloss_en": "to lift up; by implication, to take up or away; figuratively, to raise (the voice), keep in suspense (the mind), specially, to sail away (i.e. weigh anchor); by Hebraism (compare H05375) to expiate sin",
+      "usage_nl": [
+        "nemen",
+        "neme",
+        "op",
+        "wegnam",
+        "neemt",
+        "worden",
+        "opgeheven",
+        "weg"
+      ],
+      "usage_en": [
+        "bear",
+        "up",
+        "take",
+        "took",
+        "away",
+        "removed",
+        "away with",
+        "bear up",
+        "carry",
+        "lift up",
+        "loose",
+        "make to doubt",
+        "put away",
+        "remove",
+        "take away"
+      ]
+    },
+    "G3363": {
+      "strong": "G3363",
+      "language": "greek",
+      "lemma": "ἵνα μή",
+      "translit": "hína mḗ",
+      "gloss_nl": null,
+      "gloss_en": "in order (or so) that not",
+      "usage_nl": [
+        "niet"
+      ],
+      "usage_en": [
+        "that",
+        "not",
+        "nothing",
+        "lest",
+        "albeit not",
+        "no-t",
+        "-thing"
+      ]
+    },
+    "G4757": {
+      "strong": "G4757",
+      "language": "greek",
+      "lemma": "στρατιώτης",
+      "translit": "stratiṓtēs",
+      "gloss_nl": null,
+      "gloss_en": "a camper-out, i.e. a (common) warrior (literally or figuratively)",
+      "usage_nl": [],
+      "usage_en": [
+        "soldier"
+      ]
+    },
+    "G2064": {
+      "strong": "G2064",
+      "language": "greek",
+      "lemma": "ἔρχομαι",
+      "translit": "érchomai",
+      "gloss_nl": null,
+      "gloss_en": "to come or go (in a great variety of applications, literally and figuratively)",
+      "usage_nl": [
+        "komen",
+        "waren",
+        "was",
+        "komt",
+        "gekomen",
+        "komende",
+        "kwam",
+        "zal",
+        "zou",
+        "kwamen",
+        "hij",
+        "zijnde",
+        "zij",
+        "kome",
+        "ik",
+        "kom"
+      ],
+      "usage_en": [
+        "came",
+        "come",
+        "coming",
+        "cometh",
+        "went",
+        "was",
+        "i",
+        "there",
+        "accompany",
+        "appear",
+        "bring",
+        "enter",
+        "fall out",
+        "go",
+        "grow",
+        "x light",
+        "x next",
+        "pass",
+        "resort",
+        "be set"
+      ]
+    },
+    "G3303": {
+      "strong": "G3303",
+      "language": "greek",
+      "lemma": "μέν",
+      "translit": "mén",
+      "gloss_nl": null,
+      "gloss_en": "properly, indicative of affirmation or concession (in fact); usually followed by a contrasted clause with G1161 (δέ) (this one, the former, etc.)",
+      "usage_nl": [
+        "wel",
+        "sommigen",
+        "ene",
+        "nog"
+      ],
+      "usage_en": [
+        "indeed",
+        "even",
+        "so",
+        "some",
+        "truly",
+        "verily"
+      ]
+    },
+    "G4413": {
+      "strong": "G4413",
+      "language": "greek",
+      "lemma": "πρῶτος",
+      "translit": "prōtos",
+      "gloss_nl": null,
+      "gloss_en": "foremost (in time, place, order or importance)",
+      "usage_nl": [
+        "eerste",
+        "oversten"
+      ],
+      "usage_en": [
+        "first",
+        "chief",
+        "before",
+        "beginning",
+        "best",
+        "chief-est",
+        "first of all",
+        "former"
+      ]
+    },
+    "G243": {
+      "strong": "G243",
+      "language": "greek",
+      "lemma": "ἄλλος",
+      "translit": "állos",
+      "gloss_nl": null,
+      "gloss_en": "\"else,\" i.e. different (in many applications)",
+      "usage_nl": [
+        "andere",
+        "anderen",
+        "ander"
+      ],
+      "usage_en": [
+        "other",
+        "some",
+        "more",
+        "others",
+        "another",
+        "one another",
+        "an-",
+        "some an-other-s",
+        "-wise"
+      ]
+    },
+    "G3588": {
+      "strong": "G3588",
+      "language": "greek",
+      "lemma": "ὁ",
+      "translit": "ho",
+      "gloss_nl": null,
+      "gloss_en": "the (sometimes to be supplied, at others omitted, in English idiom)",
+      "usage_nl": [
+        "hetgeen",
+        "dat",
+        "die",
+        "den",
+        "dingen",
+        "het",
+        "hetwelk",
+        "welke"
+      ],
+      "usage_en": [
+        "which",
+        "of",
+        "things",
+        "the",
+        "this",
+        "that",
+        "one",
+        "he",
+        "she",
+        "it",
+        "etc"
+      ]
+    },
+    "G4957": {
+      "strong": "G4957",
+      "language": "greek",
+      "lemma": "συσταυρόω",
+      "translit": "systauróō",
+      "gloss_nl": null,
+      "gloss_en": "to impale in company with (literally or figuratively)",
+      "usage_nl": [],
+      "usage_en": [
+        "crucify with"
+      ]
+    },
+    "G1161": {
+      "strong": "G1161",
+      "language": "greek",
+      "lemma": "δέ",
+      "translit": "dé",
+      "gloss_nl": null,
+      "gloss_en": "but, and, etc.",
+      "usage_nl": [
+        "doch",
+        "nu",
+        "en",
+        "dan",
+        "maar"
+      ],
+      "usage_en": [
+        "but",
+        "now",
+        "and",
+        "then",
+        "when",
+        "wherefore",
+        "moreover",
+        "as",
+        "so",
+        "all",
+        "immediately",
+        "while",
+        "afterward",
+        "after",
+        "yea",
+        "even",
+        "also",
+        "now often unexpressed in english"
+      ]
+    },
+    "G2424": {
+      "strong": "G2424",
+      "language": "greek",
+      "lemma": "Ἰησοῦς",
+      "translit": "Iēsoûs",
+      "gloss_nl": "Jezus; de HEERE is redding",
+      "gloss_en": "Jesus (i.e. Jehoshua), the name of our Lord and two (three) other Israelites",
+      "usage_nl": [
+        "jezus",
+        "jezus'"
+      ],
+      "usage_en": [
+        "jesus",
+        "jesus'"
+      ]
+    },
+    "G5613": {
+      "strong": "G5613",
+      "language": "greek",
+      "lemma": "ὡς",
+      "translit": "hōs",
+      "gloss_nl": null,
+      "gloss_en": "which how, i.e. in that manner (very variously used, as follows)",
+      "usage_nl": [
+        "gelijk",
+        "als",
+        "omtrent",
+        "alzo"
+      ],
+      "usage_en": [
+        "as",
+        "about",
+        "when",
+        "after that",
+        "according as it had been",
+        "it were",
+        "as soon as",
+        "even as like",
+        "for",
+        "how greatly",
+        "like as",
+        "unto",
+        "since",
+        "so that",
+        "that",
+        "to wit",
+        "when-soever",
+        "while",
+        "x with all speed"
+      ]
+    },
+    "G1492": {
+      "strong": "G1492",
+      "language": "greek",
+      "lemma": "εἴδω",
+      "translit": "eídō",
+      "gloss_nl": null,
+      "gloss_en": "used only in certain past tenses, the others being borrowed from the equivalent G3700 (ὀπτάνομαι) and G3708 (ὁράω); properly, to see (literally or figuratively); by implication, (in the perfect tense only) to know",
+      "usage_nl": [
+        "gezien",
+        "zag",
+        "zien",
+        "zagen",
+        "weet",
+        "had",
+        "ken",
+        "wist",
+        "ziende",
+        "zij",
+        "weten",
+        "hadden",
+        "zoude",
+        "gij",
+        "hij",
+        "wisten",
+        "hebbende",
+        "hebt",
+        "kennen",
+        "wetende"
+      ],
+      "usage_en": [
+        "saw",
+        "see",
+        "knoweth",
+        "know",
+        "known",
+        "knewest",
+        "we",
+        "seeing",
+        "tell",
+        "seen",
+        "should",
+        "ye",
+        "beheld",
+        "knew",
+        "be aware",
+        "behold",
+        "x can + not tell",
+        "consider",
+        "have know-ledge",
+        "look on",
+        "perceive",
+        "be sure",
+        "understand",
+        "wish",
+        "wot"
+      ]
+    },
+    "G2235": {
+      "strong": "G2235",
+      "language": "greek",
+      "lemma": "ἤδη",
+      "translit": "ḗdē",
+      "gloss_nl": null,
+      "gloss_en": "even now",
+      "usage_nl": [
+        "nu",
+        "alrede"
+      ],
+      "usage_en": [
+        "yet",
+        "now",
+        "already",
+        "even now already",
+        "by this time"
+      ]
+    },
+    "G2348": {
+      "strong": "G2348",
+      "language": "greek",
+      "lemma": "θνήσκω",
+      "translit": "thnḗskō",
+      "gloss_nl": null,
+      "gloss_en": "to die (literally or figuratively)",
+      "usage_nl": [
+        "geweest"
+      ],
+      "usage_en": [
+        "dead",
+        "be dead",
+        "die"
+      ]
+    },
+    "G3756": {
+      "strong": "G3756",
+      "language": "greek",
+      "lemma": "οὐ",
+      "translit": "ou",
+      "gloss_nl": null,
+      "gloss_en": "the absolute negative (compare G3361 (μή)) adverb; no or not",
+      "usage_nl": [
+        "niet",
+        "geen",
+        "niets"
+      ],
+      "usage_en": [
+        "not",
+        "no",
+        "there",
+        "neither",
+        "cannot",
+        "none",
+        "nothing",
+        "+ long",
+        "nay",
+        "never",
+        "no x man",
+        "can-not",
+        "+ nothing",
+        "+ special",
+        "un-worthy",
+        "when",
+        "+ without",
+        "+ yet but"
+      ]
+    },
+    "G235": {
+      "strong": "G235",
+      "language": "greek",
+      "lemma": "ἀλλά",
+      "translit": "allá",
+      "gloss_nl": null,
+      "gloss_en": "properly, other things, i.e. (adverbially) contrariwise (in many relations)",
+      "usage_nl": [
+        "maar",
+        "doch"
+      ],
+      "usage_en": [
+        "but",
+        "howbeit",
+        "and",
+        "but even",
+        "indeed",
+        "nay",
+        "nevertheless",
+        "no",
+        "notwithstanding",
+        "save",
+        "therefore",
+        "yea",
+        "yet"
+      ]
+    },
+    "G1520": {
+      "strong": "G1520",
+      "language": "greek",
+      "lemma": "εἷς",
+      "translit": "heîs",
+      "gloss_nl": null,
+      "gloss_en": "one",
+      "usage_nl": [
+        "een",
+        "ander",
+        "ene"
+      ],
+      "usage_en": [
+        "one",
+        "other",
+        "a",
+        "a-n",
+        "-ny",
+        "certain",
+        "+ abundantly",
+        "man",
+        "one another",
+        "only",
+        "some"
+      ]
+    },
+    "G3572": {
+      "strong": "G3572",
+      "language": "greek",
+      "lemma": "νύσσω",
+      "translit": "nýssō",
+      "gloss_nl": null,
+      "gloss_en": "to prick (\"nudge\")",
+      "usage_nl": [],
+      "usage_en": [
+        "pierce"
+      ]
+    },
+    "G4125": {
+      "strong": "G4125",
+      "language": "greek",
+      "lemma": "πλευρά",
+      "translit": "pleurá",
+      "gloss_nl": null,
+      "gloss_en": "a rib, i.e. (by extension) side",
+      "usage_nl": [],
+      "usage_en": [
+        "side"
+      ]
+    },
+    "G3057": {
+      "strong": "G3057",
+      "language": "greek",
+      "lemma": "λόγχη",
+      "translit": "lónchē",
+      "gloss_nl": null,
+      "gloss_en": "a \"lance\"",
+      "usage_nl": [],
+      "usage_en": [
+        "spear"
+      ]
+    },
+    "G2117": {
+      "strong": "G2117",
+      "language": "greek",
+      "lemma": "εὐθύς",
+      "translit": "euthýs",
+      "gloss_nl": null,
+      "gloss_en": "straight, i.e. (literally) level, or (figuratively) true; adverbially (of time) at once",
+      "usage_nl": [
+        "recht",
+        "rechten"
+      ],
+      "usage_en": [
+        "straight",
+        "anon",
+        "by and by",
+        "forthwith",
+        "immediately",
+        "straightway"
+      ]
+    },
+    "G129": {
+      "strong": "G129",
+      "language": "greek",
+      "lemma": "αἷμα",
+      "translit": "haîma",
+      "gloss_nl": null,
+      "gloss_en": "blood, literally (of men or animals), figuratively (the juice of grapes) or specially (the atoning blood of Christ); by implication, bloodshed, also kindred",
+      "usage_nl": [
+        "bloed"
+      ],
+      "usage_en": [
+        "blood"
+      ]
+    },
+    "G5204": {
+      "strong": "G5204",
+      "language": "greek",
+      "lemma": "ὕδωρ",
+      "translit": "hýdōr",
+      "gloss_nl": null,
+      "gloss_en": "water (as if rainy) literally or figuratively",
+      "usage_nl": [
+        "water"
+      ],
+      "usage_en": [
+        "water"
+      ]
+    },
+    "G1831": {
+      "strong": "G1831",
+      "language": "greek",
+      "lemma": "ἐξέρχομαι",
+      "translit": "exérchomai",
+      "gloss_nl": null,
+      "gloss_en": "to issue (literally or figuratively)",
+      "usage_nl": [
+        "uitgaande",
+        "uit",
+        "gaat",
+        "uitgaat",
+        "gingen",
+        "uitging"
+      ],
+      "usage_en": [
+        "out",
+        "go",
+        "forth",
+        "cometh",
+        "come",
+        "come forth",
+        "depart out of",
+        "escape",
+        "get out",
+        "go abroad",
+        "away",
+        "thence",
+        "proceed forth",
+        "spread abroad"
+      ]
+    },
+    "G3708": {
+      "strong": "G3708",
+      "language": "greek",
+      "lemma": "ὁράω",
+      "translit": "horáō",
+      "gloss_nl": null,
+      "gloss_en": "by extension, to attend to; by Hebraism, to experience; passively, to appear",
+      "usage_nl": [
+        "toe",
+        "zagen",
+        "hebt",
+        "heeft",
+        "gezien"
+      ],
+      "usage_en": [
+        "heed",
+        "see",
+        "saw",
+        "ye",
+        "seen",
+        "behold",
+        "perceive",
+        "take heed"
+      ]
+    },
+    "G3140": {
+      "strong": "G3140",
+      "language": "greek",
+      "lemma": "μαρτυρέω",
+      "translit": "martyréō",
+      "gloss_nl": null,
+      "gloss_en": "to be a witness, i.e. testify (literally or figuratively)",
+      "usage_nl": [
+        "zou",
+        "getuigde"
+      ],
+      "usage_en": [
+        "testify",
+        "record",
+        "charge",
+        "give evidence",
+        "bear record",
+        "have obtain",
+        "of good honest report",
+        "be well reported of",
+        "give have testimony",
+        "be",
+        "bear",
+        "give",
+        "obtain witness"
+      ]
+    },
+    "G3141": {
+      "strong": "G3141",
+      "language": "greek",
+      "lemma": "μαρτυρία",
+      "translit": "martyría",
+      "gloss_nl": null,
+      "gloss_en": "evidence given (judicially or genitive case)",
+      "usage_nl": [],
+      "usage_en": [
+        "record",
+        "report",
+        "testimony",
+        "witness"
+      ]
+    },
+    "G2076": {
+      "strong": "G2076",
+      "language": "greek",
+      "lemma": "ἐστί",
+      "translit": "estí",
+      "gloss_nl": null,
+      "gloss_en": "he (she or it) is; also (with neuter plural) they are",
+      "usage_nl": [
+        "was",
+        "is",
+        "zijn",
+        "hij",
+        "het"
+      ],
+      "usage_en": [
+        "was",
+        "is",
+        "be",
+        "are",
+        "he",
+        "should",
+        "am",
+        "be-long",
+        "call",
+        "x can-not",
+        "come",
+        "consisteth",
+        "x dure for a while",
+        "+ follow",
+        "x have",
+        "that is to say",
+        "make",
+        "meaneth",
+        "x must needs",
+        "+ profit",
+        "+ remaineth",
+        "+ wrestle"
+      ]
+    },
+    "G228": {
+      "strong": "G228",
+      "language": "greek",
+      "lemma": "ἀληθινός",
+      "translit": "alēthinós",
+      "gloss_nl": null,
+      "gloss_en": "truthful",
+      "usage_nl": [
+        "ware"
+      ],
+      "usage_en": [
+        "true"
+      ]
+    },
+    "G2548": {
+      "strong": "G2548",
+      "language": "greek",
+      "lemma": "κἀκεῖνος",
+      "translit": "kakeînos",
+      "gloss_nl": null,
+      "gloss_en": "likewise that (or those)",
+      "usage_nl": [
+        "dezelve",
+        "ook"
+      ],
+      "usage_en": [
+        "he",
+        "also",
+        "and him other",
+        "them",
+        "even he",
+        "him also",
+        "them also",
+        "and they"
+      ]
+    },
+    "G3754": {
+      "strong": "G3754",
+      "language": "greek",
+      "lemma": "ὅτι",
+      "translit": "hóti",
+      "gloss_nl": null,
+      "gloss_en": "demonstrative, that (sometimes redundant); causative, because",
+      "usage_nl": [
+        "dat",
+        "omdat",
+        "want",
+        "dewijl",
+        "overmits"
+      ],
+      "usage_en": [
+        "that",
+        "because",
+        "for",
+        "art",
+        "if",
+        "this",
+        "how",
+        "as concerning that",
+        "as though",
+        "because that",
+        "for that",
+        "how that",
+        "in that",
+        "though",
+        "why"
+      ]
+    },
+    "G3004": {
+      "strong": "G3004",
+      "language": "greek",
+      "lemma": "λέγω",
+      "translit": "légō",
+      "gloss_nl": null,
+      "gloss_en": "properly, to \"lay\" forth, i.e. (figuratively) relate (in words (usually of systematic or set discourse; whereas G2036 (ἔπω) and G5346 (φημί) generally refer to an individual expression or speech respectively; while G4483 (ῥέω) is properly to break silence merely, and G2980 (λαλέω) means an extended or random harangue)); by implication, to mean",
+      "usage_nl": [
+        "zeide",
+        "zeggende",
+        "zeggen",
+        "gezegd",
+        "gij",
+        "zeg",
+        "ik",
+        "zeiden",
+        "zegt",
+        "zij",
+        "had",
+        "hij"
+      ],
+      "usage_en": [
+        "saith",
+        "saying",
+        "say",
+        "called",
+        "said",
+        "tell",
+        "spake",
+        "telleth",
+        "sayest",
+        "ask",
+        "bid",
+        "boast",
+        "call",
+        "describe",
+        "give out",
+        "name",
+        "put forth",
+        "say-ing",
+        "on",
+        "shew",
+        "speak",
+        "utter"
+      ]
+    },
+    "G227": {
+      "strong": "G227",
+      "language": "greek",
+      "lemma": "ἀληθής",
+      "translit": "alēthḗs",
+      "gloss_nl": null,
+      "gloss_en": "true (as not concealing)",
+      "usage_nl": [],
+      "usage_en": [
+        "true",
+        "truly",
+        "truth"
+      ]
+    },
+    "G5210": {
+      "strong": "G5210",
+      "language": "greek",
+      "lemma": "ὑμεῖς",
+      "translit": "hymeîs",
+      "gloss_nl": null,
+      "gloss_en": "you (as subjective of verb)",
+      "usage_nl": [
+        "gij",
+        "gijlieden"
+      ],
+      "usage_en": [
+        "ye",
+        "ye yourselves",
+        "you"
+      ]
+    },
+    "G4100": {
+      "strong": "G4100",
+      "language": "greek",
+      "lemma": "πιστεύω",
+      "translit": "pisteúō",
+      "gloss_nl": null,
+      "gloss_en": "to have faith (in, upon, or with respect to, a person or thing), i.e. credit; by implication, to entrust (especially one's spiritual well-being to Christ)",
+      "usage_nl": [
+        "geloven",
+        "gelooft",
+        "gij",
+        "geloofd",
+        "geloofden",
+        "betrouwde",
+        "zij",
+        "hebben",
+        "moogt"
+      ],
+      "usage_en": [
+        "believe",
+        "ye",
+        "believed",
+        "did",
+        "commit",
+        "believeth",
+        "thou",
+        "believe-r",
+        "commit to trust",
+        "put in trust with"
+      ]
+    },
+    "G5023": {
+      "strong": "G5023",
+      "language": "greek",
+      "lemma": "ταῦτα",
+      "translit": "taûta",
+      "gloss_nl": null,
+      "gloss_en": "these things",
+      "usage_nl": [
+        "dingen",
+        "deze",
+        "dat",
+        "dit",
+        "dezen"
+      ],
+      "usage_en": [
+        "things",
+        "these",
+        "thus",
+        "they",
+        "+ afterward",
+        "follow",
+        "+ hereafter",
+        "x him",
+        "the same",
+        "so",
+        "such",
+        "that",
+        "then",
+        "this",
+        "those"
+      ]
+    },
+    "G1096": {
+      "strong": "G1096",
+      "language": "greek",
+      "lemma": "γίνομαι",
+      "translit": "gínomai",
+      "gloss_nl": null,
+      "gloss_en": "to cause to be (\"gen\"-erate), i.e. (reflexively) to become (come into being), used with great latitude (literal, figurative, intensive, etc.)",
+      "usage_nl": [
+        "worden",
+        "is",
+        "wordt",
+        "had",
+        "geschiedt",
+        "geschieden",
+        "was",
+        "geschiede",
+        "geweest",
+        "zal",
+        "zijn",
+        "zijt",
+        "geschiedde",
+        "geschied",
+        "wees",
+        "er",
+        "geworden",
+        "komende",
+        "kwam",
+        "gekomen",
+        "het"
+      ],
+      "usage_en": [
+        "made",
+        "is",
+        "become",
+        "have",
+        "be",
+        "done",
+        "pass",
+        "was",
+        "fulfilled",
+        "come",
+        "came",
+        "been",
+        "drawing",
+        "thou",
+        "thundered",
+        "it",
+        "arise",
+        "be assembled",
+        "be-come",
+        "-fall",
+        "-have self",
+        "be brought to pass",
+        "be come to pass",
+        "continue",
+        "be divided",
+        "draw",
+        "be ended",
+        "fall",
+        "be finished",
+        "follow",
+        "be found",
+        "be fulfilled",
+        "+ god forbid",
+        "grow",
+        "happen",
+        "be kept",
+        "be made",
+        "be married",
+        "be ordained to be",
+        "partake",
+        "be performed",
+        "be published",
+        "require",
+        "seem",
+        "be showed",
+        "x soon as it was",
+        "sound",
+        "be taken",
+        "be turned",
+        "use",
+        "wax",
+        "will",
+        "would",
+        "be wrought"
+      ]
+    },
+    "G1124": {
+      "strong": "G1124",
+      "language": "greek",
+      "lemma": "γραφή",
+      "translit": "graphḗ",
+      "gloss_nl": null,
+      "gloss_en": "a document, i.e. holy Writ (or its contents or a statement in it)",
+      "usage_nl": [
+        "schrift"
+      ],
+      "usage_en": [
+        "scripture"
+      ]
+    },
+    "G4137": {
+      "strong": "G4137",
+      "language": "greek",
+      "lemma": "πληρόω",
+      "translit": "plēróō",
+      "gloss_nl": null,
+      "gloss_en": "to make replete, i.e. (literally) to cram (a net), level up (a hollow), or (figuratively) to furnish (or imbue, diffuse, influence), satisfy, execute (an office), finish (a period or task), verify (or coincide with a prediction), etc.",
+      "usage_nl": [
+        "worden",
+        "vervuld",
+        "werd"
+      ],
+      "usage_en": [
+        "fulfilled",
+        "filled",
+        "accomplish",
+        "x after",
+        "be complete",
+        "end",
+        "expire",
+        "fill up",
+        "fulfil",
+        "be",
+        "make full come",
+        "fully preach",
+        "perfect",
+        "supply"
+      ]
+    },
+    "G3747": {
+      "strong": "G3747",
+      "language": "greek",
+      "lemma": "ὀστέον",
+      "translit": "ostéon",
+      "gloss_nl": null,
+      "gloss_en": "a bone",
+      "usage_nl": [],
+      "usage_en": [
+        "bone"
+      ]
+    },
+    "G4937": {
+      "strong": "G4937",
+      "language": "greek",
+      "lemma": "συντρίβω",
+      "translit": "syntríbō",
+      "gloss_nl": null,
+      "gloss_en": "to crush completely, i.e. to shatter (literally or figuratively)",
+      "usage_nl": [],
+      "usage_en": [
+        "break in pieces",
+        "broken to shivers + -hearted",
+        "bruise"
+      ]
+    },
+    "G3825": {
+      "strong": "G3825",
+      "language": "greek",
+      "lemma": "πάλιν",
+      "translit": "pálin",
+      "gloss_nl": null,
+      "gloss_en": "(adverbially) anew, i.e. (of place) back, (of time) once more, or (conjunctionally) furthermore or on the other hand",
+      "usage_nl": [
+        "wederom",
+        "weder"
+      ],
+      "usage_en": [
+        "again"
+      ]
+    },
+    "G2087": {
+      "strong": "G2087",
+      "language": "greek",
+      "lemma": "ἕτερος",
+      "translit": "héteros",
+      "gloss_nl": null,
+      "gloss_en": "(an-, the) other or different",
+      "usage_nl": [
+        "anderen",
+        "andere",
+        "ander"
+      ],
+      "usage_en": [
+        "others",
+        "other",
+        "another",
+        "altered",
+        "else",
+        "next day",
+        "one",
+        "an-other",
+        "some",
+        "strange"
+      ]
+    },
+    "G3700": {
+      "strong": "G3700",
+      "language": "greek",
+      "lemma": "ὀπτάνομαι",
+      "translit": "optánomai",
+      "gloss_nl": null,
+      "gloss_en": "to gaze (i.e. with wide-open eyes, as at something remarkable; and thus differing from G991 (βλέπω), which denotes simply voluntary observation; and from G1492 (εἴδω), which expresses merely mechanical, passive or casual vision; while G2300 (θεάομαι), and still more emphatically its intensive G2334 (θεωρέω), signifies an earnest but more continued inspection; and G4648 (σκοπέω) a watching from a distance)",
+      "usage_nl": [
+        "zien"
+      ],
+      "usage_en": [
+        "see",
+        "appear",
+        "look",
+        "shew self"
+      ]
+    },
+    "G1519": {
+      "strong": "G1519",
+      "language": "greek",
+      "lemma": "εἰς",
+      "translit": "eis",
+      "gloss_nl": null,
+      "gloss_en": "to or into (indicating the point reached or entered), of place, time, or (figuratively) purpose (result, etc.); also in adverbial phrases",
+      "usage_nl": [
+        "in",
+        "naar",
+        "op",
+        "te",
+        "tot",
+        "tegen",
+        "aan",
+        "zij",
+        "binnen",
+        "nabij",
+        "onder",
+        "daar",
+        "terug",
+        "tegemoet"
+      ],
+      "usage_en": [
+        "into",
+        "in",
+        "throughout",
+        "to",
+        "unto",
+        "against",
+        "at",
+        "for",
+        "made",
+        "on",
+        "among",
+        "toward",
+        "whither",
+        "whereinto",
+        "back",
+        "abundant-ly",
+        "as",
+        "back-ward",
+        "before",
+        "by",
+        "concerning",
+        "+ continual",
+        "+ far more exceeding",
+        "for intent",
+        "purpose",
+        "fore",
+        "+ forth",
+        "in among",
+        "-so much that",
+        "-to",
+        "to the intent that",
+        "+ of one mind",
+        "+ never",
+        "of",
+        "up-on",
+        "+ perish",
+        "+ set at one again",
+        "so that",
+        "therefore-unto",
+        "til",
+        "to be",
+        "the end",
+        "-ward",
+        "here-until-to",
+        "…ward",
+        "where-fore",
+        "with"
+      ]
+    },
+    "G3739": {
+      "strong": "G3739",
+      "language": "greek",
+      "lemma": "ὅς",
+      "translit": "hós",
+      "gloss_nl": null,
+      "gloss_en": "the relatively (sometimes demonstrative) pronoun, who, which, what, that",
+      "usage_nl": [
+        "wie",
+        "welken",
+        "die",
+        "welke",
+        "denwelken",
+        "dewelke",
+        "ander",
+        "derden",
+        "dat",
+        "hetwelk",
+        "dien",
+        "hetgeen",
+        "wat",
+        "wiens",
+        "zijn",
+        "wien",
+        "daar",
+        "hem"
+      ],
+      "usage_en": [
+        "whatsoever",
+        "whosoever",
+        "whoso",
+        "that",
+        "which",
+        "such",
+        "whom",
+        "when",
+        "one",
+        "another",
+        "whose",
+        "him",
+        "and",
+        "an-",
+        "the other",
+        "some",
+        "what",
+        "who-m",
+        "-se",
+        "etc"
+      ]
+    },
+    "G1574": {
+      "strong": "G1574",
+      "language": "greek",
+      "lemma": "ἐκκεντέω",
+      "translit": "ekkentéō",
+      "gloss_nl": null,
+      "gloss_en": "to transfix",
+      "usage_nl": [],
+      "usage_en": [
+        "pierce"
+      ]
+    }
+  }
+}
