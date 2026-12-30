@@ -147,7 +147,7 @@ study_body_nl: |
   <h3>30:1-10</h3>
   <p>Na ballingschap: terugkeer (tesjoewa), God verzamelt, God besnijdt het hart (30:6). 🟢 Hier zit de Bron-pool: het herstel is Gods daad, en het vrijgemaakte hart gaat vooraf aan het liefhebben.</p>
   <h3>30:11-14</h3>
-  <p>Het gebod is niet te wonderbaar, niet ver, niet in de hemel, niet over zee — nabij, in mond en hart, ‘om het te doen’. Driemaal la’asoto (om te doen). 🟡 Tekstgetuige: 4QDeut-b/LXX voegen ‘en in uw handen’ toe — variant, versterkt de doen-kant.</p>
+  <p>Het gebod is niet te wonderbaar, niet ver, niet in de hemel, niet over zee — nabij, in mond en hart, ‘om het te doen’. Driemaal doen: tweemaal <em>vena’asennah</em> (zodat wij het doen, 30:12-13) en eenmaal <em>la’asoto</em> (om het te doen, 30:14). 🟡 Tekstgetuige: 4QDeut-b/LXX voegen ‘en in uw handen’ toe — variant, versterkt de doen-kant.</p>
   <h3>30:15-20</h3>
   <p>‘Ik heb u het leven en het goede, de dood en het kwade voorgesteld… kíes het leven.’ 🟢 De keuze wordt bij de mens gelegd; hemel en aarde als getuigen.</p>
   <h3>31:1-30 (Vayelecht)</h3>
@@ -184,7 +184,7 @@ study_body_nl: |
   </thead>
   <tbody>
   <tr class="odd">
-  <td>Het nabije woord is nabij ‘om te doen’ (3× la’asoto, 30:12-14); keuze bij de mens gelegd (30:19)</td>
+  <td>Het nabije woord is nabij ‘om te doen’ (driemaal doen: 2× vena’asennah, 1× la’asoto, 30:12-14); keuze bij de mens gelegd (30:19)</td>
   <td><strong>🟢 dragend</strong></td>
   </tr>
   <tr class="even">
@@ -205,7 +205,7 @@ study_body_nl: |
   </tr>
   <tr class="even">
   <td>Reflex-landing op ontvangen/weerloosheid als climax</td>
-  <td><strong>🔴 bewaking</strong></td>
+  <td><strong>⛔ Grens</strong></td>
   </tr>
   <tr class="odd">
   <td>Het nabije woord belichaamd in Yeshua (Joh. 12; Rom. 10)</td>
@@ -244,7 +244,7 @@ study_body_en: |
   <h3>30:1-10</h3>
   <p>After exile: return (teshuvah), God gathers, God circumcises the heart (30:6). 🟢 Here is the Source pole: the restoration is God’s act, and the freed heart precedes the loving.</p>
   <h3>30:11-14</h3>
-  <p>The commandment is not too wondrous, not far, not in heaven, not over the sea — near, in mouth and heart, ‘to do it’. Three times la’asoto (to do it). 🟡 Textual witness: 4QDeut-b/LXX add ‘and in your hands’ — variant, strengthens the doing-side.</p>
+  <p>The commandment is not too wondrous, not far, not in heaven, not over the sea — near, in mouth and heart, ‘to do it’. Three times ‘do’: twice <em>vena’asennah</em> (that we may do it, 30:12-13) and once <em>la’asoto</em> (to do it, 30:14). 🟡 Textual witness: 4QDeut-b/LXX add ‘and in your hands’ — variant, strengthens the doing-side.</p>
   <h3>30:15-20</h3>
   <p>‘I have set before you life and good, death and evil… chóose life.’ 🟢 The choice is laid with the human; heaven and earth as witnesses.</p>
   <h3>31:1-30 (Vayelech)</h3>
@@ -281,7 +281,7 @@ study_body_en: |
   </thead>
   <tbody>
   <tr class="odd">
-  <td>The near word is near ‘to do it’ (3× la’asoto, 30:12-14); the choice laid with the human (30:19)</td>
+  <td>The near word is near ‘to do it’ (three times ‘do’: 2× vena’asennah, 1× la’asoto, 30:12-14); the choice laid with the human (30:19)</td>
   <td><strong>🟢 bearing</strong></td>
   </tr>
   <tr class="even">
@@ -302,7 +302,7 @@ study_body_en: |
   </tr>
   <tr class="even">
   <td>Reflex-landing on receiving / defencelessness as climax</td>
-  <td><strong>🔴 watch</strong></td>
+  <td><strong>⛔ Boundary</strong></td>
   </tr>
   <tr class="odd">
   <td>The near word embodied in Yeshua (John 12; Rom. 10)</td>
@@ -368,7 +368,7 @@ worksheet_body_nl: |
   </tr>
   <tr class="even">
   <td><strong>30:11-14</strong></td>
-  <td>Het gebod is niet te wonderbaar, niet ver, niet in de hemel, niet over zee — nabij, in mond en hart, ‘om het te doen’ (3× la’asoto; 4QDeut-b/LXX voegen ‘en in uw handen’ toe).</td>
+  <td>Het gebod is niet te wonderbaar, niet ver, niet in de hemel, niet over zee — nabij, in mond en hart, ‘om het te doen’ (driemaal doen: 2× vena’asennah, 1× la’asoto; 4QDeut-b/LXX voegen ‘en in uw handen’ toe).</td>
   <td>nabij · in mond / hart / handen · om te doen</td>
   <td>Wat betekent ‘nabij’ — vrijblijvend, of bereikbaar-om-te-doen?</td>
   </tr>
@@ -491,7 +491,7 @@ worksheet_body_en: |
   </tr>
   <tr class="even">
   <td><strong>30:11-14</strong></td>
-  <td>The commandment is not too wondrous, not far, not in heaven, not over the sea — near, in mouth and heart, ‘to do it’ (3× la’asoto; 4QDeut-b/LXX add ‘and in your hands’).</td>
+  <td>The commandment is not too wondrous, not far, not in heaven, not over the sea — near, in mouth and heart, ‘to do it’ (three times ‘do’: 2× vena’asennah, 1× la’asoto; 4QDeut-b/LXX add ‘and in your hands’).</td>
   <td>near · in mouth / heart / hands · to do</td>
   <td>What does ‘near’ mean — non-committal, or reachable-to-do?</td>
   </tr>
